@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- build vf0c87a9c direct=false x=Хелм -->
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Wrocław → Charków pociągiem | Koliya</title>
+    <meta name="description" content="Pociągi Wrocław — Charków z przesiadką: godziny, stacje, czas podróży.">
+    <meta name="theme-color" content="#12145c">
+    <link rel="canonical" href="https://koliya.org/pl/wroclaw-kharkiv.html">
+    <link rel="alternate" hreflang="ru" href="https://koliya.org/wroclaw-kharkiv.html">
+    <link rel="alternate" hreflang="uk" href="https://koliya.org/uk/wroclaw-kharkiv.html">
+    <link rel="alternate" hreflang="en" href="https://koliya.org/en/wroclaw-kharkiv.html">
+    <link rel="alternate" hreflang="pl" href="https://koliya.org/pl/wroclaw-kharkiv.html">
+    <link rel="alternate" hreflang="x-default" href="https://koliya.org/wroclaw-kharkiv.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Колія">
+    <meta property="og:title" content="Wrocław → Charków pociągiem | Koliya">
+    <meta property="og:description" content="Pociągi Wrocław — Charków z przesiadką: godziny, stacje, czas podróży.">
+    <meta property="og:url" content="https://koliya.org/pl/wroclaw-kharkiv.html">
+    <meta property="og:locale" content="pl_PL">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:image" content="https://koliya.org/og/pl/wroclaw-kharkiv.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Pociąg Wrocław Główny → Charków: rozkład i przesiadki. Koliya">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://koliya.org/og/pl/wroclaw-kharkiv.jpg">
+    <meta name="twitter:image:alt" content="Pociąg Wrocław Główny → Charków: rozkład i przesiadki. Koliya">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Колія","item":"https://koliya.org/pl/"},{"@type":"ListItem","position":2,"name":"Pociągiem: Wrocław → Charków","item":"https://koliya.org/pl/wroclaw-kharkiv.html"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wrocław Główny"},"arrivalStation":{"@type":"TrainStation","name":"Przemyśl Główny"},"departureTime":"03:10","arrivalTime":"09:08","trainNumber":"EC 431 / IC 431"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Przemyśl Główny"},"arrivalStation":{"@type":"TrainStation","name":"Charków"},"departureTime":"10:41","arrivalTime":"06:02","trainNumber":"064О"}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .wrap {
+            max-width: 1080px
+        }
+
+        .cols {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr);
+            gap: 18px
+        }
+
+        .cols .opt {
+            margin-top: 0
+        }
+
+        /* один вариант: карточка и заголовок по центру */
+        .cols.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        h2.sub.c {
+            text-align: left
+        }
+
+        .cols .board, .direct .board {
+            --t: clamp(32px, 4vw, 46px)
+        }
+
+        .direct .opt {
+            margin-top: 0
+        }
+
+        /* прямой поезд: зелёный цвет вместо синего */
+        .direct .board {
+            background: linear-gradient(160deg, #12875a, #0a4d34)
+        }
+
+        .direct .opt {
+            border-color: #12875a;
+            box-shadow: 0 14px 36px -14px rgba(18, 135, 90, .55)
+        }
+
+        .direct .tl {
+            --rail: #12875a
+        }
+
+        .direct .leg h4 {
+            color: #0a6b46;
+            background: #dcf5e9
+        }
+
+        .direct .tag {
+            background: var(--acc);
+            color: var(--accink)
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .direct .leg h4 {
+                color: #7be0b0;
+                background: #12392b
+            }
+        }
+
+        .direct .body.two {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);
+            gap: 0 28px;
+            align-items: start
+        }
+
+        .direct .body.two .note {
+            grid-column: 1/-1
+        }
+
+        .coach {
+            grid-column: 2;
+            grid-row: 1;
+            margin-top: 16px;
+            padding: 18px 20px;
+            border-radius: 18px;
+            background: #dcf5e9;
+            color: #0a4d34;
+            border: 1px solid rgba(18, 135, 90, .25)
+        }
+
+        .coach h4 {
+            margin: 0 0 8px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .coach p {
+            margin: 0;
+            font-size: 15.5px;
+            line-height: 1.6
+        }
+
+        .coach p + p {
+            margin-top: 8px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .coach {
+                background: #12392b;
+                color: #bff0d8;
+                border-color: rgba(123, 224, 176, .25)
+            }
+        }
+
+        .buy {
+            display: grid;
+            grid-template-columns:repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 14px
+        }
+
+        .buy > div {
+            background: var(--soft);
+            border-radius: 18px;
+            padding: 18px 20px
+        }
+
+        .buy > div.d {
+            background: #dcf5e9;
+            color: #0a4d34
+        }
+
+        .buy > div.d .steps li:before {
+            background: #12875a;
+            color: #fff
+        }
+
+        .buy h3 {
+            margin: 0 0 2px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .buy .steps {
+            margin-top: 12px
+        }
+
+        .buy .btn {
+            margin-top: 14px
+        }
+
+        .buy .btn:not(.pri) {
+            box-shadow: inset 0 0 0 2px var(--brand)
+        }
+
+        .buy > div.d .btn {
+            background: #fff;
+            color: #0a6b46;
+            box-shadow: inset 0 0 0 2px #12875a
+        }
+
+        .buy > div:not(.d) .btn:not(.pri) {
+            background: var(--brand);
+            color: var(--card);
+            box-shadow: none
+        }
+
+        .buy.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        .buy.three {
+            grid-template-columns:repeat(3, minmax(0, 1fr))
+        }
+
+        .buy.two {
+            grid-template-columns:repeat(2, minmax(0, 1fr))
+        }
+
+        @media (max-width: 980px) {
+            .buy.two, .buy.three {
+                grid-template-columns: minmax(0, 1fr)
+            }
+        }
+
+        .buy-note {
+            margin-top: 16px !important;
+            font-size: 14px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .buy > div.d {
+                background: #12392b;
+                color: #bff0d8
+            }
+
+            .buy > div.d .btn {
+                background: #0f2c21;
+                color: #7be0b0
+            }
+        }
+
+        h2.sub small {
+            font-family: var(--body);
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--mute);
+            margin-left: 8px
+        }
+
+        .direct-wrap {
+            display: grid;
+            gap: 18px
+        }
+
+        @media (max-width: 760px) {
+            .buy {
+                grid-template-columns:1fr
+            }
+
+            .direct .body.two {
+                display: block
+            }
+
+            .cols {
+                grid-template-columns:1fr
+            }
+
+            .cols .board, .direct .board {
+                --t: clamp(34px, 10vw, 60px)
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="wrap"><div class="hbar"><a class="logo" href="./"><span class="rails" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/><path d="M8 21l2-4M16 21l-2-4"/></svg></span><span class="wm">КОЛІЯ</span></a><nav class="lang" aria-label="Language"><a href="../wroclaw-kharkiv.html" hreflang="ru" lang="ru">RU</a><a href="../uk/wroclaw-kharkiv.html" hreflang="uk" lang="uk">UK</a><a href="../en/wroclaw-kharkiv.html" hreflang="en" lang="en">EN</a><a href="../pl/wroclaw-kharkiv.html" hreflang="pl" lang="pl" class="on">PL</a></nav></div>
+        <svg class="hero-art" viewBox="-24 -16 468 206" aria-hidden="true" focusable="false"><circle cx="410" cy="30" r="30" fill="#fff" fill-opacity=".06"/><circle cx="410" cy="30" r="16" fill="#fff" fill-opacity=".08"/><path d="M10 150C90 150 110 60 190 78S320 140 410 30" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/><circle cx="190" cy="78" r="6" fill="#fff" fill-opacity=".85"/><circle cx="300" cy="113" r="5" fill="#fff" fill-opacity=".6"/><circle cx="410" cy="30" r="8" fill="#fff"/><g transform="translate(10 150)"><circle r="12" fill="#ffd23f"/><path d="M-12 0A12 12 0 0 1 12 0Z" fill="#3b82f6"/></g></svg>
+        <h1>Pociągiem: Wrocław → Charków</h1>
+        <p id="lead">Rozkład pociągów Wrocław — Charków: warianty z przesiadką w Przemyślu. Czas podróży, postoje i informacje o zakupie biletów.</p></div>
+</header>
+<main class="wrap"><a class="back" href="./">← Strona główna</a> <a class="back" href="./#pl-ua">Wszystkie trasy: Polska — Ukraina</a> <a class="back" href="kharkiv-wroclaw.html">🔄 Charków → Wrocław Główny</a>
+    <p class="chk" id="chk" hidden>📅 Sprawdzono: <b></b></p>
+    <div id="app"><div class="cols one" style="margin-top:6px"><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 przesiadka</span><span class="oc-tr">EC 431 / IC 431 + nr 064О</span><span class="oc-fq">🗓 Codziennie</span></div><div class="oc-row"><div class="pt"><time>03:10</time><span>Wrocław Główny</span></div><div class="mid"><span class="line"></span><span class="dur">25 godz. 52 min</span><span class="loc">Czas lokalny</span></div><div class="pt end"><time>06:02</time><span>Charków</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Przesiadka w Przemyślu</b><small>1 godz. 33 min (09:08 – 10:41)</small></div></div></div><span class="more"><span class="t-more">Szczegóły</span><span class="t-less">Zwiń</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Pociąg EC 431 / IC 431<small class="fq">🗓 Codziennie</small></h4><p class="tl-key">Godziny: u góry przyjazd, niżej odjazd · szare — stacje poza Twoją podróżą</p><ul class="tl"><li class="m out"><span>Berlin Gesundbrunnen</span><time>21:51</time></li><li class="m out two"><span>Berlin-Lichtenberg<small class="dw">5 min</small></span><time><b class="ta" title="przyjazd">22:03</b><b class="td" title="odjazd">22:08</b></time></li><li class="m out two"><span>Frankfurt nad Odrą<small class="dw">5 min</small></span><time><b class="ta" title="przyjazd">23:05</b><b class="td" title="odjazd">23:10</b></time></li><li class="m out two"><span>Rzepin<small class="dw">4 min</small></span><time><b class="ta" title="przyjazd">23:27</b><b class="td" title="odjazd">23:31</b></time></li><li class="m out two"><span>Świebodzin<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">23:57</b><b class="td" title="odjazd">23:59</b></time></li><li class="m out two"><span>Zbąszynek<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">00:11</b><b class="td" title="odjazd">00:12</b></time></li><li class="m out two"><span>Zbąszyń<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">00:17</b><b class="td" title="odjazd">00:19</b></time></li><li class="m out two"><span>Nowy Tomyśl<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">00:28</b><b class="td" title="odjazd">00:29</b></time></li><li class="m out two"><span>Opalenica<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">00:39</b><b class="td" title="odjazd">00:41</b></time></li><li class="m out two"><span>Poznań Główny<small class="dw">30 min</small></span><time><b class="ta" title="przyjazd">01:01</b><b class="td" title="odjazd">01:31</b></time></li><li class="m out two"><span>Kościan<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">01:51</b><b class="td" title="odjazd">01:52</b></time></li><li class="m out two"><span>Leszno<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">02:06</b><b class="td" title="odjazd">02:07</b></time></li><li class="m out two"><span>Rawicz<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">02:24</b><b class="td" title="odjazd">02:25</b></time></li><li class="m out two"><span>Żmigród<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">02:33</b><b class="td" title="odjazd">02:34</b></time></li><li class="m out two"><span>Oborniki Śląskie<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">02:44</b><b class="td" title="odjazd">02:45</b></time></li><li class="h two"><span>Wrocław Główny<small class="dw">10 min</small></span><time><b class="ta" title="przyjazd">03:00</b><b class="td" title="odjazd">03:10</b></time></li><li class="m two"><span>Brzeg<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">03:33</b><b class="td" title="odjazd">03:34</b></time></li><li class="m two"><span>Opole Główne<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">03:53</b><b class="td" title="odjazd">03:55</b></time></li><li class="m two"><span>Kędzierzyn-Koźle<small class="dw">8 min</small></span><time><b class="ta" title="przyjazd">04:19</b><b class="td" title="odjazd">04:27</b></time></li><li class="m two"><span>Gliwice<small class="dw">13 min</small></span><time><b class="ta" title="przyjazd">04:54</b><b class="td" title="odjazd">05:07</b></time></li><li class="m two"><span>Zabrze<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">05:13</b><b class="td" title="odjazd">05:14</b></time></li><li class="m two"><span>Katowice<small class="dw">13 min</small></span><time><b class="ta" title="przyjazd">05:29</b><b class="td" title="odjazd">05:42</b></time></li><li class="m two"><span>Jaworzno Szczakowa<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">06:01</b><b class="td" title="odjazd">06:02</b></time></li><li class="m two"><span>Trzebinia<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">06:11</b><b class="td" title="odjazd">06:13</b></time></li><li class="m two"><span>Krzeszowice<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">06:20</b><b class="td" title="odjazd">06:21</b></time></li><li class="m two"><span>Kraków Główny<small class="dw">5 min</small></span><time><b class="ta" title="przyjazd">06:35</b><b class="td" title="odjazd">06:40</b></time></li><li class="m two"><span>Kraków Płaszów<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">06:44</b><b class="td" title="odjazd">06:45</b></time></li><li class="m two"><span>Bochnia<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">07:02</b><b class="td" title="odjazd">07:03</b></time></li><li class="m two"><span>Brzesko Okocim<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">07:10</b><b class="td" title="odjazd">07:11</b></time></li><li class="m two"><span>Tarnów<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">07:24</b><b class="td" title="odjazd">07:26</b></time></li><li class="m two"><span>Dębica<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">07:41</b><b class="td" title="odjazd">07:42</b></time></li><li class="m two"><span>Rzeszów Główny<small class="dw">3 min</small></span><time><b class="ta" title="przyjazd">08:04</b><b class="td" title="odjazd">08:07</b></time></li><li class="m two"><span>Łańcut<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">08:18</b><b class="td" title="odjazd">08:19</b></time></li><li class="m two"><span>Przeworsk<small class="dw">1 min</small></span><time><b class="ta" title="przyjazd">08:31</b><b class="td" title="odjazd">08:32</b></time></li><li class="m two"><span>Jarosław<small class="dw">3 min</small></span><time><b class="ta" title="przyjazd">08:41</b><b class="td" title="odjazd">08:44</b></time></li><li class="h"><span>Przemyśl Główny</span><time>09:08</time></li></ul></div><div class="swap">🔁 Przesiadka w Przemyślu · 1 godz. 33 min</div></div><div class="stp"><div class="leg"><h4>🚆 Pociąg nr 064О<small class="fq">🗓 Codziennie</small></h4><p class="tl-key">Godziny: u góry przyjazd, niżej odjazd</p><ul class="tl"><li class="h"><span>Przemyśl Główny</span><time>10:41</time></li><li class="m two"><span>Lwów<small class="dw">24 min</small></span><time><b class="ta" title="przyjazd">14:13</b><b class="td" title="odjazd">14:37</b></time></li><li class="m two"><span>Sławuta 1<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">17:14</b><b class="td" title="odjazd">17:16</b></time></li><li class="m two"><span>Kijów<small class="dw">58 min</small></span><time><b class="ta" title="przyjazd">20:57</b><b class="td" title="odjazd">21:55</b></time></li><li class="m two"><span>Darnica<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">22:17</b><b class="td" title="odjazd">22:19</b></time></li><li class="m two"><span>Hrebinka<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">23:45</b><b class="td" title="odjazd">23:47</b></time></li><li class="m two"><span>Romodan<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">00:54</b><b class="td" title="odjazd">00:56</b></time></li><li class="m two"><span>Mirgorod<small class="dw">15 min</small></span><time><b class="ta" title="przyjazd">01:24</b><b class="td" title="odjazd">01:39</b></time></li><li class="m two"><span>Połtawa-Kijowska<small class="dw">20 min</small></span><time><b class="ta" title="przyjazd">03:23</b><b class="td" title="odjazd">03:43</b></time></li><li class="m two"><span>Lubotyń<small class="dw">2 min</small></span><time><b class="ta" title="przyjazd">05:31</b><b class="td" title="odjazd">05:33</b></time></li><li class="h"><span>Charków</span><time>06:02</time></li></ul></div></div></div></details></div><a class="howbar" href="#buy"><span class="hi" aria-hidden="true">i</span><span><b>Jak kupić bilety?</b><small>Szczegółowa instrukcja dla każdego wariantu trasy.</small></span><span class="go">Instrukcja →</span></a></div>
+    <div id="more"><section class="panel" id="buy"><h2>Jak kupić bilety</h2>
+<div class="buy one">
+<div><h3>Z przesiadką w Przemyślu</h3><ol class="steps">
+<li>Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Charków i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 9:00 czasu kijowskiego. Wybierz pociąg i opłać bilet.</li>
+<li>Bilet na pociąg Wrocław → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity — na stronie intercity.pl lub w aplikacji PKP Intercity. Można go też kupić na koleo.pl lub w aplikacji KOLEO.</li>
+<li>Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.</li></ol>
+<a class="btn pri" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Kup w aplikacji UZ bilet Przemyśl → Charków</a>
+<a class="btn" href="https://www.intercity.pl/" target="_blank" rel="noopener">Kup na stronie PKP Intercity bilet Wrocław → Przemyśl</a></div>
+</div>
+<p class="buy-note">Rozkłady jazdy mogą ulec zmianie. Aktualne informacje znajdziesz w aplikacji UZ i na stronie PKP Intercity.</p></section></div> <!-- блок «Как купить билеты» лежит в HTML (виден поисковикам без JS), ниже JS добавляет «Ещё маршруты» -->
+</main>
+<div class="wrap"><aside class="ad wide" data-slot="bottom" hidden></aside></div>
+<footer class="wrap" id="site-footer"></footer>
+<script>window.LANG = "pl";</script>
+<script src="../config.js"></script>
+<script src="../pages.js"></script>
+<script src="../dict/pl.js"></script>
+<script src="../common.js?v=f0c87a9c"></script>
+<script src="../consent.js?v=f0c87a9c"></script>
+<script>
+    const CARDS = {"FROM":"Вроцлав","TO":"Харьков","SLICE":false,"HIDE":[],"SPLIT":[],"HAS_DIRECT":false,"HAS_BUY":true,"dh":"Pociąg bezpośredni","ds":"bez przesiadek","th":"Z przesiadką","noH":"Brak połączeń","noP":"Dodaj je w panelu administratora.","howq":"Jak kupić bilety?","hows":"Szczegółowa instrukcja dla każdego wariantu trasy.","how":"Instrukcja"}; /* настройки карточек (что показывать на странице); готовый HTML карточек уже лежит в #app (build.js), JS обновляет его свежими данными */
+    const FROM = "Вроцлав", TO = "Харьков", BACK = "ua-pl"; // FROM/TO: русские названия, как в шапке карточки в админке
+    
+    const app = document.getElementById("app");
+    const norm = s => String(s || "").trim().toLowerCase();
+    fetch(U + "/rest/v1/options?order=sort", {headers: {apikey: K, Authorization: "Bearer " + K}}).then(r => {
+        if (!r.ok) throw 0;
+        return r.json()
+    }).then(all => {
+        const {list, html} = renderCards(all, CARDS);
+        app.innerHTML = html;
+        /* «Проверено»: самая свежая дата сохранения среди показанных вариантов (в админке есть кнопка «Подтвердить актуальность») */
+        const ck = list.map(x => Date.parse(x.o.updated_at)).filter(Boolean), ce = document.getElementById("chk");
+        if (ck.length && ce) {
+            const d = new Date(Math.max(...ck)), p2 = n => String(n).padStart(2, "0");
+            ce.querySelector("b").textContent = p2(d.getDate()) + "." + p2(d.getMonth() + 1) + "." + d.getFullYear();
+            ce.hidden = false
+        }
+        /* LEADX: если среди вариантов есть пересадка на этой станции, подзаголовок страницы берётся из LEADM (с этой станцией) */
+        const LEADX = "", LEADM = "";
+        if (LEADX && LEADM && list.some(x => x.p.legs.length > 1 && (s => norm(s[s.length - 1].name).startsWith(norm(LEADX)))(x.p.legs[0].stops))) document.getElementById("lead").textContent = LEADM;
+        if (!list.length) return;
+        
+        /*B*/document.querySelectorAll(".opt[data-b"+"] .swap").forEach(s => s.insertAdjacentHTML("afterend", `<div class="swap border">🛂 Przed odjazdem z Przemyśla odbywa się kontrola graniczna</div>`));/*/B*/
+    }).catch(() => {
+        if (!app.querySelector(".opt")) app.innerHTML = `<div class="panel"><h2>Nie udało się załadować danych</h2><p>Odśwież stronę później.</p></div>` /* карточки из сборки остаются, если база недоступна */
+    });
+    document.getElementById("more").insertAdjacentHTML("beforeend", moreRoutes({h: "Inne trasy", rev: "Trasa powrotna", from: "Inne trasy z miasta %s", to: "Inne trasy do miasta %s", dir: "Wszystkie trasy w tym kierunku", all: "Wszystkie kraje", home: "./", hash: "pl-ua"}));
+</script>
+</body>
+</html>

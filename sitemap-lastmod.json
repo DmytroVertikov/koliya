@@ -47,6 +47,22 @@
   "h": "4fc42c977340",
   "d": "2026-11-20"
  },
+ "https://koliya.org/kyiv-wroclaw.html": {
+  "h": "13e5cbf32100",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/kyiv-wroclaw.html": {
+  "h": "1249dee43e75",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/kyiv-wroclaw.html": {
+  "h": "68c305bd8de2",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/kyiv-wroclaw.html": {
+  "h": "5c38b54b632d",
+  "d": "2026-11-27"
+ },
  "https://koliya.org/krakow-kyiv.html": {
   "h": "4b9058051ad2",
   "d": "2026-11-20"
@@ -62,6 +78,22 @@
  "https://koliya.org/pl/krakow-kyiv.html": {
   "h": "d6aa75215244",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/wroclaw-kyiv.html": {
+  "h": "a1f9444f0a9d",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/wroclaw-kyiv.html": {
+  "h": "c325b1f81d48",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/wroclaw-kyiv.html": {
+  "h": "ef42f4bade2c",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/wroclaw-kyiv.html": {
+  "h": "bedcd0689859",
+  "d": "2026-11-27"
  },
  "https://koliya.org/kyiv-khelm.html": {
   "h": "f53e5e4da48a",
@@ -175,6 +207,22 @@
   "h": "87e499c2a71c",
   "d": "2026-11-20"
  },
+ "https://koliya.org/dnipro-wroclaw.html": {
+  "h": "dba9fad3ac4e",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/dnipro-wroclaw.html": {
+  "h": "e6763245537f",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/dnipro-wroclaw.html": {
+  "h": "1d3985137545",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/dnipro-wroclaw.html": {
+  "h": "7c15ca3e552e",
+  "d": "2026-11-27"
+ },
  "https://koliya.org/krakow-dnipro.html": {
   "h": "54189f050049",
   "d": "2026-11-20"
@@ -190,6 +238,22 @@
  "https://koliya.org/pl/krakow-dnipro.html": {
   "h": "be4a8c4bf243",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/wroclaw-dnipro.html": {
+  "h": "1e88fd2cfd3e",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/wroclaw-dnipro.html": {
+  "h": "e13fb3d0e38e",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/wroclaw-dnipro.html": {
+  "h": "e536439e117f",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/wroclaw-dnipro.html": {
+  "h": "b0d39939e6b2",
+  "d": "2026-11-27"
  },
  "https://koliya.org/dnipro-khelm.html": {
   "h": "26073c25ad4a",
@@ -303,6 +367,22 @@
   "h": "93285858c24b",
   "d": "2026-11-20"
  },
+ "https://koliya.org/kharkiv-wroclaw.html": {
+  "h": "0ae80a252fb6",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/kharkiv-wroclaw.html": {
+  "h": "13ecf7537d23",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/kharkiv-wroclaw.html": {
+  "h": "797a2a34b748",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/kharkiv-wroclaw.html": {
+  "h": "630f2bc1ec7b",
+  "d": "2026-11-27"
+ },
  "https://koliya.org/krakow-kharkiv.html": {
   "h": "51af6067d655",
   "d": "2026-11-20"
@@ -318,6 +398,22 @@
  "https://koliya.org/pl/krakow-kharkiv.html": {
   "h": "9366c23cbea0",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/wroclaw-kharkiv.html": {
+  "h": "4933c8d10b8f",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/wroclaw-kharkiv.html": {
+  "h": "68745fba1b04",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/wroclaw-kharkiv.html": {
+  "h": "be3525fe1d53",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/wroclaw-kharkiv.html": {
+  "h": "10e922b040f9",
+  "d": "2026-11-27"
  },
  "https://koliya.org/kharkiv-khelm.html": {
   "h": "d51cc5ca7359",
@@ -431,6 +527,22 @@
   "h": "b394692bfcdc",
   "d": "2026-11-20"
  },
+ "https://koliya.org/odesa-wroclaw.html": {
+  "h": "474cd63f2f41",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/odesa-wroclaw.html": {
+  "h": "536cfebe7d0c",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/odesa-wroclaw.html": {
+  "h": "887bc5c011ff",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/odesa-wroclaw.html": {
+  "h": "2bcd2addc45f",
+  "d": "2026-11-27"
+ },
  "https://koliya.org/krakow-odesa.html": {
   "h": "b1ee1a47bf30",
   "d": "2026-11-20"
@@ -446,6 +558,22 @@
  "https://koliya.org/pl/krakow-odesa.html": {
   "h": "43301cd5b901",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/wroclaw-odesa.html": {
+  "h": "70ac7a263f3b",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/wroclaw-odesa.html": {
+  "h": "905d48dd1e44",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/wroclaw-odesa.html": {
+  "h": "4f0f4a6d42a6",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/wroclaw-odesa.html": {
+  "h": "e073be359094",
+  "d": "2026-11-27"
  },
  "https://koliya.org/odesa-przemysl.html": {
   "h": "15f7aae8bf88",
@@ -527,6 +655,22 @@
   "h": "3d39896cfaa2",
   "d": "2026-11-20"
  },
+ "https://koliya.org/lviv-wroclaw.html": {
+  "h": "1880e7b0218c",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/lviv-wroclaw.html": {
+  "h": "cdf15bc6fc0a",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/lviv-wroclaw.html": {
+  "h": "075b9f9f5961",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/lviv-wroclaw.html": {
+  "h": "fc526371ceda",
+  "d": "2026-11-27"
+ },
  "https://koliya.org/krakow-lviv.html": {
   "h": "fcbbc5862f09",
   "d": "2026-11-20"
@@ -542,6 +686,22 @@
  "https://koliya.org/pl/krakow-lviv.html": {
   "h": "e912e2b6b04e",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/wroclaw-lviv.html": {
+  "h": "196077e05ac8",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/wroclaw-lviv.html": {
+  "h": "90980e2dd6d5",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/wroclaw-lviv.html": {
+  "h": "0d63d42e8bd6",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/wroclaw-lviv.html": {
+  "h": "c046981bef4f",
+  "d": "2026-11-27"
  },
  "https://koliya.org/lviv-przemysl.html": {
   "h": "d50ac35011ed",
@@ -623,6 +783,22 @@
   "h": "f1a750ab0f7c",
   "d": "2026-11-20"
  },
+ "https://koliya.org/kremenchuk-wroclaw.html": {
+  "h": "3cb707fbe553",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/kremenchuk-wroclaw.html": {
+  "h": "7b886f93e16e",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/kremenchuk-wroclaw.html": {
+  "h": "10b7e533ff2b",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/kremenchuk-wroclaw.html": {
+  "h": "70991213c51d",
+  "d": "2026-11-27"
+ },
  "https://koliya.org/krakow-kremenchuk.html": {
   "h": "2ae88355acd9",
   "d": "2026-11-20"
@@ -638,6 +814,22 @@
  "https://koliya.org/pl/krakow-kremenchuk.html": {
   "h": "ab9e85f24ac5",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/wroclaw-kremenchuk.html": {
+  "h": "ab766df28d47",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/wroclaw-kremenchuk.html": {
+  "h": "f26ccaba0cc0",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/wroclaw-kremenchuk.html": {
+  "h": "114ed141f2b2",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/wroclaw-kremenchuk.html": {
+  "h": "1538df735cb4",
+  "d": "2026-11-27"
  },
  "https://koliya.org/kremenchuk-przemysl.html": {
   "h": "b2d364039e0b",
@@ -944,36 +1136,36 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/budapest-kharkiv.html": {
-  "h": "bd262f8dec0f",
-  "d": "2026-11-20"
+  "h": "adea5442dd39",
+  "d": "2026-11-27"
  },
  "https://koliya.org/uk/budapest-kharkiv.html": {
-  "h": "d037f2eeaf1f",
-  "d": "2026-11-20"
+  "h": "afe7d7a09efc",
+  "d": "2026-11-27"
  },
  "https://koliya.org/en/budapest-kharkiv.html": {
-  "h": "cfdb66ef29de",
-  "d": "2026-11-20"
+  "h": "7e00693e2d9d",
+  "d": "2026-11-27"
  },
  "https://koliya.org/pl/budapest-kharkiv.html": {
-  "h": "ec2859582371",
-  "d": "2026-11-20"
+  "h": "afdf31b1adfc",
+  "d": "2026-11-27"
  },
  "https://koliya.org/budapest-odesa.html": {
-  "h": "7f588da9bdc0",
-  "d": "2026-11-20"
+  "h": "6f74a9feea02",
+  "d": "2026-11-27"
  },
  "https://koliya.org/uk/budapest-odesa.html": {
-  "h": "e5789c48e2ed",
-  "d": "2026-11-20"
+  "h": "3a4923c1557d",
+  "d": "2026-11-27"
  },
  "https://koliya.org/en/budapest-odesa.html": {
-  "h": "49568aee1440",
-  "d": "2026-11-20"
+  "h": "d7534d05ae86",
+  "d": "2026-11-27"
  },
  "https://koliya.org/pl/budapest-odesa.html": {
-  "h": "8d94388c66e3",
-  "d": "2026-11-20"
+  "h": "7908eed291c5",
+  "d": "2026-11-27"
  },
  "https://koliya.org/dnipro-budapest.html": {
   "h": "b63676b471e4",
@@ -1054,6 +1246,22 @@
  "https://koliya.org/pl/kharkiv-prague.html": {
   "h": "af887fced649",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/kharkiv-vienna.html": {
+  "h": "38e5162d00b8",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/kharkiv-vienna.html": {
+  "h": "f7b3adfe42d8",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/kharkiv-vienna.html": {
+  "h": "e477866c55eb",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/kharkiv-vienna.html": {
+  "h": "ee14ff64e6b6",
+  "d": "2026-11-27"
  },
  "https://koliya.org/odesa-budapest.html": {
   "h": "5e30c81a608a",
@@ -1150,6 +1358,22 @@
  "https://koliya.org/pl/vienna-dnipro.html": {
   "h": "088d06b4a2c4",
   "d": "2026-11-20"
+ },
+ "https://koliya.org/vienna-kharkiv.html": {
+  "h": "d430c3315529",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/uk/vienna-kharkiv.html": {
+  "h": "a2ea3b72f056",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/en/vienna-kharkiv.html": {
+  "h": "cb5150b27fc6",
+  "d": "2026-11-27"
+ },
+ "https://koliya.org/pl/vienna-kharkiv.html": {
+  "h": "b95e67095024",
+  "d": "2026-11-27"
  },
  "https://koliya.org/budapest-kremenchuk.html": {
   "h": "e59fc3371f63",
@@ -1280,67 +1504,67 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/": {
-  "h": "a37c7b1a1d9a",
-  "d": "2026-11-20"
+  "h": "7c15e611640d",
+  "d": "2026-11-27"
  },
  "https://koliya.org/uk/": {
-  "h": "2c267735488c",
-  "d": "2026-11-20"
+  "h": "5abb49bf05f8",
+  "d": "2026-11-27"
  },
  "https://koliya.org/en/": {
-  "h": "08e7e9cbb3ba",
-  "d": "2026-11-20"
+  "h": "86ab6c410673",
+  "d": "2026-11-27"
  },
  "https://koliya.org/pl/": {
-  "h": "24fa08d74413",
-  "d": "2026-11-20"
+  "h": "f804df26edfb",
+  "d": "2026-11-27"
  },
  "https://koliya.org/about.html": {
-  "h": "9809098ab8a2",
-  "d": "2026-11-20"
+  "h": "52cc9bd87a7a",
+  "d": "2026-11-27"
  },
  "https://koliya.org/uk/about.html": {
-  "h": "06af4727bede",
-  "d": "2026-11-20"
+  "h": "339be66ce4c1",
+  "d": "2026-11-27"
  },
  "https://koliya.org/en/about.html": {
-  "h": "ea294d2d5d3a",
-  "d": "2026-11-20"
+  "h": "b363fb5416a4",
+  "d": "2026-11-27"
  },
  "https://koliya.org/pl/about.html": {
-  "h": "fb1428332895",
-  "d": "2026-11-20"
+  "h": "4a3c6ffb9379",
+  "d": "2026-11-27"
  },
  "https://koliya.org/contacts.html": {
-  "h": "567d79b35b00",
-  "d": "2026-11-20"
+  "h": "4fa7cb0f4945",
+  "d": "2026-11-27"
  },
  "https://koliya.org/uk/contacts.html": {
-  "h": "d7fc463a034d",
-  "d": "2026-11-20"
+  "h": "68718d17acc8",
+  "d": "2026-11-27"
  },
  "https://koliya.org/en/contacts.html": {
-  "h": "7f482f7c7bae",
-  "d": "2026-11-20"
+  "h": "78b74e8245f4",
+  "d": "2026-11-27"
  },
  "https://koliya.org/pl/contacts.html": {
-  "h": "c352b973699a",
-  "d": "2026-11-20"
+  "h": "6ad98bf5794c",
+  "d": "2026-11-27"
  },
  "https://koliya.org/privacy.html": {
-  "h": "c721be4bb5b3",
-  "d": "2026-11-20"
+  "h": "5b31bec558e9",
+  "d": "2026-11-27"
  },
  "https://koliya.org/uk/privacy.html": {
-  "h": "c3c778268865",
-  "d": "2026-11-20"
+  "h": "1f1e80544223",
+  "d": "2026-11-27"
  },
  "https://koliya.org/en/privacy.html": {
-  "h": "8e897d71df0e",
-  "d": "2026-11-20"
+  "h": "3751c4a0021c",
+  "d": "2026-11-27"
  },
  "https://koliya.org/pl/privacy.html": {
-  "h": "9759fbd04bb4",
-  "d": "2026-11-20"
+  "h": "6d940a0051ae",
+  "d": "2026-11-27"
  }
 }

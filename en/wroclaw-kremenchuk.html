@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- build vf0c87a9c direct=false x=Хелм -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Wrocław → Kremenchuk by train | Koliya</title>
+    <meta name="description" content="Trains Wrocław — Kremenchuk with a transfer: times, stations, duration.">
+    <meta name="theme-color" content="#12145c">
+    <link rel="canonical" href="https://koliya.org/en/wroclaw-kremenchuk.html">
+    <link rel="alternate" hreflang="ru" href="https://koliya.org/wroclaw-kremenchuk.html">
+    <link rel="alternate" hreflang="uk" href="https://koliya.org/uk/wroclaw-kremenchuk.html">
+    <link rel="alternate" hreflang="en" href="https://koliya.org/en/wroclaw-kremenchuk.html">
+    <link rel="alternate" hreflang="pl" href="https://koliya.org/pl/wroclaw-kremenchuk.html">
+    <link rel="alternate" hreflang="x-default" href="https://koliya.org/wroclaw-kremenchuk.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Колія">
+    <meta property="og:title" content="Wrocław → Kremenchuk by train | Koliya">
+    <meta property="og:description" content="Trains Wrocław — Kremenchuk with a transfer: times, stations, duration.">
+    <meta property="og:url" content="https://koliya.org/en/wroclaw-kremenchuk.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:image" content="https://koliya.org/og/en/wroclaw-kremenchuk.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Train Wrocław Główny → Kremenchuk: schedule and transfers. Koliya">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://koliya.org/og/en/wroclaw-kremenchuk.jpg">
+    <meta name="twitter:image:alt" content="Train Wrocław Główny → Kremenchuk: schedule and transfers. Koliya">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Колія","item":"https://koliya.org/en/"},{"@type":"ListItem","position":2,"name":"By train: Wrocław → Kremenchuk","item":"https://koliya.org/en/wroclaw-kremenchuk.html"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wrocław Główny"},"arrivalStation":{"@type":"TrainStation","name":"Przemyśl Główny"},"departureTime":"09:10","arrivalTime":"14:44","trainNumber":"IC 7318"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Przemyśl Główny"},"arrivalStation":{"@type":"TrainStation","name":"Kremenchuk"},"departureTime":"16:20","arrivalTime":"12:24","trainNumber":"070К"}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .wrap {
+            max-width: 1080px
+        }
+
+        .cols {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr);
+            gap: 18px
+        }
+
+        .cols .opt {
+            margin-top: 0
+        }
+
+        /* один вариант: карточка и заголовок по центру */
+        .cols.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        h2.sub.c {
+            text-align: left
+        }
+
+        .cols .board, .direct .board {
+            --t: clamp(32px, 4vw, 46px)
+        }
+
+        .direct .opt {
+            margin-top: 0
+        }
+
+        /* прямой поезд: зелёный цвет вместо синего */
+        .direct .board {
+            background: linear-gradient(160deg, #12875a, #0a4d34)
+        }
+
+        .direct .opt {
+            border-color: #12875a;
+            box-shadow: 0 14px 36px -14px rgba(18, 135, 90, .55)
+        }
+
+        .direct .tl {
+            --rail: #12875a
+        }
+
+        .direct .leg h4 {
+            color: #0a6b46;
+            background: #dcf5e9
+        }
+
+        .direct .tag {
+            background: var(--acc);
+            color: var(--accink)
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .direct .leg h4 {
+                color: #7be0b0;
+                background: #12392b
+            }
+        }
+
+        .direct .body.two {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);
+            gap: 0 28px;
+            align-items: start
+        }
+
+        .direct .body.two .note {
+            grid-column: 1/-1
+        }
+
+        .coach {
+            grid-column: 2;
+            grid-row: 1;
+            margin-top: 16px;
+            padding: 18px 20px;
+            border-radius: 18px;
+            background: #dcf5e9;
+            color: #0a4d34;
+            border: 1px solid rgba(18, 135, 90, .25)
+        }
+
+        .coach h4 {
+            margin: 0 0 8px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .coach p {
+            margin: 0;
+            font-size: 15.5px;
+            line-height: 1.6
+        }
+
+        .coach p + p {
+            margin-top: 8px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .coach {
+                background: #12392b;
+                color: #bff0d8;
+                border-color: rgba(123, 224, 176, .25)
+            }
+        }
+
+        .buy {
+            display: grid;
+            grid-template-columns:repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 14px
+        }
+
+        .buy > div {
+            background: var(--soft);
+            border-radius: 18px;
+            padding: 18px 20px
+        }
+
+        .buy > div.d {
+            background: #dcf5e9;
+            color: #0a4d34
+        }
+
+        .buy > div.d .steps li:before {
+            background: #12875a;
+            color: #fff
+        }
+
+        .buy h3 {
+            margin: 0 0 2px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .buy .steps {
+            margin-top: 12px
+        }
+
+        .buy .btn {
+            margin-top: 14px
+        }
+
+        .buy .btn:not(.pri) {
+            box-shadow: inset 0 0 0 2px var(--brand)
+        }
+
+        .buy > div.d .btn {
+            background: #fff;
+            color: #0a6b46;
+            box-shadow: inset 0 0 0 2px #12875a
+        }
+
+        .buy > div:not(.d) .btn:not(.pri) {
+            background: var(--brand);
+            color: var(--card);
+            box-shadow: none
+        }
+
+        .buy.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        .buy.three {
+            grid-template-columns:repeat(3, minmax(0, 1fr))
+        }
+
+        .buy.two {
+            grid-template-columns:repeat(2, minmax(0, 1fr))
+        }
+
+        @media (max-width: 980px) {
+            .buy.two, .buy.three {
+                grid-template-columns: minmax(0, 1fr)
+            }
+        }
+
+        .buy-note {
+            margin-top: 16px !important;
+            font-size: 14px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .buy > div.d {
+                background: #12392b;
+                color: #bff0d8
+            }
+
+            .buy > div.d .btn {
+                background: #0f2c21;
+                color: #7be0b0
+            }
+        }
+
+        h2.sub small {
+            font-family: var(--body);
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--mute);
+            margin-left: 8px
+        }
+
+        .direct-wrap {
+            display: grid;
+            gap: 18px
+        }
+
+        @media (max-width: 760px) {
+            .buy {
+                grid-template-columns:1fr
+            }
+
+            .direct .body.two {
+                display: block
+            }
+
+            .cols {
+                grid-template-columns:1fr
+            }
+
+            .cols .board, .direct .board {
+                --t: clamp(34px, 10vw, 60px)
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="wrap"><div class="hbar"><a class="logo" href="./"><span class="rails" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/><path d="M8 21l2-4M16 21l-2-4"/></svg></span><span class="wm">КОЛІЯ</span></a><nav class="lang" aria-label="Language"><a href="../wroclaw-kremenchuk.html" hreflang="ru" lang="ru">RU</a><a href="../uk/wroclaw-kremenchuk.html" hreflang="uk" lang="uk">UK</a><a href="../en/wroclaw-kremenchuk.html" hreflang="en" lang="en" class="on">EN</a><a href="../pl/wroclaw-kremenchuk.html" hreflang="pl" lang="pl">PL</a></nav></div>
+        <svg class="hero-art" viewBox="-24 -16 468 206" aria-hidden="true" focusable="false"><circle cx="410" cy="30" r="30" fill="#fff" fill-opacity=".06"/><circle cx="410" cy="30" r="16" fill="#fff" fill-opacity=".08"/><path d="M10 150C90 150 110 60 190 78S320 140 410 30" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/><circle cx="190" cy="78" r="6" fill="#fff" fill-opacity=".85"/><circle cx="300" cy="113" r="5" fill="#fff" fill-opacity=".6"/><circle cx="410" cy="30" r="8" fill="#fff"/><g transform="translate(10 150)"><circle r="12" fill="#ffd23f"/><path d="M-12 0A12 12 0 0 1 12 0Z" fill="#3b82f6"/></g></svg>
+        <h1>By train: Wrocław → Kremenchuk</h1>
+        <p id="lead">Train timetable Wrocław — Kremenchuk: options with a transfer in Przemyśl. Journey time, stops and ticket information.</p></div>
+</header>
+<main class="wrap"><a class="back" href="./">← Home</a> <a class="back" href="./#pl-ua">All routes: Poland — Ukraine</a> <a class="back" href="kremenchuk-wroclaw.html">🔄 Kremenchuk → Wrocław Główny</a>
+    <p class="chk" id="chk" hidden>📅 Checked: <b></b></p>
+    <div id="app"><div class="cols one" style="margin-top:6px"><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 transfer</span><span class="oc-tr">IC 7318 + No. 070К</span><span class="oc-fq">🗓 On even dates</span></div><div class="oc-row"><div class="pt"><time>09:10</time><span>Wrocław Główny</span></div><div class="mid"><span class="line"></span><span class="dur">26 h 14 min</span><span class="loc">Local time</span></div><div class="pt end"><time>12:24</time><span>Kremenchuk</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Transfer in Przemyśl Główny</b><small>1 h 36 min (14:44 – 16:20)</small></div></div></div><span class="more"><span class="t-more">Details</span><span class="t-less">Collapse</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Train IC 7318<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>Zielona Góra Główna</span><time>06:53</time></li><li class="m out two"><span>Nowa Sól<small class="dw">1 min</small></span><time><b class="ta" title="arrival">07:07</b><b class="td" title="departure">07:08</b></time></li><li class="m out two"><span>Głogów<small class="dw">1 min</small></span><time><b class="ta" title="arrival">07:28</b><b class="td" title="departure">07:29</b></time></li><li class="m out two"><span>Lubin<small class="dw">10 min</small></span><time><b class="ta" title="arrival">07:54</b><b class="td" title="departure">08:04</b></time></li><li class="m out two"><span>Legnica<small class="dw">1 min</small></span><time><b class="ta" title="arrival">08:19</b><b class="td" title="departure">08:20</b></time></li><li class="h two"><span>Wrocław Główny<small class="dw">18 min</small></span><time><b class="ta" title="arrival">08:52</b><b class="td" title="departure">09:10</b></time></li><li class="m two"><span>Opole Główne<small class="dw">2 min</small></span><time><b class="ta" title="arrival">09:50</b><b class="td" title="departure">09:52</b></time></li><li class="m two"><span>Kędzierzyn-Koźle<small class="dw">1 min</small></span><time><b class="ta" title="arrival">10:14</b><b class="td" title="departure">10:15</b></time></li><li class="m two"><span>Gliwice<small class="dw">2 min</small></span><time><b class="ta" title="arrival">10:43</b><b class="td" title="departure">10:45</b></time></li><li class="m two"><span>Zabrze<small class="dw">1 min</small></span><time><b class="ta" title="arrival">10:51</b><b class="td" title="departure">10:52</b></time></li><li class="m two"><span>Chorzów Batory<small class="dw">1 min</small></span><time><b class="ta" title="arrival">11:01</b><b class="td" title="departure">11:02</b></time></li><li class="m two"><span>Katowice<small class="dw">5 min</small></span><time><b class="ta" title="arrival">11:08</b><b class="td" title="departure">11:13</b></time></li><li class="m two"><span>Kraków Główny<small class="dw">5 min</small></span><time><b class="ta" title="arrival">12:16</b><b class="td" title="departure">12:21</b></time></li><li class="m two"><span>Kraków Płaszów<small class="dw">1 min</small></span><time><b class="ta" title="arrival">12:26</b><b class="td" title="departure">12:27</b></time></li><li class="m two"><span>Bochnia<small class="dw">1 min</small></span><time><b class="ta" title="arrival">12:43</b><b class="td" title="departure">12:44</b></time></li><li class="m two"><span>Tarnów<small class="dw">1 min</small></span><time><b class="ta" title="arrival">13:02</b><b class="td" title="departure">13:03</b></time></li><li class="m two"><span>Dębica<small class="dw">1 min</small></span><time><b class="ta" title="arrival">13:19</b><b class="td" title="departure">13:20</b></time></li><li class="m two"><span>Rzeszów Główny<small class="dw">3 min</small></span><time><b class="ta" title="arrival">13:42</b><b class="td" title="departure">13:45</b></time></li><li class="m two"><span>Łańcut<small class="dw">1 min</small></span><time><b class="ta" title="arrival">13:55</b><b class="td" title="departure">13:56</b></time></li><li class="m two"><span>Przeworsk<small class="dw">1 min</small></span><time><b class="ta" title="arrival">14:08</b><b class="td" title="departure">14:09</b></time></li><li class="m two"><span>Jarosław<small class="dw">1 min</small></span><time><b class="ta" title="arrival">14:18</b><b class="td" title="departure">14:19</b></time></li><li class="m two"><span>Przemyśl Zasanie<small class="dw">1 min</small></span><time><b class="ta" title="arrival">14:40</b><b class="td" title="departure">14:41</b></time></li><li class="h"><span>Przemyśl Główny</span><time>14:44</time></li></ul></div><div class="swap">🔁 Transfer in Przemyśl Główny · 1 h 36 min</div></div><div class="stp"><div class="leg"><h4>🚆 Train No. 070К<span class="tb even">📅 Runs on even-numbered dates</span></h4><p class="tl-key">Times: arrival on top, departure below</p><ul class="tl"><li class="h"><span>Przemyśl Główny</span><time>16:20</time></li><li class="m two"><span>Lviv<small class="dw">1 h 10 min</small></span><time><b class="ta" title="arrival">20:20</b><b class="td" title="departure">21:30</b></time></li><li class="m two"><span>Ternopil<small class="dw">4 min</small></span><time><b class="ta" title="arrival">23:24</b><b class="td" title="departure">23:28</b></time></li><li class="m two"><span>Volochysk<small class="dw">2 min</small></span><time><b class="ta" title="arrival">00:29</b><b class="td" title="departure">00:31</b></time></li><li class="m two"><span>Khmelnytskyi<small class="dw">15 min</small></span><time><b class="ta" title="arrival">01:20</b><b class="td" title="departure">01:35</b></time></li><li class="m two"><span>Vinnytsia<small class="dw">3 min</small></span><time><b class="ta" title="arrival">03:32</b><b class="td" title="departure">03:35</b></time></li><li class="m two"><span>Kozyatyn 1<small class="dw">2 min</small></span><time><b class="ta" title="arrival">04:17</b><b class="td" title="departure">04:19</b></time></li><li class="m two"><span>Kyiv<small class="dw">20 min</small></span><time><b class="ta" title="arrival">06:16</b><b class="td" title="departure">06:36</b></time></li><li class="m two"><span>Hrebinka<small class="dw">2 min</small></span><time><b class="ta" title="arrival">08:10</b><b class="td" title="departure">08:12</b></time></li><li class="m two"><span>Lubny<small class="dw">2 min</small></span><time><b class="ta" title="arrival">08:41</b><b class="td" title="departure">08:43</b></time></li><li class="m two"><span>Romodan<small class="dw">57 min</small></span><time><b class="ta" title="arrival">09:06</b><b class="td" title="departure">10:03</b></time></li><li class="m two"><span>Khorol<small class="dw">5 min</small></span><time><b class="ta" title="arrival">10:35</b><b class="td" title="departure">10:40</b></time></li><li class="m two"><span>Veselyi Podil<small class="dw">3 min</small></span><time><b class="ta" title="arrival">11:07</b><b class="td" title="departure">11:10</b></time></li><li class="m two"><span>Hlobyne<small class="dw">3 min</small></span><time><b class="ta" title="arrival">11:39</b><b class="td" title="departure">11:42</b></time></li><li class="h"><span>Kremenchuk</span><time>12:24</time></li></ul></div></div></div></details></div><a class="howbar" href="#buy"><span class="hi" aria-hidden="true">i</span><span><b>How to buy tickets?</b><small>Step-by-step instructions for each route option.</small></span><span class="go">Instructions →</span></a></div>
+    <div id="more"><section class="panel" id="buy"><h2>How to buy tickets</h2>
+<div class="buy one">
+<div><h3>With a transfer in Przemyśl Główny</h3><ol class="steps">
+<li>Open the Ukrzaliznytsia app, choose the route Przemyśl → Kremenchuk and the travel date. Sales open 20 days before departure at 09:00 Kyiv time. Choose the train and pay for the ticket.</li>
+<li>Buy the Wrocław → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app. You can also buy it on koleo.pl or in the KOLEO app.</li>
+<li>After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.</li></ol>
+<a class="btn pri" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Buy the Przemyśl → Kremenchuk ticket in the UZ app</a>
+<a class="btn" href="https://www.intercity.pl/" target="_blank" rel="noopener">Buy the Wrocław → Przemyśl ticket on PKP Intercity</a></div>
+</div>
+<p class="buy-note">Train schedules may change. Check the latest information in the UZ app and on the PKP Intercity website.</p></section></div> <!-- блок «Как купить билеты» лежит в HTML (виден поисковикам без JS), ниже JS добавляет «Ещё маршруты» -->
+</main>
+<div class="wrap"><aside class="ad wide" data-slot="bottom" hidden></aside></div>
+<footer class="wrap" id="site-footer"></footer>
+<script>window.LANG = "en";</script>
+<script src="../config.js"></script>
+<script src="../pages.js"></script>
+<script src="../dict/en.js"></script>
+<script src="../common.js?v=f0c87a9c"></script>
+<script src="../consent.js?v=f0c87a9c"></script>
+<script>
+    const CARDS = {"FROM":"Вроцлав","TO":"Кременчуг","SLICE":false,"HIDE":[],"SPLIT":[],"HAS_DIRECT":false,"HAS_BUY":true,"dh":"Direct train","ds":"no transfers","th":"With a transfer","noH":"No options yet","noP":"Add them in the admin panel.","howq":"How to buy tickets?","hows":"Step-by-step instructions for each route option.","how":"Instructions"}; /* настройки карточек (что показывать на странице); готовый HTML карточек уже лежит в #app (build.js), JS обновляет его свежими данными */
+    const FROM = "Вроцлав", TO = "Кременчуг", BACK = "ua-pl"; // FROM/TO: русские названия, как в шапке карточки в админке
+    
+    const app = document.getElementById("app");
+    const norm = s => String(s || "").trim().toLowerCase();
+    fetch(U + "/rest/v1/options?order=sort", {headers: {apikey: K, Authorization: "Bearer " + K}}).then(r => {
+        if (!r.ok) throw 0;
+        return r.json()
+    }).then(all => {
+        const {list, html} = renderCards(all, CARDS);
+        app.innerHTML = html;
+        /* «Проверено»: самая свежая дата сохранения среди показанных вариантов (в админке есть кнопка «Подтвердить актуальность») */
+        const ck = list.map(x => Date.parse(x.o.updated_at)).filter(Boolean), ce = document.getElementById("chk");
+        if (ck.length && ce) {
+            const d = new Date(Math.max(...ck)), p2 = n => String(n).padStart(2, "0");
+            ce.querySelector("b").textContent = p2(d.getDate()) + "." + p2(d.getMonth() + 1) + "." + d.getFullYear();
+            ce.hidden = false
+        }
+        /* LEADX: если среди вариантов есть пересадка на этой станции, подзаголовок страницы берётся из LEADM (с этой станцией) */
+        const LEADX = "", LEADM = "";
+        if (LEADX && LEADM && list.some(x => x.p.legs.length > 1 && (s => norm(s[s.length - 1].name).startsWith(norm(LEADX)))(x.p.legs[0].stops))) document.getElementById("lead").textContent = LEADM;
+        if (!list.length) return;
+        
+        /*B*/document.querySelectorAll(".opt[data-b"+"] .swap").forEach(s => s.insertAdjacentHTML("afterend", `<div class="swap border">🛂 Border control takes place in Przemyśl before departure</div>`));/*/B*/
+    }).catch(() => {
+        if (!app.querySelector(".opt")) app.innerHTML = `<div class="panel"><h2>Could not load the data</h2><p>Please refresh the page later.</p></div>` /* карточки из сборки остаются, если база недоступна */
+    });
+    document.getElementById("more").insertAdjacentHTML("beforeend", moreRoutes({h: "More routes", rev: "Return route", from: "More routes from %s", to: "More routes to %s", dir: "All routes in this direction", all: "All countries", home: "./", hash: "pl-ua"}));
+</script>
+</body>
+</html>
