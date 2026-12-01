@@ -351,7 +351,7 @@ for (const l of LANGS) {
 let LM = {}; try { LM = JSON.parse(fs.readFileSync("sitemap-lastmod.json", "utf8")) } catch (e) {}
 const today = new Date().toISOString().slice(0, 10), LMN = {};
 const sm = SM.map(p => {
-  const h = require("crypto").createHash("md5").update(p.body.replace(/<!-- build .*?-->/g, "").replace(/\?v=[0-9a-f]{8}/g, "")).digest("hex").slice(0, 12);
+  const h = require("crypto").createHash("md5").update(p.body.replace(/<!-- build .*?-->/g, "").replace(/\?v=[0-9a-f]{8}/g, "").replace(/\r?\n *<link rel="(?:icon|apple-touch-icon)"[^>]*>/g, "")).digest("hex").slice(0, 12);
   LMN[p.loc] = LM[p.loc] && LM[p.loc].h === h ? LM[p.loc] : {h, d: today};
   return `<url><loc>${p.loc}</loc><lastmod>${LMN[p.loc].d}</lastmod>\n${p.alts.map(([x, u]) => `  <xhtml:link rel="alternate" hreflang="${x}" href="${u}"/>`).join("\n")}\n  <xhtml:link rel="alternate" hreflang="x-default" href="${p.alts[0][1]}"/></url>`
 });
