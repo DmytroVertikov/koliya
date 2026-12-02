@@ -1557,7 +1557,7 @@ document.addEventListener("input", e => {
     const t = e.target, tr = t.closest && t.closest("#rows tr"); if (!tr) return;
     const r = TD.rows[+tr.dataset.i], f = t.dataset.f;
     if (f === "chk") { r.chk = t.checked; tr.classList.toggle("chk", t.checked) }
-    else if (f) { r[f] = t.value; if (f === "name") { t.classList.toggle("bad", !!t.value && !findStation(t.value)); drawUnk() } }
+    else if (f) { r[f] = t.value; if (f === "name") { t.classList.toggle("bad", !!t.value && !findStation(t.value)); if (!r.id) reuseStops(); drawUnk() } }
     markDirty(); computed();
     /* набрали время целиком — сразу следующее поле */
     if ((f === "arr" || f === "dep") && e.inputType === "insertText" && t.value.length === 5 && toM(t.value) != null) nextField(t, "#rows input.tm:not([disabled])")
