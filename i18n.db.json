@@ -745,10 +745,38 @@
    "in_ru": "в Берлине",
    "in_uk": "у Берліні",
    "in_pl": "w Berlinie",
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
+   "short_ru": "Берлин",
+   "short_uk": "Берлін",
+   "short_en": "Berlin",
+   "short_pl": "Berlin",
+   "aliases": []
+  },
+  {
+   "name_ru": "Берлин-Восточный",
+   "name_uk": "Берлін-Східний",
+   "name_en": "Berlin Ostbahnhof",
+   "name_pl": "Berlin Ostbahnhof",
+   "in_ru": "в Берлине",
+   "in_uk": "у Берліні",
+   "in_pl": "w Berlinie",
+   "short_ru": "Берлин",
+   "short_uk": "Берлін",
+   "short_en": "Berlin",
+   "short_pl": "Berlin",
+   "aliases": []
+  },
+  {
+   "name_ru": "Берлин-Зоологический Сад",
+   "name_uk": "Берлін-Зоологічний Сад",
+   "name_en": "Berlin Zoologischer Garten",
+   "name_pl": "Berlin Zoologischer Garten",
+   "in_ru": "в Берлине",
+   "in_uk": "у Берліні",
+   "in_pl": "w Berlinie",
+   "short_ru": "Берлин",
+   "short_uk": "Берлін",
+   "short_en": "Berlin",
+   "short_pl": "Berlin",
    "aliases": []
   },
   {
@@ -771,6 +799,34 @@
     "Берлін",
     "Berlin"
    ]
+  },
+  {
+   "name_ru": "Берлин-Осткройц",
+   "name_uk": "Берлін-Осткройц",
+   "name_en": "Berlin Ostkreuz",
+   "name_pl": "Berlin Ostkreuz",
+   "in_ru": "в Берлине",
+   "in_uk": "у Берліні",
+   "in_pl": "w Berlinie",
+   "short_ru": "Берлин",
+   "short_uk": "Берлін",
+   "short_en": "Berlin",
+   "short_pl": "Berlin",
+   "aliases": []
+  },
+  {
+   "name_ru": "Берлин-Шарлоттенбург",
+   "name_uk": "Берлін-Шарлоттенбург",
+   "name_en": "Berlin-Charlottenburg",
+   "name_pl": "Berlin-Charlottenburg",
+   "in_ru": "в Берлине",
+   "in_uk": "у Берліні",
+   "in_pl": "w Berlinie",
+   "short_ru": "Берлин",
+   "short_uk": "Берлін",
+   "short_en": "Berlin",
+   "short_pl": "Berlin",
+   "aliases": []
   },
   {
    "name_ru": "Бжег",
@@ -1449,8 +1505,8 @@
   {
    "name_ru": "Городище",
    "name_uk": "Городище",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Horodyshche",
+   "name_pl": "Horodyszcze",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -1491,8 +1547,8 @@
   {
    "name_ru": "Гречаны",
    "name_uk": "Гречани",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Hrechany",
+   "name_pl": "Hreczany",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -2362,8 +2418,8 @@
   {
    "name_ru": "Корсунь",
    "name_uk": "Корсунь",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Korsun",
+   "name_pl": "Korsuń",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -2568,6 +2624,20 @@
    "in_ru": "в Кшиже",
    "in_uk": "у Кшижі",
    "in_pl": "w Krzyżu",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Кэлэрашь",
+   "name_uk": "Келераші",
+   "name_en": "Călărași",
+   "name_pl": "Călărași",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -3113,8 +3183,8 @@
   {
    "name_ru": "Одесса-Главная",
    "name_uk": "Одеса-Головна",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Odesa-Holovna",
+   "name_pl": "Odessa Główna",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -3400,8 +3470,8 @@
   {
    "name_ru": "Подволочиск",
    "name_uk": "Підволочиськ",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Pidvolochysk",
+   "name_pl": "Podwołoczyska",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -3675,6 +3745,20 @@
    "name_uk": "Ревака",
    "name_en": "Revaca",
    "name_pl": "Revaca",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Редиул-Маре",
+   "name_uk": "Редіул-Маре",
+   "name_en": "Rediul Mare",
+   "name_pl": "Rediul Mare",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -5164,6 +5248,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-02T19:53:10.013475+00:00"
+  "updated": "2026-12-02T21:00:02.427706+00:00"
  }
 }
