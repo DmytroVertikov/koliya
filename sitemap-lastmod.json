@@ -1,18 +1,18 @@
 {
  "https://koliya.org/kyiv-warsaw.html": {
-  "h": "5fe0e1da3a0b",
+  "h": "58d97f6e0d52",
   "d": "2026-12-02"
  },
  "https://koliya.org/uk/kyiv-warsaw.html": {
-  "h": "05f33cecc787",
+  "h": "6cdd3582fd4b",
   "d": "2026-12-02"
  },
  "https://koliya.org/en/kyiv-warsaw.html": {
-  "h": "b99bfdd7bd60",
+  "h": "f8a25a9ff49e",
   "d": "2026-12-02"
  },
  "https://koliya.org/pl/kyiv-warsaw.html": {
-  "h": "6083f4e70923",
+  "h": "016fce06a3b9",
   "d": "2026-12-02"
  },
  "https://koliya.org/warsaw-kyiv.html": {
@@ -1120,19 +1120,19 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/budapest-dnipro.html": {
-  "h": "88921249df0b",
+  "h": "014d7d6ef3f1",
   "d": "2026-12-02"
  },
  "https://koliya.org/uk/budapest-dnipro.html": {
-  "h": "b441b79dc733",
+  "h": "5a52d1635fc5",
   "d": "2026-12-02"
  },
  "https://koliya.org/en/budapest-dnipro.html": {
-  "h": "dc512a3f7d05",
+  "h": "76796b4b4caa",
   "d": "2026-12-02"
  },
  "https://koliya.org/pl/budapest-dnipro.html": {
-  "h": "dc3b05478855",
+  "h": "aee375fec847",
   "d": "2026-12-02"
  },
  "https://koliya.org/budapest-kharkiv.html": {
@@ -1152,35 +1152,35 @@
   "d": "2026-12-02"
  },
  "https://koliya.org/budapest-odesa.html": {
-  "h": "0eb6dee80f46",
+  "h": "5779281b23fe",
   "d": "2026-12-02"
  },
  "https://koliya.org/uk/budapest-odesa.html": {
-  "h": "95ff758bbd43",
+  "h": "f8c0e8b318c5",
   "d": "2026-12-02"
  },
  "https://koliya.org/en/budapest-odesa.html": {
-  "h": "c8270afee90d",
+  "h": "3c6486516a4c",
   "d": "2026-12-02"
  },
  "https://koliya.org/pl/budapest-odesa.html": {
-  "h": "7256cb3b53b4",
+  "h": "9dbb4dd57f46",
   "d": "2026-12-02"
  },
  "https://koliya.org/dnipro-budapest.html": {
-  "h": "41579a3df623",
+  "h": "bf60e4415a46",
   "d": "2026-12-02"
  },
  "https://koliya.org/uk/dnipro-budapest.html": {
-  "h": "40cdcba4a139",
+  "h": "bb83d983172c",
   "d": "2026-12-02"
  },
  "https://koliya.org/en/dnipro-budapest.html": {
-  "h": "5ad8e1d8ce29",
+  "h": "1bfea9af9b1e",
   "d": "2026-12-02"
  },
  "https://koliya.org/pl/dnipro-budapest.html": {
-  "h": "dabbb43385e8",
+  "h": "0d8110a2842e",
   "d": "2026-12-02"
  },
  "https://koliya.org/dnipro-prague.html": {
@@ -1296,20 +1296,20 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/prague-dnipro.html": {
-  "h": "531cde7c65f1",
-  "d": "2026-11-20"
+  "h": "6feb010be029",
+  "d": "2026-12-02"
  },
  "https://koliya.org/uk/prague-dnipro.html": {
-  "h": "18a3ab02838d",
-  "d": "2026-11-20"
+  "h": "2f9ae0955115",
+  "d": "2026-12-02"
  },
  "https://koliya.org/en/prague-dnipro.html": {
-  "h": "a65051e012c3",
-  "d": "2026-11-20"
+  "h": "ea4517afa26b",
+  "d": "2026-12-02"
  },
  "https://koliya.org/pl/prague-dnipro.html": {
-  "h": "27311d41ea37",
-  "d": "2026-11-20"
+  "h": "d2c4fccc597f",
+  "d": "2026-12-02"
  },
  "https://koliya.org/prague-kharkiv.html": {
   "h": "c58650c9df18",
@@ -1344,20 +1344,20 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/vienna-dnipro.html": {
-  "h": "f8570c270eaf",
-  "d": "2026-11-20"
+  "h": "ac45a593bac0",
+  "d": "2026-12-02"
  },
  "https://koliya.org/uk/vienna-dnipro.html": {
-  "h": "4f4cd6fad92e",
-  "d": "2026-11-20"
+  "h": "b910fd4f7f49",
+  "d": "2026-12-02"
  },
  "https://koliya.org/en/vienna-dnipro.html": {
-  "h": "7544fb684722",
-  "d": "2026-11-20"
+  "h": "4583c9a1055e",
+  "d": "2026-12-02"
  },
  "https://koliya.org/pl/vienna-dnipro.html": {
-  "h": "088d06b4a2c4",
-  "d": "2026-11-20"
+  "h": "36d79e3cb46f",
+  "d": "2026-12-02"
  },
  "https://koliya.org/vienna-kharkiv.html": {
   "h": "d430c3315529",
@@ -1440,20 +1440,20 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/prague-lviv.html": {
-  "h": "f4621c16e81d",
-  "d": "2026-11-20"
+  "h": "f19e5a137f5d",
+  "d": "2026-12-02"
  },
  "https://koliya.org/uk/prague-lviv.html": {
-  "h": "564461fef05b",
-  "d": "2026-11-20"
+  "h": "3651ad77354b",
+  "d": "2026-12-02"
  },
  "https://koliya.org/en/prague-lviv.html": {
-  "h": "e55399cfdc6a",
-  "d": "2026-11-20"
+  "h": "fb441ef0d1ba",
+  "d": "2026-12-02"
  },
  "https://koliya.org/pl/prague-lviv.html": {
-  "h": "ac7c2a2b88a8",
-  "d": "2026-11-20"
+  "h": "e8fb270be86a",
+  "d": "2026-12-02"
  },
  "https://koliya.org/kremenchuk-budapest.html": {
   "h": "4cd360f0ed5e",
@@ -1472,19 +1472,19 @@
   "d": "2026-12-02"
  },
  "https://koliya.org/kremenchuk-prague.html": {
-  "h": "f1d143c9be57",
+  "h": "d8160896190c",
   "d": "2026-12-02"
  },
  "https://koliya.org/uk/kremenchuk-prague.html": {
-  "h": "e41f6e4e18cd",
+  "h": "61585bab5d7b",
   "d": "2026-12-02"
  },
  "https://koliya.org/en/kremenchuk-prague.html": {
-  "h": "9bb298a26b9c",
+  "h": "29fe3ee0295c",
   "d": "2026-12-02"
  },
  "https://koliya.org/pl/kremenchuk-prague.html": {
-  "h": "061fea106ff6",
+  "h": "db35470a5eb3",
   "d": "2026-12-02"
  },
  "https://koliya.org/prague-kremenchuk.html": {
