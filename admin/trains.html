@@ -1321,13 +1321,13 @@ function trainEditor() {
         const had = TD.rows.some(x => x.name || x.arr || x.dep);
         if (had && !confirm("Заменить текущие станции (" + TD.rows.length + ") распознанными (" + r.rows.length + ")?")) return;
         let unk = 0;
-        const pool = TD.rows.filter(x => x.id), used = new Set();
+        /* запоминаем прежние остановки (id + станция): их нужно вернуть строкам и после «Добавить в справочник», когда станция появится позже */
+        TD.pool = (TD.pool || []).filter(o => !TD.rows.some(x => x.id === o.id)).concat(TD.rows.filter(x => x.id).map(o => ({id: o.id, sid: (findStation(o.name) || {}).id})));
         TD.rows = r.rows.map(x => {
             const s = stationAny(x.name); if (!s) unk++;
-            /* та же станция, что уже была в поезде, остаётся той же остановкой (на неё ссылаются варианты), иначе база пересоздала бы остановки */
-            const old = s && pool.find(o => !used.has(o.id) && (findStation(o.name) || {}).id === s.id); if (old) used.add(old.id);
-            return {id: old ? old.id : undefined, name: s ? s.name_ru : x.name, arr: x.arr, dep: x.dep, chk: !!x.chk}
+            return {id: undefined, name: s ? s.name_ru : x.name, arr: x.arr, dep: x.dep, chk: !!x.chk}
         });
+        reuseStops();
         if (r.number && !$("#tnum").value.trim()) { $("#tnum").value = r.number; T.number = r.number }
         markDirty(); drawRows();
         $("#imp").style.display = "";
@@ -1339,6 +1339,16 @@ function trainEditor() {
         try { await db("DELETE", "trains?id=eq." + TSEL); TSEL = null; await load(); toast("Удалён"); viewTrains() }
         catch (e) { showErr($("#terr"), e.message.includes("foreign key") ? "Поезд используется в вариантах, сначала уберите его оттуда" : e) }
     }
+}
+/* строки без id получают id прежней остановки той же станции (на неё ссылаются варианты), иначе база пересоздала бы остановки */
+function reuseStops() {
+    const used = new Set(TD.rows.filter(r => r.id).map(r => r.id));
+    TD.rows.forEach(r => {
+        if (r.id) return;
+        const st = findStation((r.name || "").trim()); if (!st) return;
+        const old = (TD.pool || []).find(o => !used.has(o.id) && o.sid === st.id);
+        if (old) { r.id = old.id; used.add(old.id) }
+    })
 }
 function drawRows() {
     const rows = TD.rows, n = rows.length;
@@ -1386,6 +1396,7 @@ async function addStations(names) {
         }
         await load();
         TD.rows.forEach(r => { const it = items.find(x => x.src.toLowerCase() === (r.name || "").trim().toLowerCase()); if (it) r.name = (it.ex || {}).name_ru || it.ru });
+        reuseStops();
         const dl = $("#stl"); if (dl) dl.innerHTML = ST.map(s => `<option value="${esc(s.name_ru)}">`).join("");
         if (box) box.innerHTML = "";
         markDirty(); drawRows();
