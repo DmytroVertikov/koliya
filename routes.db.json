@@ -8423,26 +8423,26 @@
     "texts": {
       "en": {
         "h1": "By train: Budapest → Kharkiv",
-        "desc": "Trains Budapest — Kharkiv with a change in Kyiv and Lviv and Mukachevo: times, stations, duration.",
-        "lead": "Train timetable Budapest — Kharkiv: connections with a change in Kyiv and Lviv and Mukachevo. Journey time, stops and ticket information.",
+        "desc": "Trains Budapest — Kharkiv with a change in Kyiv, Lviv and Mukachevo: times, stations, duration.",
+        "lead": "Train timetable Budapest — Kharkiv: connections with a change in Kyiv, Lviv and Mukachevo. Journey time, stops and ticket information.",
         "title": "Budapest → Kharkiv by train | Koliya"
       },
       "pl": {
         "h1": "Pociągiem: Budapest → Charków",
-        "desc": "Pociągi Budapest — Charków z przesiadką w Kijowie i Lwowie i Mukaczewie: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Budapest — Charków: połączenia z przesiadką w Kijowie i Lwowie i Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "desc": "Pociągi Budapest — Charków z przesiadką w Kijowie, Lwowie i Mukaczewie: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Budapest — Charków: połączenia z przesiadką w Kijowie, Lwowie i Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
         "title": "Budapest → Charków pociągiem | Koliya"
       },
       "ru": {
         "h1": "Поездом: Будапешт → Харьков",
-        "desc": "Поезда Будапешт — Харьков с пересадкой в Киеве и Львове и Мукачево: время, станции, длительность.",
-        "lead": "Расписание поездов Будапешт — Харьков: варианты с пересадкой в Киеве и Львове и Мукачево. Время в пути, остановки и информация о покупке билетов.",
+        "desc": "Поезда Будапешт — Харьков с пересадкой в Киеве, Львове и Мукачево: время, станции, длительность.",
+        "lead": "Расписание поездов Будапешт — Харьков: варианты с пересадкой в Киеве, Львове и Мукачево. Время в пути, остановки и информация о покупке билетов.",
         "title": "Будапешт → Харьков поездом | Колія"
       },
       "uk": {
         "h1": "Потягом: Будапешт → Харків",
-        "desc": "Поїзди Будапешт — Харків з пересадкою у Києві та Львові та Мукачеві: час, станції, тривалість.",
-        "lead": "Розклад поїздів Будапешт — Харків: варіанти з пересадкою у Києві та Львові та Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "desc": "Поїзди Будапешт — Харків з пересадкою у Києві, Львові та Мукачеві: час, станції, тривалість.",
+        "lead": "Розклад поїздів Будапешт — Харків: варіанти з пересадкою у Києві, Львові та Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "title": "Будапешт → Харків потягом | Колія"
       }
     },
@@ -8610,7 +8610,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-17T20:16:15.124235+00:00"
+    "updated_at": "2026-12-03T09:20:06.112082+00:00"
   },
   {
     "id": "budapest_odesa",
@@ -8812,26 +8812,26 @@
     "texts": {
       "en": {
         "h1": "By train: Dnipro → Budapest",
-        "desc": "Trains Dnipro — Budapest with a change in Kyiv and Mukachevo and Chop: times, stations, duration.",
-        "lead": "Train timetable Dnipro — Budapest: connections with a change in Kyiv and Mukachevo and Chop. Journey time, stops and ticket information.",
+        "desc": "Trains Dnipro — Budapest with a change in Kyiv, Mukachevo and Chop: times, stations, duration.",
+        "lead": "Train timetable Dnipro — Budapest: connections with a change in Kyiv, Mukachevo and Chop. Journey time, stops and ticket information.",
         "title": "Dnipro → Budapest by train | Koliya"
       },
       "pl": {
         "h1": "Pociągiem: Dnipro → Budapest",
-        "desc": "Pociągi Dnipro — Budapest z przesiadką w Kijowie i Mukaczewie i Czopie: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Dnipro — Budapest: połączenia z przesiadką w Kijowie i Mukaczewie i Czopie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "desc": "Pociągi Dnipro — Budapest z przesiadką w Kijowie, Mukaczewie i Czopie: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Dnipro — Budapest: połączenia z przesiadką w Kijowie, Mukaczewie i Czopie. Czas podróży, postoje i informacje o zakupie biletów.",
         "title": "Dnipro → Budapest pociągiem | Koliya"
       },
       "ru": {
         "h1": "Поездом: Днепр → Будапешт",
-        "desc": "Поезда Днепр — Будапешт с пересадкой в Киеве и Мукачево и Чопе: время, станции, длительность.",
-        "lead": "Расписание поездов Днепр — Будапешт: варианты с пересадкой в Киеве и Мукачево и Чопе. Время в пути, остановки и информация о покупке билетов.",
+        "desc": "Поезда Днепр — Будапешт с пересадкой в Киеве, Мукачево и Чопе: время, станции, длительность.",
+        "lead": "Расписание поездов Днепр — Будапешт: варианты с пересадкой в Киеве, Мукачево и Чопе. Время в пути, остановки и информация о покупке билетов.",
         "title": "Днепр → Будапешт поездом | Колія"
       },
       "uk": {
         "h1": "Потягом: Дніпро → Будапешт",
-        "desc": "Поїзди Дніпро — Будапешт з пересадкою у Києві та Мукачеві та Чопі: час, станції, тривалість.",
-        "lead": "Розклад поїздів Дніпро — Будапешт: варіанти з пересадкою у Києві та Мукачеві та Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "desc": "Поїзди Дніпро — Будапешт з пересадкою у Києві, Мукачеві та Чопі: час, станції, тривалість.",
+        "lead": "Розклад поїздів Дніпро — Будапешт: варіанти з пересадкою у Києві, Мукачеві та Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "title": "Дніпро → Будапешт потягом | Колія"
       }
     },
@@ -8999,7 +8999,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-17T10:03:29.162917+00:00"
+    "updated_at": "2026-12-03T09:20:06.112082+00:00"
   },
   {
     "id": "dnipro_prague",
@@ -9319,26 +9319,26 @@
     "texts": {
       "en": {
         "h1": "By train: Kharkiv → Budapest",
-        "desc": "Trains Kharkiv — Budapest with a change in Kyiv and Lviv and Mukachevo: times, stations, duration.",
-        "lead": "Train timetable Kharkiv — Budapest: connections with a change in Kyiv and Lviv and Mukachevo. Journey time, stops and ticket information.",
+        "desc": "Trains Kharkiv — Budapest with a change in Kyiv, Lviv and Mukachevo: times, stations, duration.",
+        "lead": "Train timetable Kharkiv — Budapest: connections with a change in Kyiv, Lviv and Mukachevo. Journey time, stops and ticket information.",
         "title": "Kharkiv → Budapest by train | Koliya"
       },
       "pl": {
         "h1": "Pociągiem: Charków → Budapest",
-        "desc": "Pociągi Charków — Budapest z przesiadką w Kijowie i Lwowie i Mukaczewie: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Charków — Budapest: połączenia z przesiadką w Kijowie i Lwowie i Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "desc": "Pociągi Charków — Budapest z przesiadką w Kijowie, Lwowie i Mukaczewie: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Charków — Budapest: połączenia z przesiadką w Kijowie, Lwowie i Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
         "title": "Charków → Budapest pociągiem | Koliya"
       },
       "ru": {
         "h1": "Поездом: Харьков → Будапешт",
-        "desc": "Поезда Харьков — Будапешт с пересадкой в Киеве и Львове и Мукачево: время, станции, длительность.",
-        "lead": "Расписание поездов Харьков — Будапешт: варианты с пересадкой в Киеве и Львове и Мукачево. Время в пути, остановки и информация о покупке билетов.",
+        "desc": "Поезда Харьков — Будапешт с пересадкой в Киеве, Львове и Мукачево: время, станции, длительность.",
+        "lead": "Расписание поездов Харьков — Будапешт: варианты с пересадкой в Киеве, Львове и Мукачево. Время в пути, остановки и информация о покупке билетов.",
         "title": "Харьков → Будапешт поездом | Колія"
       },
       "uk": {
         "h1": "Потягом: Харків → Будапешт",
-        "desc": "Поїзди Харків — Будапешт з пересадкою у Києві та Львові та Мукачеві: час, станції, тривалість.",
-        "lead": "Розклад поїздів Харків — Будапешт: варіанти з пересадкою у Києві та Львові та Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "desc": "Поїзди Харків — Будапешт з пересадкою у Києві, Львові та Мукачеві: час, станції, тривалість.",
+        "lead": "Розклад поїздів Харків — Будапешт: варіанти з пересадкою у Києві, Львові та Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "title": "Харків → Будапешт потягом | Колія"
       }
     },
@@ -9506,7 +9506,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-17T20:16:15.124235+00:00"
+    "updated_at": "2026-12-03T09:20:06.112082+00:00"
   },
   {
     "id": "kharkiv_prague",

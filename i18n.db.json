@@ -1865,20 +1865,6 @@
    "aliases": []
   },
   {
-   "name_ru": "Запорожье",
-   "name_uk": "Запоріжжя",
-   "name_en": "Zaporizhzhia",
-   "name_pl": "Zaporoże",
-   "in_ru": "в Запорожье",
-   "in_uk": "у Запоріжжі",
-   "in_pl": "w Zaporożu",
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
-  },
-  {
    "name_ru": "Захонь",
    "name_uk": "Захонь",
    "name_en": "Záhony",
@@ -3181,20 +3167,6 @@
    "aliases": []
   },
   {
-   "name_ru": "Одесса-Главная",
-   "name_uk": "Одеса-Головна",
-   "name_en": "Odesa-Holovna",
-   "name_pl": "Odessa Główna",
-   "in_ru": null,
-   "in_uk": null,
-   "in_pl": null,
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
-  },
-  {
    "name_ru": "Олава",
    "name_uk": "Олава",
    "name_en": "Oława",
@@ -3741,20 +3713,6 @@
    "aliases": []
   },
   {
-   "name_ru": "Ревака",
-   "name_uk": "Ревака",
-   "name_en": "Revaca",
-   "name_pl": "Revaca",
-   "in_ru": null,
-   "in_uk": null,
-   "in_pl": null,
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
-  },
-  {
    "name_ru": "Редиул-Маре",
    "name_uk": "Редіул-Маре",
    "name_en": "Rediul Mare",
@@ -4266,20 +4224,6 @@
    "in_ru": "в Сулехуве",
    "in_uk": "у Сулехові",
    "in_pl": "w Sulechowie",
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
-  },
-  {
-   "name_ru": "Сучава",
-   "name_uk": "Сучава",
-   "name_en": "Suceava",
-   "name_pl": "Suczawa",
-   "in_ru": "в Сучаве",
-   "in_uk": "у Сучаві",
-   "in_pl": "w Suczawie",
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -5248,6 +5192,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-02T21:00:02.427706+00:00"
+  "updated": "2026-12-03T09:20:06.112082+00:00"
  }
 }
