@@ -8103,10 +8103,10 @@
               "uk": "Придбайте квиток Прага → Перемишль на поїзди EC та IC в чеського перевізника České dráhy (ČD) — на cd.cz або в застосунку ČD My Train (Můj vlak)."
             },
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 20 days before departure at 09:00 Kyiv time. Choose train 052Л and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 052Л i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 052Л и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 052Л і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 20 days before departure at 09:00 Kyiv time. Choose train 052К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 052К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 052К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 052К і сплатіть квиток."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8154,10 +8154,10 @@
               "uk": "Придбайте квиток Прага → Перемишль на поїзд RJ чеського перевізника RegioJet — на офіційному сайті regiojet.cz або в застосунку RegioJet."
             },
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 20 days before departure at 09:00 Kyiv time. Choose train 716Л and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 716Л i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 716Л и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 716Л і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 20 days before departure at 09:00 Kyiv time. Choose train 706Л and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 706Л i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 706Л и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 706Л і сплатіть квиток."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8221,7 +8221,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-13T12:44:27.684265+00:00"
+    "updated_at": "2026-12-03T20:13:12.273401+00:00"
   },
   {
     "id": "budapest_dnipro",
@@ -9678,39 +9678,6 @@
     "updated_at": "2026-11-16T15:44:48.675244+00:00"
   },
   {
-    "id": "kharkiv_vienna",
-    "file": "kharkiv-vienna.html",
-    "from_name": "Харьков",
-    "to_name": "Вена",
-    "route": "ua-at",
-    "back": "at-ua",
-    "rev": "vienna-kharkiv.html",
-    "kind": "transfer",
-    "x": "Перемышль Главный",
-    "border": null,
-    "like_id": "kw",
-    "names": {
-      "Вена": {
-        "en": "Wien Hbf",
-        "pl": "Wiedeń Główny",
-        "uk": "Відень-Головна"
-      },
-      "Харьков": {
-        "en": "Kharkiv",
-        "pl": "Charków",
-        "uk": "Харків"
-      }
-    },
-    "extra": {},
-    "sort": 1000,
-    "active": true,
-    "created_at": "2026-11-26T20:29:39.866121+00:00",
-    "texts": {},
-    "popular": false,
-    "buy": null,
-    "updated_at": "2026-11-26T20:29:39.866121+00:00"
-  },
-  {
     "id": "odesa_budapest",
     "file": "odesa-budapest.html",
     "from_name": "Одесса",
@@ -10675,39 +10642,6 @@
       ]
     },
     "updated_at": "2026-11-18T12:47:35.91422+00:00"
-  },
-  {
-    "id": "vienna_kharkiv",
-    "file": "vienna-kharkiv.html",
-    "from_name": "Вена",
-    "to_name": "Харьков",
-    "route": "at-ua",
-    "back": "ua-at",
-    "rev": "kharkiv-vienna.html",
-    "kind": "transfer",
-    "x": "Перемышль Главный",
-    "border": null,
-    "like_id": "wk",
-    "names": {
-      "Вена": {
-        "en": "Wien Hbf",
-        "pl": "Wiedeń Główny",
-        "uk": "Відень-Головна"
-      },
-      "Харьков": {
-        "en": "Kharkiv",
-        "pl": "Charków",
-        "uk": "Харків"
-      }
-    },
-    "extra": {},
-    "sort": 1000,
-    "active": true,
-    "created_at": "2026-11-26T20:29:39.866121+00:00",
-    "texts": {},
-    "popular": false,
-    "buy": null,
-    "updated_at": "2026-11-26T20:29:39.866121+00:00"
   },
   {
     "id": "budapest_lviv",

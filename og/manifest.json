@@ -1872,30 +1872,6 @@
   "b": "Praga"
  },
  {
-  "f": "og/ru/kharkiv-vienna.jpg",
-  "l": "ru",
-  "a": "Харьков",
-  "b": "Вена"
- },
- {
-  "f": "og/uk/kharkiv-vienna.jpg",
-  "l": "uk",
-  "a": "Харків",
-  "b": "Відень"
- },
- {
-  "f": "og/en/kharkiv-vienna.jpg",
-  "l": "en",
-  "a": "Kharkiv",
-  "b": "Vienna"
- },
- {
-  "f": "og/pl/kharkiv-vienna.jpg",
-  "l": "pl",
-  "a": "Charków",
-  "b": "Wiedeń"
- },
- {
   "f": "og/ru/odesa-budapest.jpg",
   "l": "ru",
   "a": "Одесса",
@@ -2038,30 +2014,6 @@
   "l": "pl",
   "a": "Wiedeń",
   "b": "Dnipro"
- },
- {
-  "f": "og/ru/vienna-kharkiv.jpg",
-  "l": "ru",
-  "a": "Вена",
-  "b": "Харьков"
- },
- {
-  "f": "og/uk/vienna-kharkiv.jpg",
-  "l": "uk",
-  "a": "Відень",
-  "b": "Харків"
- },
- {
-  "f": "og/en/vienna-kharkiv.jpg",
-  "l": "en",
-  "a": "Vienna",
-  "b": "Kharkiv"
- },
- {
-  "f": "og/pl/vienna-kharkiv.jpg",
-  "l": "pl",
-  "a": "Wiedeń",
-  "b": "Charków"
  },
  {
   "f": "og/ru/budapest-lviv.jpg",
