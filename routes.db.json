@@ -7768,10 +7768,10 @@
         },
         {
           "h": {
-            "en": "With a transfer in Chop or Mukachevo",
-            "pl": "Z przesiadką w Czopie lub Mukaczewie",
-            "ru": "С пересадкой в Чопе или Мукачево",
-            "uk": "З пересадкою у Чопі або Мукачеві"
+            "en": "With a transfer in Chop",
+            "pl": "Z przesiadką w Czopie",
+            "ru": "С пересадкой в Чопе",
+            "uk": "З пересадкою у Чопі"
           },
           "btns": [
             {
@@ -7797,10 +7797,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the train you need on the Ukrainian part of the route (Kyiv → Chop or Kyiv → Mukachevo) and set the travel date. Sales open 20 days before departure, at 08:00 Kyiv time. Pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz odpowiedni pociąg na ukraińskim odcinku trasy (Kijów → Czop lub Kijów → Mukaczewo) i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите нужный поезд на украинском участке маршрута (Киев → Чоп или Киев → Мукачево) и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть потрібний поїзд на українській ділянці маршруту (Київ → Чоп або Київ → Мукачево) та вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, select the Kyiv → Chop route, and choose your travel date. Ticket sales open 20 days before departure at 08:00 Kyiv time. Select your preferred train and pay for the ticket.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Kijów → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem o godzinie 08:00 czasu kijowskiego. Wybierz odpowiedni pociąg i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Чоп и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите нужный поезд и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Київ → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть потрібний поїзд і оплатіть квиток."
             },
             {
               "en": "Trains on the Hungarian section (Chop → Budapest and Mukachevo → Budapest) depart the next day, so ticket sales for them in the Ukrzaliznytsia app open the following day. You can also buy the ticket in advance from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are usually cheaper.",
@@ -7819,7 +7819,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
+    "updated_at": "2026-12-03T09:29:56.23914+00:00"
   },
   {
     "id": "budapest_kyiv",
