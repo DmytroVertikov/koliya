@@ -1370,7 +1370,12 @@ function unknownNames() {
     TD.rows.forEach(r => { const n = (r.name || "").trim(), k = n.toLowerCase(); if (n && !findStation(n) && !seen.has(k)) { seen.add(k); out.push(n) } });
     return out
 }
-let UNKTZ = "1";
+let UNKTZ = "auto"; /* "auto": пояс как у ближайшей известной станции поезда (Украина, Молдова, Румыния — UTC+2, Польша, Венгрия и др. — UTC+1) */
+function nearestTz(name) {
+    const R = TD.rows, k = R.findIndex(r => (r.name || "").trim().toLowerCase() === name.trim().toLowerCase());
+    for (let d = 1; k >= 0 && d < R.length; d++) for (const j of [k - d, k + d]) { const st = R[j] && findStation(R[j].name); if (st && st.tz_hours) return st.tz_hours }
+    return 1
+}
 const UNKED = {}; /* правки в панели «Нет в справочнике»: ключ — название как в таблице */
 const unkNote = ru => sameRu(ru) ? '<span class="chip gr">уже есть в справочнике: станция будет привязана, дубль не создаётся</span>' : "";
 const unkVal = n => UNKED[n.toLowerCase()] || (isLatin(n) ? {ru: plTranslit(n, "ru"), uk: hasCyr(n) && hasUkLetters(n) ? n : plTranslit(n, "uk")} : {ru: ukToRu(n), uk: hasUkLetters(n) ? n : ""});
@@ -1380,7 +1385,7 @@ function drawUnk() {
     if (!u.length) { box.innerHTML = ""; return }
     box.innerHTML = `<div class="unk"><div class="unkl"><b>Нет в справочнике:</b> <span class="muted">названия по-русски и по-украински подставлены автоматически (приблизительно), поправьте при необходимости</span></div>
         <table class="g unkt"><thead><tr><th>Как в источнике</th><th>По-русски</th><th>По-украински</th><th></th></tr></thead><tbody>${u.map((n, i) => { const v = unkVal(n); return `<tr data-i="${i}"><td>${esc(n)}</td><td><input type="text" data-f="ru" value="${esc(v.ru)}"><div class="ust">${unkNote(v.ru)}</div></td><td><input type="text" data-f="uk" value="${esc(v.uk)}"></td><td><button data-a="one" title="Добавить только эту станцию">+ Добавить</button></td></tr>` }).join("")}</tbody></table>
-        <div class="unka"><label>Часовой пояс <select id="unktz"><option value="1" ${UNKTZ === "1" ? "selected" : ""}>UTC+1</option><option value="2" ${UNKTZ === "2" ? "selected" : ""}>UTC+2</option></select></label>
+        <div class="unka"><label>Часовой пояс <select id="unktz"><option value="auto" ${UNKTZ === "auto" ? "selected" : ""}>как у соседних станций</option><option value="1" ${UNKTZ === "1" ? "selected" : ""}>UTC+1</option><option value="2" ${UNKTZ === "2" ? "selected" : ""}>UTC+2</option></select></label>
         <button id="unkall" class="pri">+ Добавить в справочник${u.length > 1 ? " все (" + u.length + ")" : ""}</button></div></div>`
 }
 async function addStations(names) {
@@ -1388,7 +1393,7 @@ async function addStations(names) {
     const fresh = [], seen = new Set();
     items.filter(x => !x.ex).forEach(x => { const k = foldName(x.ru); if (!seen.has(k)) { seen.add(k); fresh.push(x) } });
     try {
-        if (fresh.length) await db("POST", "stations", fresh.map(x => ({name_ru: x.ru, name_uk: x.uk, name_pl: x.lat ? x.src : null, name_en: x.lat ? x.src : null, tz_hours: +UNKTZ})));
+        if (fresh.length) await db("POST", "stations", fresh.map(x => ({name_ru: x.ru, name_uk: x.uk, name_pl: x.lat ? x.src : null, name_en: x.lat ? x.src : null, tz_hours: UNKTZ === "auto" ? nearestTz(x.src) : +UNKTZ})));
         /* уже существующие станции: дописываем польское/английское/украинское название, если оно пустое, чтобы в следующий раз находились сразу */
         for (const x of items.filter(x => x.ex)) {
             const patch = {}; if (x.lat && !x.ex.name_pl) patch.name_pl = x.src; if (x.lat && !x.ex.name_en) patch.name_en = x.src; if (x.uk && !x.ex.name_uk) patch.name_uk = x.uk;
