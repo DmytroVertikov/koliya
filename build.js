@@ -338,7 +338,12 @@ for (const l of LANGS) {
   for (const p of PEND) {
     const l = p.l, ctx = ctxFor(l);
     const res = ctx.__rc(OPTS, p.C);
-    if (!res.list.length) { empty++; continue } /* пустой список: оставляем «Загрузка…», браузер покажет сообщение сам */
+    if (!res.list.length) { /* пустой список: оставляем «Загрузка…», браузер покажет сообщение сам; страница без вариантов — не в sitemap и с noindex, пока варианты не появятся */
+      empty++; p.sme.skip = true;
+      const h0 = fs.readFileSync(p.file, "utf8");
+      if (!h0.includes('name="robots"')) fs.writeFileSync(p.file, h0.replace('<meta name="theme-color"', '<meta name="robots" content="noindex">\n    <meta name="theme-color"'));
+      continue
+    }
     const html = fs.readFileSync(p.file, "utf8").replace(/<div id="app">[\s\S]*?<\/div>\n/, () => `<div id="app">${res.html}</div>\n`);
     /* разметка TrainTrip: отдельным блоком после BreadcrumbList */
     const ld = res.ld.length ? `    <script type="application/ld+json">${JSON.stringify({"@context": "https://schema.org", "@graph": res.ld}).replace(/</g, "\\u003c")}</script>\n` : "", html2 = ld ? html.replace(/(<script type="application\/ld\+json">[\s\S]*?<\/script>\n)/, (m) => m + ld) : html;
@@ -350,7 +355,7 @@ for (const l of LANGS) {
    хеш прошлой сборки лежит в sitemap-lastmod.json (его коммитит та же пересборка), версия ?v= и подпись сборки в хеш не входят. */
 let LM = {}; try { LM = JSON.parse(fs.readFileSync("sitemap-lastmod.json", "utf8")) } catch (e) {}
 const today = new Date().toISOString().slice(0, 10), LMN = {};
-const sm = SM.map(p => {
+const sm = SM.filter(p => !p.skip).map(p => {
   const h = require("crypto").createHash("md5").update(p.body.replace(/<!-- build .*?-->/g, "").replace(/\?v=[0-9a-f]{8}/g, "").replace(/\r?\n *<link rel="(?:icon|apple-touch-icon)"[^>]*>/g, "")).digest("hex").slice(0, 12);
   LMN[p.loc] = LM[p.loc] && LM[p.loc].h === h ? LM[p.loc] : {h, d: today};
   return `<url><loc>${p.loc}</loc><lastmod>${LMN[p.loc].d}</lastmod>\n${p.alts.map(([x, u]) => `  <xhtml:link rel="alternate" hreflang="${x}" href="${u}"/>`).join("\n")}\n  <xhtml:link rel="alternate" hreflang="x-default" href="${p.alts[0][1]}"/></url>`
