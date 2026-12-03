@@ -1343,22 +1343,6 @@
   "h": "36d79e3cb46f",
   "d": "2026-12-02"
  },
- "https://koliya.org/budapest-kremenchuk.html": {
-  "h": "e18cba1464c4",
-  "d": "2026-12-03"
- },
- "https://koliya.org/uk/budapest-kremenchuk.html": {
-  "h": "8f828043a795",
-  "d": "2026-12-02"
- },
- "https://koliya.org/en/budapest-kremenchuk.html": {
-  "h": "d0a99db5075a",
-  "d": "2026-12-02"
- },
- "https://koliya.org/pl/budapest-kremenchuk.html": {
-  "h": "dc1596daec88",
-  "d": "2026-12-02"
- },
  "https://koliya.org/budapest-lviv.html": {
   "h": "80df76d8d67e",
   "d": "2026-12-02"
@@ -1423,6 +1407,22 @@
   "h": "d2b2c0b83e64",
   "d": "2026-12-02"
  },
+ "https://koliya.org/budapest-kremenchuk.html": {
+  "h": "e973797f5ed8",
+  "d": "2026-12-03"
+ },
+ "https://koliya.org/uk/budapest-kremenchuk.html": {
+  "h": "698d5d18771c",
+  "d": "2026-12-03"
+ },
+ "https://koliya.org/en/budapest-kremenchuk.html": {
+  "h": "ef9408231783",
+  "d": "2026-12-03"
+ },
+ "https://koliya.org/pl/budapest-kremenchuk.html": {
+  "h": "6a1219ac8047",
+  "d": "2026-12-03"
+ },
  "https://koliya.org/kremenchuk-budapest.html": {
   "h": "ed5a88d78c67",
   "d": "2026-12-03"
@@ -1472,19 +1472,19 @@
   "d": "2026-11-20"
  },
  "https://koliya.org/": {
-  "h": "30f6354b00d3",
+  "h": "ec012247249f",
   "d": "2026-12-03"
  },
  "https://koliya.org/uk/": {
-  "h": "5d50fadd9aae",
+  "h": "f3c81633e2fe",
   "d": "2026-12-03"
  },
  "https://koliya.org/en/": {
-  "h": "cce87ab78971",
+  "h": "6484f87f7d94",
   "d": "2026-12-03"
  },
  "https://koliya.org/pl/": {
-  "h": "8d93ff7be6bd",
+  "h": "ee23964a99a9",
   "d": "2026-12-03"
  },
  "https://koliya.org/about.html": {

@@ -10710,124 +10710,6 @@
     "updated_at": "2026-11-26T20:29:39.866121+00:00"
   },
   {
-    "id": "budapest_kremenchuk",
-    "file": "budapest-kremenchuk.html",
-    "from_name": "Будапешт",
-    "to_name": "Кременчуг",
-    "route": "hu-ua",
-    "back": "ua-hu",
-    "rev": "kremenchuk-budapest.html",
-    "kind": "transfer",
-    "x": "Мукачево",
-    "border": null,
-    "like_id": "wk",
-    "names": {
-      "Будапешт": {
-        "en": "Budapest Keleti",
-        "pl": "Budapest Keleti",
-        "uk": "Будапешт-Келеті"
-      },
-      "Кременчуг": {
-        "en": "Kremenchuk",
-        "pl": "Krzemieńczuk",
-        "uk": "Кременчук"
-      }
-    },
-    "extra": {},
-    "sort": 1010,
-    "active": true,
-    "created_at": "2026-11-18T11:09:25.392293+00:00",
-    "texts": {
-      "en": {
-        "h1": "By train: Budapest → Kremenchuk",
-        "desc": "Trains Budapest — Kremenchuk with a change in Mukachevo: times, stations, duration.",
-        "lead": "Train timetable Budapest — Kremenchuk: connections with a change in Mukachevo. Journey time, stops and ticket information.",
-        "title": "Budapest → Kremenchuk by train | Koliya"
-      },
-      "pl": {
-        "h1": "Pociągiem: Budapest → Krzemieńczuk",
-        "desc": "Pociągi Budapest — Krzemieńczuk z przesiadką w Mukaczewie: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Budapest — Krzemieńczuk: połączenia z przesiadką w Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
-        "title": "Budapest → Krzemieńczuk pociągiem | Koliya"
-      },
-      "ru": {
-        "h1": "Поездом: Будапешт → Кременчуг",
-        "desc": "Поезда Будапешт — Кременчуг с пересадкой в Мукачеве: время, станции, длительность.",
-        "lead": "Расписание поездов Будапешт — Кременчуг: варианты с пересадкой в Мукачеве. Время в пути, остановки и информация о покупке билетов.",
-        "title": "Будапешт → Кременчуг поездом | Колія"
-      },
-      "uk": {
-        "h1": "Потягом: Будапешт → Кременчук",
-        "desc": "Поїзди Будапешт — Кременчук з пересадкою у Мукачеві: час, станції, тривалість.",
-        "lead": "Розклад поїздів Будапешт — Кременчук: варіанти з пересадкою у Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
-        "title": "Будапешт → Кременчук потягом | Колія"
-      }
-    },
-    "popular": false,
-    "buy": {
-      "note": {
-        "en": "Train schedules may change. Check the latest information in the UZ app and on the MÁV website.",
-        "pl": "Rozkłady jazdy mogą ulec zmianie. Aktualne informacje znajdziesz w aplikacji UZ i na stronie MÁV.",
-        "ru": "Графики движения поездов могут измениться, актуальную информацию смотрите в приложении УЗ и на сайте MÁV.",
-        "uk": "Графіки руху поїздів можуть змінюватися, актуальну інформацію дивіться в застосунку УЗ та на сайті MÁV."
-      },
-      "blocks": [
-        {
-          "h": {
-            "en": "With a transfer in Mukachevo",
-            "pl": "Z przesiadką w Mukaczewie",
-            "ru": "С пересадкой в Мукачево",
-            "uk": "З пересадкою у Мукачеві"
-          },
-          "btns": [
-            {
-              "t": {
-                "en": "Buy the Budapest → Mukachevo ticket on MÁV",
-                "pl": "Kup na stronie MÁV bilet Budapest → Mukaczewo",
-                "ru": "Купить на сайте MÁV билет Будапешт → Мукачево",
-                "uk": "Купити на сайті MÁV квиток Будапешт → Мукачево"
-              },
-              "pri": true,
-              "url": "https://jegy.mav.hu/"
-            },
-            {
-              "t": {
-                "en": "Buy the Mukachevo → Kremenchuk ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Krzemieńczuk",
-                "ru": "Купить в приложении УЗ билет Мукачево → Кременчуг",
-                "uk": "Купити в застосунку УЗ квиток Мукачево → Кременчук"
-              },
-              "pri": false,
-              "url": "https://app.uz.gov.ua/start"
-            }
-          ],
-          "steps": [
-            {
-              "en": "Purchase a ticket for the Budapest → Mukachevo train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 034О and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Kup bilet na pociąg na trasie Budapeszt → Mukaczewo w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 034О i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Приобретите билет на поезд Будапешт → Мукачево в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 034О и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Придбайте квиток на поїзд Будапешт → Мукачево в застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 034О і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
-            },
-            {
-              "en": "The train from Mukachevo to Kremenchuk departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
-              "pl": "Pociąg z Mukaczewa do Krzemieńczuka odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Мукачево в Кременчуг отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачевого до Кременчука відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
-            },
-            {
-              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
-              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
-              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
-              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
-            }
-          ],
-          "direct": false
-        }
-      ]
-    },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
-  },
-  {
     "id": "budapest_lviv",
     "file": "budapest-lviv.html",
     "from_name": "Будапешт",
@@ -11480,6 +11362,124 @@
       ]
     },
     "updated_at": "2026-11-16T16:22:18.206548+00:00"
+  },
+  {
+    "id": "budapest_kremenchuk",
+    "file": "budapest-kremenchuk.html",
+    "from_name": "Будапешт",
+    "to_name": "Кременчуг",
+    "route": "hu-ua",
+    "back": "ua-hu",
+    "rev": "kremenchuk-budapest.html",
+    "kind": "transfer",
+    "x": "Мукачево",
+    "border": null,
+    "like_id": "wk",
+    "names": {
+      "Будапешт": {
+        "en": "Budapest Keleti",
+        "pl": "Budapest Keleti",
+        "uk": "Будапешт-Келеті"
+      },
+      "Кременчуг": {
+        "en": "Kremenchuk",
+        "pl": "Krzemieńczuk",
+        "uk": "Кременчук"
+      }
+    },
+    "extra": {},
+    "sort": 1020,
+    "active": true,
+    "created_at": "2026-11-18T11:09:25.392293+00:00",
+    "texts": {
+      "en": {
+        "h1": "By train: Budapest → Kremenchuk",
+        "desc": "Trains Budapest — Kremenchuk with a change in Mukachevo: times, stations, duration.",
+        "lead": "Train timetable Budapest — Kremenchuk: connections with a change in Mukachevo. Journey time, stops and ticket information.",
+        "title": "Budapest → Kremenchuk by train | Koliya"
+      },
+      "pl": {
+        "h1": "Pociągiem: Budapest → Krzemieńczuk",
+        "desc": "Pociągi Budapest — Krzemieńczuk z przesiadką w Mukaczewie: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Budapest — Krzemieńczuk: połączenia z przesiadką w Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "title": "Budapest → Krzemieńczuk pociągiem | Koliya"
+      },
+      "ru": {
+        "h1": "Поездом: Будапешт → Кременчуг",
+        "desc": "Поезда Будапешт — Кременчуг с пересадкой в Мукачеве: время, станции, длительность.",
+        "lead": "Расписание поездов Будапешт — Кременчуг: варианты с пересадкой в Мукачеве. Время в пути, остановки и информация о покупке билетов.",
+        "title": "Будапешт → Кременчуг поездом | Колія"
+      },
+      "uk": {
+        "h1": "Потягом: Будапешт → Кременчук",
+        "desc": "Поїзди Будапешт — Кременчук з пересадкою у Мукачеві: час, станції, тривалість.",
+        "lead": "Розклад поїздів Будапешт — Кременчук: варіанти з пересадкою у Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "title": "Будапешт → Кременчук потягом | Колія"
+      }
+    },
+    "popular": false,
+    "buy": {
+      "note": {
+        "en": "Train schedules may change. Check the latest information in the UZ app and on the MÁV website.",
+        "pl": "Rozkłady jazdy mogą ulec zmianie. Aktualne informacje znajdziesz w aplikacji UZ i na stronie MÁV.",
+        "ru": "Графики движения поездов могут измениться, актуальную информацию смотрите в приложении УЗ и на сайте MÁV.",
+        "uk": "Графіки руху поїздів можуть змінюватися, актуальну інформацію дивіться в застосунку УЗ та на сайті MÁV."
+      },
+      "blocks": [
+        {
+          "h": {
+            "en": "With a transfer in Mukachevo",
+            "pl": "Z przesiadką w Mukaczewie",
+            "ru": "С пересадкой в Мукачево",
+            "uk": "З пересадкою у Мукачеві"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Budapest → Chop ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest → Czop",
+                "ru": "Купить на сайте MÁV билет Будапешт → Чоп",
+                "uk": "Купити на сайті MÁV квиток Будапешт → Чоп"
+              },
+              "pri": true,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Mukachevo → Kremenchuk ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Krzemieńczuk",
+                "ru": "Купить в приложении УЗ билет Мукачево → Кременчуг",
+                "uk": "Купити в застосунку УЗ квиток Мукачево → Кременчук"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 034О and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 034О i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 034О и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп в застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 034О і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+            },
+            {
+              "en": "The train from Mukachevo to Kremenchuk departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
+              "pl": "Pociąg z Mukaczewa do Krzemieńczuka odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
+              "ru": "Поезд из Мукачево в Кременчуг отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд із Мукачевого до Кременчука відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        }
+      ]
+    },
+    "updated_at": "2026-12-03T14:37:46.540532+00:00"
   },
   {
     "id": "kremenchuk_budapest",
