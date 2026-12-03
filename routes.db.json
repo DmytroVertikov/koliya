@@ -9719,7 +9719,7 @@
     "back": "hu-ua",
     "rev": "budapest-odesa.html",
     "kind": "transfer",
-    "x": "Мукачево",
+    "x": "Чоп",
     "border": null,
     "like_id": "kw",
     "names": {
@@ -9775,28 +9775,28 @@
       "blocks": [
         {
           "h": {
-            "en": "With a transfer in Mukachevo",
-            "pl": "Z przesiadką w Mukaczewie",
-            "ru": "С пересадкой в Мукачево",
-            "uk": "З пересадкою у Мукачеві"
+            "en": "With a transfer in Chop",
+            "pl": "Z przesiadką w Czopie",
+            "ru": "С пересадкой в Чопе",
+            "uk": "З пересадкою у Чопі"
           },
           "btns": [
             {
               "t": {
-                "en": "Buy the Odesa → Mukachevo ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Odessa → Mukaczewo",
-                "ru": "Купить в приложении УЗ билет Одесса → Мукачево",
-                "uk": "Купити в застосунку УЗ квиток Одеса → Мукачево"
+                "en": "Buy the Odesa → Uzhhorod ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Odessa → Użhorod",
+                "ru": "Купить в приложении УЗ билет Одесса → Ужгород",
+                "uk": "Купити в застосунку УЗ квиток Одеса → Ужгород"
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
             },
             {
               "t": {
-                "en": "Buy the Mukachevo → Budapest ticket on MÁV",
-                "pl": "Kup na stronie MÁV bilet Mukaczewo → Budapest",
-                "ru": "Купить на сайте MÁV билет Мукачево → Будапешт",
-                "uk": "Купити на сайті MÁV квиток Мукачево → Будапешт"
+                "en": "Buy the Chop → Budapest ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Chop → Budapest",
+                "ru": "Купить на сайте MÁV билет Чоп → Будапешт",
+                "uk": "Купити на сайті MÁV квиток Чоп → Будапешт"
               },
               "pri": false,
               "url": "https://jegy.mav.hu/"
@@ -9804,16 +9804,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Odesa → Mukachevo and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 038Ш and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Odessa → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 038Ш i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Одесса → Мукачево и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 038Ш и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, select the Odesa → Uzhhorod route, and enter your travel date. Tickets go on sale 20 days before departure at 08:00 Kyiv time. Select train 038Ш and pay for your ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Odessa → Użhorod i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem o godzinie 08:00 czasu kijowskiego. Wybierz pociąg 038Ш i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Одесса → Ужгород и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 038Ш и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
             },
             {
-              "en": "The train Mukachevo → Budapest departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day. You can also buy a ticket in advance from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are usually cheaper.",
-              "pl": "Pociąg Mukaczewo → Budapest odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia. Bilet można też kupić wcześniej u węgierskiego przewoźnika MÁV — na jegy.mav.hu lub w aplikacji MÁVPlusz. Zwykle bilety MÁV są tańsze.",
-              "ru": "Поезд Мукачево → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Поїзд Мукачево → Будапешт відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz. Як правило, квитки в MÁV дешевші."
+              "en": "The train from Chop to Budapest departs the following day, so tickets become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV at jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Pociąg z Czopu do Budapesztu odjeżdża następnego dnia, dlatego sprzedaż biletów na ten pociąg w aplikacji Ukrzaliznytsia rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзд Чоп → Будапешт відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Як правило, квитки у MÁV дешевші."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9877,7 +9877,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
+    "updated_at": "2026-12-03T14:22:53.382685+00:00"
   },
   {
     "id": "odesa_prague",
