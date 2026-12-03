@@ -766,6 +766,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Берлин-Главный",
+   "name_uk": "Берлін-Головний",
+   "name_en": "Berlin Hauptbahnhof",
+   "name_pl": "Berlin Hauptbahnhof",
+   "in_ru": "в Берлине",
+   "in_uk": "у Берліні",
+   "in_pl": "w Berlinie",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Берлин-Зоологический Сад",
    "name_uk": "Берлін-Зоологічний Сад",
    "name_en": "Berlin Zoologischer Garten",
@@ -1851,18 +1865,23 @@
    "aliases": []
   },
   {
-   "name_ru": "Зальцбург",
-   "name_uk": "Зальцбург",
-   "name_en": "Salzburg",
-   "name_pl": "Salzburg",
+   "name_ru": "Зальцбург Главный",
+   "name_uk": "Зальцбург-Головний",
+   "name_en": "Salzburg Hbf",
+   "name_pl": "Salzburg Hbf",
    "in_ru": "в Зальцбурге",
    "in_uk": "у Зальцбурзі",
    "in_pl": "w Salzburgu",
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
+   "short_ru": "Зальцбург",
+   "short_uk": "Зальцбург",
+   "short_en": "Salzburg",
+   "short_pl": "Salzburg",
+   "aliases": [
+    "Salzburg",
+    "Salzburg Hbf",
+    "Salzburg Hauptbahnhof",
+    "Зальцбург"
+   ]
   },
   {
    "name_ru": "Захонь",
@@ -2701,18 +2720,25 @@
    "aliases": []
   },
   {
-   "name_ru": "Линц",
-   "name_uk": "Лінц",
-   "name_en": "Linz",
-   "name_pl": "Linz",
+   "name_ru": "Линц Главный",
+   "name_uk": "Лінц-Головний",
+   "name_en": "Linz Hbf",
+   "name_pl": "Linz Hbf",
    "in_ru": "в Линце",
    "in_uk": "у Лінці",
    "in_pl": "w Linzu",
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
+   "short_ru": "Линц",
+   "short_uk": "Лінц",
+   "short_en": "Linz",
+   "short_pl": "Linz",
+   "aliases": [
+    "Linz Donau Hbf",
+    "Linz Hbf",
+    "Linz",
+    "Лінц",
+    "Linz/Donau Hbf",
+    "Линц"
+   ]
   },
   {
    "name_ru": "Липтовски-Микулаш",
@@ -2859,6 +2885,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Люблинец",
+   "name_uk": "Люблінець",
+   "name_en": "Lubliniec",
+   "name_pl": "Lubliniec",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Люботин",
    "name_uk": "Люботин",
    "name_en": "Liubotyn",
@@ -2877,6 +2917,20 @@
    "name_uk": "Марґецяни",
    "name_en": "Margecany",
    "name_pl": "Margecany",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Мезёкёвешд",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -2936,6 +2990,20 @@
    "in_ru": "в Миргороде",
    "in_uk": "у Миргороді",
    "in_pl": "w Mirgorodzie",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Мишкольц-Тисаи",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -3027,18 +3095,27 @@
    "aliases": []
   },
   {
-   "name_ru": "Мюнхен",
-   "name_uk": "Мюнхен",
-   "name_en": "Munich",
-   "name_pl": "Monachium",
+   "name_ru": "Мюнхен Главный",
+   "name_uk": "Мюнхен-Головний",
+   "name_en": "München Hbf",
+   "name_pl": "Monachium Hbf",
    "in_ru": "в Мюнхене",
    "in_uk": "у Мюнхені",
    "in_pl": "w Monachium",
-   "short_ru": null,
-   "short_uk": null,
-   "short_en": null,
-   "short_pl": null,
-   "aliases": []
+   "short_ru": "Мюнхен",
+   "short_uk": "Мюнхен",
+   "short_en": "Munich",
+   "short_pl": "Monachium",
+   "aliases": [
+    "Monachium",
+    "Munchen Hbf",
+    "München",
+    "Munich",
+    "München Hbf",
+    "Munchen",
+    "Monachium Hbf",
+    "Мюнхен"
+   ]
   },
   {
    "name_ru": "Наленчув",
@@ -3895,6 +3972,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Санкт-Пёльтен Главный",
+   "name_uk": "Санкт-Пельтен-Головний",
+   "name_en": "St. Pölten Hbf",
+   "name_pl": "St. Pölten Hbf",
+   "in_ru": "в Санкт-Пёльтене",
+   "in_uk": "у Санкт-Пельтені",
+   "in_pl": "w St. Pölten",
+   "short_ru": "Санкт-Пёльтен",
+   "short_uk": "Санкт-Пельтен",
+   "short_en": "St. Pölten",
+   "short_pl": "St. Pölten",
+   "aliases": []
+  },
+  {
    "name_ru": "Сважендз",
    "name_uk": "Сважендз",
    "name_en": "Swarzędz",
@@ -4287,6 +4378,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Тарновске-Гуры",
+   "name_uk": "Тарновські Гури",
+   "name_en": "Tarnowskie Gory",
+   "name_pl": "Tarnowskie Gory",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Тарнув",
    "name_uk": "Тарнув",
    "name_en": "Tarnów",
@@ -4539,6 +4644,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Фюзешабонь",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Хайдусобосло",
    "name_uk": "Гайдусобосло",
    "name_en": "Hajdúszoboszló",
@@ -4560,6 +4679,20 @@
    "in_ru": "в Харькове",
    "in_uk": "у Харкові",
    "in_pl": "w Charkowie",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Хатван",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -4644,6 +4777,20 @@
    "in_ru": "в Хожуве",
    "in_uk": "у Хожуві",
    "in_pl": "w Chorzowie",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Хожув Място",
+   "name_uk": "Хожув Място",
+   "name_en": "Chorzow Miasto",
+   "name_pl": "Chorzow Miasto",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -5192,6 +5339,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-03T14:43:43.324615+00:00"
+  "updated": "2026-12-03T19:37:10.252593+00:00"
  }
 }
