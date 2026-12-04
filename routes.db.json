@@ -8336,8 +8336,8 @@
             {
               "en": "The train from Mukachevo to Dnipro departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
               "pl": "Pociąg z Mukaczewa do Dniepru odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Мукачево в Днепр отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачевого до Дніпра відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "ru": "Поезд из Мукачева в Днепр отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд із Мукачева до Дніпра відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8401,7 +8401,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "budapest_kharkiv",
@@ -8504,9 +8504,9 @@
             },
             {
               "en": "The train from Mukachevo to Kharkiv departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Mukaczewo do Charków odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Мукачево в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачева до Харків відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "pl": "Pociąg z Mukaczewa do Charkowa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "ru": "Поезд из Мукачева в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд із Мукачева до Харкова відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8555,9 +8555,9 @@
             },
             {
               "en": "The train from Kyiv to Kharkiv departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Kijowa do Charków odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "pl": "Pociąg z Kijowa do Charkowa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
               "ru": "Поезд из Киева в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Києва до Харків відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "uk": "Поїзд із Києва до Харкова відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8606,9 +8606,9 @@
             },
             {
               "en": "The train from Lviv to Kharkiv departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Lwów do Charków odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Львов в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Львів до Харків відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "pl": "Pociąg ze Lwowa do Charkowa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "ru": "Поезд из Львова в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд зі Львова до Харкова відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8621,7 +8621,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "budapest_odesa",
@@ -8724,9 +8724,9 @@
             },
             {
               "en": "The train from Mukachevo to Odesa departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Mukaczewo do Odessa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Мукачево в Одесса отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачева до Одеса відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "pl": "Pociąg z Mukaczewa do Odessy odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "ru": "Поезд из Мукачева в Одессу отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд із Мукачева до Одеси відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8776,7 +8776,7 @@
             {
               "en": "The train from Lviv to Odesa departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
               "pl": "Pociąg ze Lwowa do Odessy odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Львова в Одесса отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "ru": "Поезд из Львова в Одессу отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
               "uk": "Поїзд зі Львова до Одеси відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
@@ -8790,7 +8790,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "dnipro_budapest",
@@ -8944,8 +8944,8 @@
             },
             {
               "en": "The train from Mukachevo to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Mukaczewo do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Мукачево в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "pl": "Pociąg z Mukaczewa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "ru": "Поезд из Мукачева в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
               "uk": "Поїзд із Мукачева до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
@@ -9010,7 +9010,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T09:23:45.741025+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "dnipro_prague",
@@ -9508,9 +9508,9 @@
             },
             {
               "en": "The train from Lviv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Lwów do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Львов в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Львів до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9523,7 +9523,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:31:40.532842+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "kharkiv_prague",
@@ -9858,9 +9858,9 @@
             },
             {
               "en": "The train from Lviv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Lwów do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Львов в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Львів до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
+              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9873,7 +9873,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:31:40.532842+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "odesa_prague",
@@ -11452,8 +11452,8 @@
             {
               "en": "The train from Mukachevo to Kremenchuk departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
               "pl": "Pociąg z Mukaczewa do Krzemieńczuka odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Мукачево в Кременчуг отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачевого до Кременчука відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "ru": "Поезд из Мукачева в Кременчуг отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
+              "uk": "Поїзд із Мукачева до Кременчука відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -11466,7 +11466,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:31:40.532842+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "kremenchuk_budapest",
@@ -11570,7 +11570,7 @@
             {
               "en": "You will need to travel from Mukachevo to Chop by road.",
               "pl": "Z Mukaczewa do Czopu trzeba dojechać transportem drogowym.",
-              "ru": "Из Мукачево в Чоп нужно доехать автотранспортом.",
+              "ru": "Из Мукачева в Чоп нужно доехать автотранспортом.",
               "uk": "З Мукачева до Чопа потрібно доїхати автотранспортом."
             },
             {
@@ -11641,7 +11641,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:31:40.532842+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "kremenchuk_prague",
@@ -11796,7 +11796,7 @@
             {
               "en": "You will need to travel from Mukachevo to Chop by road.",
               "pl": "Z Mukaczewa do Czopu trzeba dojechać transportem drogowym.",
-              "ru": "Из Мукачево в Чоп нужно доехать автотранспортом.",
+              "ru": "Из Мукачева в Чоп нужно доехать автотранспортом.",
               "uk": "З Мукачева до Чопа потрібно доїхати автотранспортом."
             },
             {
@@ -11816,7 +11816,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:31:40.532842+00:00"
+    "updated_at": "2026-12-04T07:43:06.429+00:00"
   },
   {
     "id": "prague_kremenchuk",
