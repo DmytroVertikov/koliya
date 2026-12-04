@@ -9399,6 +9399,12 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Харків → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть поїзд 017О та оплатіть квиток."
             },
             {
+              "en": "You will need to travel from Uzhhorod to Chop by road.",
+              "pl": "Z Użhorodu do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Ужгорода в Чоп нужно доехать автотранспортом.",
+              "uk": "З Ужгорода до Чопа потрібно доїхати автотранспортом."
+            },
+            {
               "en": "The train from Chop to Budapest departs the following day, so tickets become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV at jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
               "pl": "Pociąg z Czopu do Budapesztu odjeżdża następnego dnia, dlatego sprzedaż biletów na ten pociąg w aplikacji Ukrzaliznytsia rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
               "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
@@ -9517,7 +9523,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T14:14:18.858121+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "kharkiv_prague",
@@ -9619,6 +9625,12 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Харків → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 017О і сплатіть квиток."
             },
             {
+              "en": "You will need to travel from Uzhhorod to Chop by road.",
+              "pl": "Z Użhorodu do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Ужгорода в Чоп нужно доехать автотранспортом.",
+              "uk": "З Ужгорода до Чопа потрібно доїхати автотранспортом."
+            },
+            {
               "en": "Buy the Chop → Prague ticket for the RJ train separately from the Czech carrier RegioJet, on regiojet.cz or in the RegioJet app.",
               "pl": "Bilet Czop → Praga na pociąg RJ kup osobno u czeskiego przewoźnika RegioJet — na stronie regiojet.cz lub w aplikacji RegioJet.",
               "ru": "Билет Чоп → Прага на поезд RJ приобретите отдельно у чешского перевозчика RegioJet — на официальном сайте regiojet.cz или в приложении RegioJet.",
@@ -9686,7 +9698,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-16T15:44:48.675244+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -9788,6 +9800,12 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
             },
             {
+              "en": "You will need to travel from Uzhhorod to Chop by road.",
+              "pl": "Z Użhorodu do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Ужгорода в Чоп нужно доехать автотранспортом.",
+              "uk": "З Ужгорода до Чопа потрібно доїхати автотранспортом."
+            },
+            {
               "en": "The train from Chop to Budapest departs the following day, so tickets become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV at jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
               "pl": "Pociąg z Czopu do Budapesztu odjeżdża następnego dnia, dlatego sprzedaż biletów na ten pociąg w aplikacji Ukrzaliznytsia rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
               "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
@@ -9855,7 +9873,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T14:22:53.382685+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "odesa_prague",
@@ -9960,6 +9978,12 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
             },
             {
+              "en": "You will need to travel from Uzhhorod to Chop by road.",
+              "pl": "Z Użhorodu do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Ужгорода в Чоп нужно доехать автотранспортом.",
+              "uk": "З Ужгорода до Чопа потрібно доїхати автотранспортом."
+            },
+            {
               "en": "Buy the Chop → Prague ticket for the RJ train separately from the Czech carrier RegioJet, on regiojet.cz or in the RegioJet app.",
               "pl": "Bilet Czop → Praga na pociąg RJ kup osobno u czeskiego przewoźnika RegioJet — na stronie regiojet.cz lub w aplikacji RegioJet.",
               "ru": "Билет Чоп → Прага на поезд RJ приобретите отдельно у чешского перевозчика RegioJet — на официальном сайте regiojet.cz или в приложении RegioJet.",
@@ -10027,7 +10051,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-16T15:56:41.751596+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "prague_dnipro",
@@ -10298,6 +10322,12 @@
               "uk": "Придбайте квиток Прага → Чоп на поїзд RJ чеського перевізника RegioJet — на офіційному сайті regiojet.cz або в застосунку RegioJet."
             },
             {
+              "en": "You will need to travel from Chop to Uzhhorod by road.",
+              "pl": "Z Czopu do Użhorodu trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Ужгород нужно доехать автотранспортом.",
+              "uk": "З Чопа до Ужгорода потрібно доїхати автотранспортом."
+            },
+            {
               "en": "Open the Ukrzaliznytsia app, choose the route Uzhhorod → Kharkiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 017Л and pay for the ticket.",
               "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Użhorod → Charków i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 017Л i opłać bilet.",
               "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Ужгород → Харьков и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 017Л и оплатите билет.",
@@ -10365,7 +10395,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-16T15:44:48.675244+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "prague_odesa",
@@ -10467,6 +10497,12 @@
               "uk": "Придбайте квиток Прага → Чоп на поїзд RJ чеського перевізника RegioJet — на офіційному сайті regiojet.cz або в застосунку RegioJet."
             },
             {
+              "en": "You will need to travel from Chop to Uzhhorod by road.",
+              "pl": "Z Czopu do Użhorodu trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Ужгород нужно доехать автотранспортом.",
+              "uk": "З Чопа до Ужгорода потрібно доїхати автотранспортом."
+            },
+            {
               "en": "Open the Ukrzaliznytsia app, choose the route Uzhhorod → Odesa and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 037Л and pay for the ticket.",
               "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Użhorod → Odessa i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 037Л i opłać bilet.",
               "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Ужгород → Одесса и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 037Л и оплатите билет.",
@@ -10534,7 +10570,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-16T15:56:41.751596+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "vienna_dnipro",
@@ -11408,6 +11444,12 @@
               "uk": "Придбайте квиток на поїзд Будапешт → Чоп в застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 034О і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
+              "en": "You will need to travel from Chop to Mukachevo by road.",
+              "pl": "Z Czopu do Mukaczewa trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Мукачево нужно доехать автотранспортом.",
+              "uk": "З Чопа до Мукачева потрібно доїхати автотранспортом."
+            },
+            {
               "en": "The train from Mukachevo to Kremenchuk departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
               "pl": "Pociąg z Mukaczewa do Krzemieńczuka odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
               "ru": "Поезд из Мукачево в Кременчуг отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день.",
@@ -11424,7 +11466,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T14:37:46.540532+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "kremenchuk_budapest",
@@ -11526,6 +11568,12 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Кременчук → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 132О і сплатіть квиток."
             },
             {
+              "en": "You will need to travel from Mukachevo to Chop by road.",
+              "pl": "Z Mukaczewa do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Мукачево в Чоп нужно доехать автотранспортом.",
+              "uk": "З Мукачева до Чопа потрібно доїхати автотранспортом."
+            },
+            {
               "en": "The train Chop → Budapest departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day. You can also buy a ticket in advance from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are usually cheaper.",
               "pl": "Pociąg z Czopu do Budapesztu odjeżdża następnego dnia, dlatego sprzedaż biletów na ten pociąg w aplikacji Ukrzaliznytsia rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
               "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
@@ -11593,7 +11641,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T14:43:43.324615+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "kremenchuk_prague",
@@ -11746,6 +11794,12 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Кременчук → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 132О і сплатіть квиток."
             },
             {
+              "en": "You will need to travel from Mukachevo to Chop by road.",
+              "pl": "Z Mukaczewa do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Мукачево в Чоп нужно доехать автотранспортом.",
+              "uk": "З Мукачева до Чопа потрібно доїхати автотранспортом."
+            },
+            {
               "en": "Buy the Chop → Prague ticket for the RJ train separately from the Czech carrier RegioJet, on regiojet.cz or in the RegioJet app.",
               "pl": "Bilet Czop → Praga na pociąg RJ kup osobno u czeskiego przewoźnika RegioJet — na stronie regiojet.cz lub w aplikacji RegioJet.",
               "ru": "Билет Чоп → Прага на поезд RJ приобретите отдельно у чешского перевозчика RegioJet — на официальном сайте regiojet.cz или в приложении RegioJet.",
@@ -11762,7 +11816,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-17T09:33:22.742746+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   },
   {
     "id": "prague_kremenchuk",
@@ -11864,6 +11918,12 @@
               "uk": "Придбайте квиток Прага → Чоп на поїзд RJ чеського перевізника RegioJet — на офіційному сайті regiojet.cz або в застосунку RegioJet."
             },
             {
+              "en": "You will need to travel from Chop to Mukachevo by road.",
+              "pl": "Z Czopu do Mukaczewa trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Мукачево нужно доехать автотранспортом.",
+              "uk": "З Чопа до Мукачева потрібно доїхати автотранспортом."
+            },
+            {
               "en": "Open the Ukrzaliznytsia app, choose the route Mukachevo → Kremenchuk and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 132Л and pay for the ticket.",
               "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Mukaczewo → Krzemieńczuk i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 132Л i opłać bilet.",
               "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Мукачево → Кременчуг и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 132Л и оплатите билет.",
@@ -11931,6 +11991,6 @@
         }
       ]
     },
-    "updated_at": "2026-11-17T09:33:22.742746+00:00"
+    "updated_at": "2026-12-04T07:31:40.532842+00:00"
   }
 ]
