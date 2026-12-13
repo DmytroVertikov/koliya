@@ -738,6 +738,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Берешть",
+   "name_uk": "Берешть",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Берлин Гезундбруннен",
    "name_uk": "Берлін Гезундбруннен",
    "name_en": "Berlin Gesundbrunnen",
@@ -4574,6 +4588,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Унгень-Яссы",
+   "name_uk": "Унгєнь-Ясси",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Устка",
    "name_uk": "Устка",
    "name_en": "Ustka",
@@ -5339,6 +5367,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-07T12:36:11.031064+00:00"
+  "updated": "2026-12-13T10:13:00.725991+00:00"
  }
 }
