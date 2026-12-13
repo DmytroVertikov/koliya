@@ -6107,10 +6107,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Wien Hbf and the travel date. Sales open 20 days before departure at 08:00 Kyiv time.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Wiedeń Główny i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Вена и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Відень-Головна і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом."
+              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Wien Hbf and the travel date. Sales open 30 days before departure at 08:00 Kyiv time.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Wiedeń Główny i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 08:00 czasu kijowskiego.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Вена и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Відень-Головна і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом."
             },
             {
               "en": "Pick a berth in an RIC-standard compartment car and pay by bank card. The e-ticket will appear in the app. Show it with your passport when boarding.",
@@ -6329,10 +6329,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Wien Hbf → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Wiedeń Główny → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень-Головна → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом."
+              "en": "Open the Ukrzaliznytsia app, choose the route Wien Hbf → Kyiv and the travel date. Sales open 30 days before departure at 08:00 Kyiv time.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Wiedeń Główny → Kijów i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 08:00 czasu kijowskiego.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Киев и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень-Головна → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом."
             },
             {
               "en": "Pick a berth in an RIC-standard compartment car and pay by bank card. The e-ticket will appear in the app. Show it with your passport when boarding.",
