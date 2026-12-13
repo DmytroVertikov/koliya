@@ -344,20 +344,6 @@
    "pl": "{t} pociągiem | Koliya"
   },
   {
-   "key": "ix.fly.h",
-   "ru": "Прилететь самолётом ✈️",
-   "uk": "Прилетіти літаком ✈️",
-   "en": "Arrive by air ✈️",
-   "pl": "Przylot samolotem ✈️"
-  },
-  {
-   "key": "ix.fly.p",
-   "ru": "В Украину можно добраться из любой страны. Выберите рейс до одного из аэропортов, откуда удобные пересадки на наши поезда.",
-   "uk": "В Україну можна дістатися з будь-якої країни. Оберіть рейс до одного з аеропортів, звідки зручні пересадки на наші поїзди.",
-   "en": "You can reach Ukraine from any country. Pick a flight to one of the airports with convenient connections to our trains.",
-   "pl": "Na Ukrainę można dotrzeć z każdego kraju. Wybierz lot do jednego z lotnisk, skąd są wygodne przesiadki na nasze pociągi."
-  },
-  {
    "key": "ix.fromUa",
    "ru": "Из Украины →",
    "uk": "З України →",
@@ -740,8 +726,8 @@
   {
    "name_ru": "Берешть",
    "name_uk": "Берешть",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Berești",
+   "name_pl": "Berești",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -4590,8 +4576,8 @@
   {
    "name_ru": "Унгень-Яссы",
    "name_uk": "Унгєнь-Ясси",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Ungheni-Iași",
+   "name_pl": "Ungheni-Iași",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -5257,78 +5243,6 @@
   }
  ],
  "home_links": [
-  {
-   "kind": "airport",
-   "sort": 10,
-   "label_ru": "Варшава",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.lotnisko-chopina.pl/en/index.html"
-  },
-  {
-   "kind": "airport",
-   "sort": 20,
-   "label_ru": "Будапешт",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.bud.hu/en"
-  },
-  {
-   "kind": "airport",
-   "sort": 30,
-   "label_ru": "Вена",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.viennaairport.com/"
-  },
-  {
-   "kind": "airport",
-   "sort": 40,
-   "label_ru": "Краков",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.krakowairport.pl/en/"
-  },
-  {
-   "kind": "airport",
-   "sort": 50,
-   "label_ru": "Жешув",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.rzeszowairport.pl/ua"
-  },
-  {
-   "kind": "airport",
-   "sort": 60,
-   "label_ru": "Кошице",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.airportkosice.sk/en"
-  },
-  {
-   "kind": "airport",
-   "sort": 70,
-   "label_ru": "Кишинёв",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://airport.md/"
-  },
-  {
-   "kind": "airport",
-   "sort": 80,
-   "label_ru": "Яссы",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
-   "url": "https://www.aeroport-iasi.ro"
-  },
   {
    "kind": "buy",
    "sort": 10,
