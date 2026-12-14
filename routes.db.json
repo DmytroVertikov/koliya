@@ -7814,10 +7814,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Київ → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть потрібний поїзд і оплатіть квиток."
             },
             {
-              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. The exception is train 007 Chop → Vienna (D 40479), which passes through Budapest: tickets for it go on sale 30 days before departure. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -7830,7 +7830,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T08:30:37.770306+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "budapest_kyiv",
@@ -7975,16 +7975,16 @@
           ],
           "steps": [
             {
-              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 40347), which passes through Budapest: tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 40347), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 40347), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 40347), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
-              "en": "Trains from Chop to Kyiv depart the following day, so tickets for these trains go on sale in the Ukrzaliznytsia app one day later.",
-              "pl": "Pociągi z Czopu do Kijowa odjeżdżają następnego dnia, dlatego sprzedaż biletów na te pociągi w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезда из Чопа в Киев отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзди з Чопа до Києва відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "Trains from Chop to Kyiv depart the following day, so tickets for these trains go on sale in the Ukrzaliznytsia app one day later. If you travel on train 347, you will be able to buy the ticket for the next train later than the ticket for 347: sales for it open 20 days before departure.",
+              "pl": "Pociągi z Czopu do Kijowa odjeżdżają następnego dnia, dlatego sprzedaż biletów na te pociągi w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Jeśli jedziesz pociągiem 347, bilet na kolejny pociąg kupisz później niż bilet na 347: sprzedaż na niego rusza na 20 dni przed odjazdem.",
+              "ru": "Поезда из Чопа в Киев отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Если вы едете на поезде 347, билет на следующий поезд можно будет купить позже, чем билет на 347: на него продажа открывается за 20 суток до отправления.",
+              "uk": "Поїзди з Чопа до Києва відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Якщо ви їдете поїздом 347, квиток на наступний поїзд можна буде придбати пізніше, ніж квиток на 347: на нього продаж відкривається за 20 діб до відправлення."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -7997,7 +7997,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T08:30:37.770306+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "prague_kyiv",
@@ -8328,16 +8328,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, select the Budapest → Mukachevo route and enter your travel date. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 010К and pay for your ticket.",
-              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Budapeszt → Mukaczewo i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, select the Budapest → Mukachevo route and enter your travel date. Tickets go on sale 45 days before departure, at 08:00 Kyiv time. Select train No. 010К and pay for your ticket.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Budapeszt → Mukaczewo i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 45 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Mukachevo to Dnipro departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
-              "pl": "Pociąg z Mukaczewa do Dniepru odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Мукачева в Днепр отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачева до Дніпра відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Mukachevo to Dnipro departs the next day, but tickets for it go on sale 10 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Mukaczewa do Dniepru odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 10 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Мукачева в Днепр отправляется на следующие сутки, а билеты на него продаются за 10 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Мукачева до Дніпра відправляється наступної доби, а квитки на нього продаються за 10 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8379,16 +8379,67 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, select the Budapest → Kyiv route and enter your travel date. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 010К and pay for your ticket.",
-              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Budapeszt → Kijów i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, select the Budapest → Kyiv route and enter your travel date. Tickets go on sale 45 days before departure, at 08:00 Kyiv time. Select train No. 010К and pay for your ticket.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Budapeszt → Kijów i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 45 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Киев и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Kyiv to Dnipro departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
-              "pl": "Pociąg z Kijowa do Dniepru odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Киева в Днепр отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Києва до Дніпра відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Kyiv to Dnipro departs the next day, but tickets for it go on sale 10 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Kijowa do Dniepru odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 10 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Киева в Днепр отправляется на следующие сутки, а билеты на него продаются за 10 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Києва до Дніпра відправляється наступної доби, а квитки на нього продаються за 10 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Chop",
+            "pl": "Z przesiadką w Czopie",
+            "ru": "С пересадкой в Чопе",
+            "uk": "З пересадкою у Чопі"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Budapest → Chop ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest → Czop",
+                "ru": "Купить на сайте MÁV билет Будапешт → Чоп",
+                "uk": "Купити на сайті MÁV квиток Будапешт → Чоп"
+              },
+              "pri": true,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Chop → Dnipro ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Czop → Dnipro",
+                "ru": "Купить в приложении УЗ билет Чоп → Днепр",
+                "uk": "Купити в застосунку УЗ квиток Чоп → Дніпро"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 032Л and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 032Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 032Л и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп в застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 032Л і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+            },
+            {
+              "en": "The train Chop → Dnipro departs on the same day. Open the Ukrzaliznytsia app, choose the route Chop → Dnipro and the travel date. Sales open 10 days before departure at 08:00 Kyiv time, so you will be able to buy a ticket for this train later than for train 032Л. Choose train 003Л and pay for the ticket.",
+              "pl": "Pociąg Czop → Dnipro odjeżdża tego samego dnia. Otwórz aplikację Ukrzaliznytsia, wybierz trasę Czop → Dnipro i datę podróży. Sprzedaż biletów rusza na 10 dni przed odjazdem o 08:00 czasu kijowskiego, dlatego bilet na ten pociąg kupisz później niż na pociąg 032Л. Wybierz pociąg 003Л i opłać bilet.",
+              "ru": "Поезд Чоп → Днепр отправляется в тот же день. Откройте приложение «Укрзалізниця», выберите маршрут Чоп → Днепр и укажите дату поездки. Продажа билетов открывается за 10 суток до отправления, в 08:00 по киевскому времени, поэтому купить билет на этот поезд можно будет позже, чем на поезд 032Л. Выберите поезд 003Л и оплатите билет.",
+              "uk": "Поїзд Чоп → Дніпро відправляється того самого дня. Відкрийте застосунок «Укрзалізниця», оберіть маршрут Чоп → Дніпро і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 08:00 за київським часом, тому придбати квиток на цей поїзд можна буде пізніше, ніж на поїзд 032Л. Оберіть поїзд 003Л і сплатіть квиток."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8401,7 +8452,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "budapest_kharkiv",
@@ -8497,16 +8548,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Mukachevo and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Mukachevo and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Mukachevo to Kharkiv departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Mukaczewa do Charkowa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Мукачева в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачева до Харкова відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Mukachevo to Kharkiv departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Mukaczewa do Charkowa odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Мукачева в Харьков отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Мукачева до Харкова відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8548,16 +8599,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Kyiv and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Kijów i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Киев и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Kyiv to Kharkiv departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Kijowa do Charkowa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Киева в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Києва до Харкова відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Kyiv to Kharkiv departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Kijowa do Charkowa odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Киева в Харьков отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Києва до Харкова відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8599,16 +8650,73 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Lviv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Lwów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Львов и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Lviv and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Lwów i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Львов и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Lviv to Kharkiv departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg ze Lwowa do Charkowa odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Львова в Харьков отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд зі Львова до Харкова відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Lviv to Kharkiv departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg ze Lwowa do Charkowa odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Львова в Харьков отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд зі Львова до Харкова відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Uzhhorod",
+            "pl": "Z przesiadką w Użhorodzie",
+            "ru": "С пересадкой в Ужгороде",
+            "uk": "З пересадкою в Ужгороді"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Budapest → Chop ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest → Czop",
+                "ru": "Купить на сайте MÁV билет Будапешт → Чоп",
+                "uk": "Купити на сайті MÁV квиток Будапешт → Чоп"
+              },
+              "pri": true,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Uzhhorod → Kharkiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Użhorod → Charków",
+                "ru": "Купить в приложении УЗ билет Ужгород → Харьков",
+                "uk": "Купити в застосунку УЗ квиток Ужгород → Харків"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 032Л and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 032Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 032Л и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп в застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 032Л і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+            },
+            {
+              "en": "You will need to travel from Chop to Uzhhorod by road.",
+              "pl": "Z Czopu do Użhorodu trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Ужгород нужно доехать автотранспортом.",
+              "uk": "З Чопа до Ужгорода потрібно доїхати автотранспортом."
+            },
+            {
+              "en": "The train from Uzhhorod to Kharkiv departs on the same day. You can buy a ticket for train 017Л in the Ukrzaliznytsia app: sales open 20 days before departure, the same as for train 032Л.",
+              "pl": "Pociąg z Użhorodu do Charkowa odjeżdża tego samego dnia. Bilet na pociąg 017Л kupisz w aplikacji Ukrzaliznytsia: sprzedaż rusza na 20 dni przed odjazdem, tak samo jak na pociąg 032Л.",
+              "ru": "Поезд из Ужгорода в Харьков отправляется в тот же день. Билет на поезд 017Л можно купить в приложении «Укрзалізниця»: продажа открывается за 20 суток до отправления, как и на поезд 032Л.",
+              "uk": "Поїзд з Ужгорода до Харкова відправляється того самого дня. Квиток на поїзд 017Л можна придбати в застосунку «Укрзалізниця»: продаж відкривається за 20 діб до відправлення, як і на поїзд 032Л."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8621,7 +8729,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "budapest_odesa",
@@ -8717,16 +8825,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Mukachevo and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Mukachevo and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Mukachevo to Odesa departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Mukaczewa do Odessy odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Мукачева в Одессу отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачева до Одеси відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Mukachevo to Odesa departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Mukaczewa do Odessy odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Мукачева в Одессу отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Мукачева до Одеси відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8768,16 +8876,73 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Lviv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Lwów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Львов и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Lviv and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Lwów i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Львов и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
             },
             {
-              "en": "The train from Lviv to Odesa departs the following day, so tickets for it go on sale in the Ukrzaliznytsia app one day later.",
-              "pl": "Pociąg ze Lwowa do Odessy odjeżdża następnego dnia, dlatego sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później.",
-              "ru": "Поезд из Львова в Одессу отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд зі Львова до Одеси відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Lviv to Odesa departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg ze Lwowa do Odessy odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Львова в Одессу отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд зі Львова до Одеси відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Uzhhorod",
+            "pl": "Z przesiadką w Użhorodzie",
+            "ru": "С пересадкой в Ужгороде",
+            "uk": "З пересадкою в Ужгороді"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Budapest → Chop ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest → Czop",
+                "ru": "Купить на сайте MÁV билет Будапешт → Чоп",
+                "uk": "Купити на сайті MÁV квиток Будапешт → Чоп"
+              },
+              "pri": true,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Uzhhorod → Odesa ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Użhorod → Odessa",
+                "ru": "Купить в приложении УЗ билет Ужгород → Одесса",
+                "uk": "Купити в застосунку УЗ квиток Ужгород → Одеса"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Select train No. 032Л and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 032Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 032Л и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп в застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 032Л і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+            },
+            {
+              "en": "You will need to travel from Chop to Uzhhorod by road.",
+              "pl": "Z Czopu do Użhorodu trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Ужгород нужно доехать автотранспортом.",
+              "uk": "З Чопа до Ужгорода потрібно доїхати автотранспортом."
+            },
+            {
+              "en": "The train from Uzhhorod to Odesa departs on the same day. You can buy a ticket for train 037Л in the Ukrzaliznytsia app: sales open 20 days before departure, the same as for train 032Л.",
+              "pl": "Pociąg z Użhorodu do Odessy odjeżdża tego samego dnia. Bilet na pociąg 037Л kupisz w aplikacji Ukrzaliznytsia: sprzedaż rusza na 20 dni przed odjazdem, tak samo jak na pociąg 032Л.",
+              "ru": "Поезд из Ужгорода в Одессу отправляется в тот же день. Билет на поезд 037Л можно купить в приложении «Укрзалізниця»: продажа открывается за 20 суток до отправления, как и на поезд 032Л.",
+              "uk": "Поїзд з Ужгорода до Одеси відправляється того самого дня. Квиток на поїзд 037Л можна придбати в застосунку «Укрзалізниця»: продаж відкривається за 20 діб до відправлення, як і на поїзд 032Л."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8790,7 +8955,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "dnipro_budapest",
@@ -8886,16 +9051,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Chop and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 003П and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Czop i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 003П i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Чоп и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 003П и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 003П і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Chop and the travel date. Sales open 10 days before departure at 08:00 Kyiv time. Choose train 003П and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Czop i datę podróży. Sprzedaż biletów rusza na 10 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 003П i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Чоп и укажите дату поездки. Продажа билетов открывается за 10 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 003П и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 003П і сплатіть квиток."
             },
             {
-              "en": "The train Chop → Budapest departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day. You can also buy a ticket in advance from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are usually cheaper.",
-              "pl": "Pociąg Czop → Budapest odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia. Bilet można też kupić wcześniej u węgierskiego przewoźnika MÁV — na jegy.mav.hu lub w aplikacji MÁVPlusz. Zwykle bilety MÁV są tańsze.",
-              "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Поїзд Чоп → Будапешт відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz. Як правило, квитки в MÁV дешевші."
+              "en": "The train Chop → Budapest departs the next day, and tickets for it go on sale 20 days before departure, so you can buy a ticket for it by the time sales open for the first train. You can also buy a ticket in advance from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are usually cheaper.",
+              "pl": "Pociąg Czop → Budapest odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg. Bilet można też kupić wcześniej u węgierskiego przewoźnika MÁV — na jegy.mav.hu lub w aplikacji MÁVPlusz. Zwykle bilety MÁV są tańsze.",
+              "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзд Чоп → Будапешт відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz. Як правило, квитки в MÁV дешевші."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8937,16 +9102,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Mukachevo and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 003П and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 003П i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Мукачево и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 003П и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 003П і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Mukachevo and the travel date. Sales open 10 days before departure at 08:00 Kyiv time. Choose train 003П and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 10 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 003П i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Мукачево и укажите дату поездки. Продажа билетов открывается за 10 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 003П и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 003П і сплатіть квиток."
             },
             {
-              "en": "The train from Mukachevo to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Mukaczewa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Мукачева в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Мукачева до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Mukachevo to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg z Mukaczewa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Мукачева в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд із Мукачева до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -8988,16 +9153,16 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 119П and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 119П i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 119П и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 119П і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Kyiv and the travel date. Sales open 10 days before departure at 08:00 Kyiv time. Choose train 119П and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Kijów i datę podróży. Sprzedaż biletów rusza na 10 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 119П i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Киев и укажите дату поездки. Продажа билетов открывается за 10 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 119П и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 119П і сплатіть квиток."
             },
             {
-              "en": "The train from Kyiv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Kyiv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9010,7 +9175,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "dnipro_prague",
@@ -9456,10 +9621,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Харків → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 063О і сплатіть квиток."
             },
             {
-              "en": "The train from Kyiv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Kyiv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9507,10 +9672,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Харків → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 021О і сплатіть квиток."
             },
             {
-              "en": "The train from Lviv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Lviv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9523,7 +9688,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "kharkiv_prague",
@@ -9857,10 +10022,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 012Ш і сплатіть квиток."
             },
             {
-              "en": "The train from Lviv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Lviv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9873,7 +10038,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "odesa_prague",
@@ -10776,10 +10941,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Budapest Keleti → Lviv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest Keleti → Lwów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Львов и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт-Келеті → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом."
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest Keleti → Lviv and the travel date. Sales open 45 days before departure at 08:00 Kyiv time.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest Keleti → Lwów i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Львов и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт-Келеті → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом."
             },
             {
               "en": "Pick a seat and pay by bank card. The e-ticket will appear in the app. Show it with your passport when boarding.",
@@ -10821,16 +10986,16 @@
           ],
           "steps": [
             {
-              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 40347), which passes through Budapest: tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 40347), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 40347), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 40347), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
-              "en": "Purchase a ticket for the Chop → Lviv route in the Ukrzaliznytsia app. If the train from Chop to Lviv departs the following day, tickets for it will go on sale in the Ukrzaliznytsia app one day later.",
-              "pl": "Kup bilet na trasie Czop → Lwów w aplikacji „Ukrzaliznytsia”. Jeśli pociąg z Czopu do Lwowa odjeżdża następnego dnia, sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpocznie się dzień później.",
-              "ru": "Приобретите билет Чоп → Львов в приложении «Укрзалізниця». Если поезд из Чопа в Львов отправляется на следующие сутки, то продажа билетов на них в приложении «Укрзалізниця» откроется на следующий день.",
-              "uk": "Придбайте квиток Чоп → Львів у застосунку «Укрзалізниця». Якщо поїзд із Чопа до Львова відправляється наступної доби, то продаж квитків на нього в застосунку «Укрзалізниця» відкриється наступного дня."
+              "en": "Purchase a ticket for the Chop → Lviv route in the Ukrzaliznytsia app. If the train from Chop to Lviv departs the following day, tickets for it will go on sale in the Ukrzaliznytsia app one day later. If you travel on train 347, you will be able to buy the ticket for the next train later than the ticket for 347: sales for it open 20 days before departure.",
+              "pl": "Kup bilet na trasie Czop → Lwów w aplikacji „Ukrzaliznytsia”. Jeśli pociąg z Czopu do Lwowa odjeżdża następnego dnia, sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpocznie się dzień później. Jeśli jedziesz pociągiem 347, bilet na kolejny pociąg kupisz później niż bilet na 347: sprzedaż na niego rusza na 20 dni przed odjazdem.",
+              "ru": "Приобретите билет Чоп → Львов в приложении «Укрзалізниця». Если поезд из Чопа в Львов отправляется на следующие сутки, то продажа билетов на них в приложении «Укрзалізниця» откроется на следующий день. Если вы едете на поезде 347, билет на следующий поезд можно будет купить позже, чем билет на 347: на него продажа открывается за 20 суток до отправления.",
+              "uk": "Придбайте квиток Чоп → Львів у застосунку «Укрзалізниця». Якщо поїзд із Чопа до Львова відправляється наступної доби, то продаж квитків на нього в застосунку «Укрзалізниця» відкриється наступного дня. Якщо ви їдете поїздом 347, квиток на наступний поїзд можна буде придбати пізніше, ніж квиток на 347: на нього продаж відкривається за 20 діб до відправлення."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -10843,7 +11008,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-18T08:51:39.058159+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "lviv_budapest",
@@ -10937,10 +11102,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Lviv → Budapest Keleti and the travel date. Sales open 20 days before departure at 08:00 Kyiv time.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Lwów → Budapest Keleti i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Львов → Будапешт и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Львів → Будапешт-Келеті і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом."
+              "en": "Open the Ukrzaliznytsia app, choose the route Lviv → Budapest Keleti and the travel date. Sales open 45 days before departure at 08:00 Kyiv time.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Lwów → Budapest Keleti i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Львов → Будапешт и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Львів → Будапешт-Келеті і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом."
             },
             {
               "en": "Pick a seat and pay by bank card. The e-ticket will appear in the app. Show it with your passport when boarding.",
@@ -10988,10 +11153,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Львів → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть потрібний поїзд і оплатіть квиток."
             },
             {
-              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. The exception is train 007 Chop → Vienna (D 40479), which passes through Budapest: tickets for it go on sale 30 days before departure. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -11004,7 +11169,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-03T14:29:42.964503+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "lviv_prague",
@@ -11625,10 +11790,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Кременчук → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 791Д і сплатіть квиток."
             },
             {
-              "en": "The train from Kyiv to Budapest Keleti departs the next day, so ticket sales for it in the Ukrzaliznytsia app open the next day.",
-              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnej doby, dlatego sprzedaż biletów na niego w aplikacji Ukrzaliznytsia rusza następnego dnia.",
-              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день.",
-              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня."
+              "en": "The train from Kyiv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -11641,7 +11806,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-04T07:43:06.429+00:00"
+    "updated_at": "2026-12-14T20:32:19.753953+00:00"
   },
   {
     "id": "kremenchuk_prague",
