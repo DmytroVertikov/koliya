@@ -429,7 +429,18 @@
     "x": null,
     "border": null,
     "like_id": "kw",
-    "names": {},
+    "names": {
+      "Киев": {
+        "en": "Kyiv",
+        "pl": "Kijów",
+        "uk": "Київ"
+      },
+      "Вроцлав": {
+        "en": "Wrocław",
+        "pl": "Wrocław",
+        "uk": "Вроцлав"
+      }
+    },
     "extra": {
       "border": "after",
       "direct": false
@@ -533,7 +544,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-13T12:12:00.580615+00:00"
+    "updated_at": "2026-12-21T17:32:44.873591+00:00"
   },
   {
     "id": "krakow_kyiv",
