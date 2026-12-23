@@ -81,19 +81,19 @@
   "f": "og/uk/kyiv-wroclaw.jpg",
   "l": "uk",
   "a": "Київ",
-  "b": "Вроцлав Головний"
+  "b": "Вроцлав"
  },
  {
   "f": "og/en/kyiv-wroclaw.jpg",
   "l": "en",
   "a": "Kyiv",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/pl/kyiv-wroclaw.jpg",
   "l": "pl",
   "a": "Kijów",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/ru/krakow-kyiv.jpg",
@@ -128,19 +128,19 @@
  {
   "f": "og/uk/wroclaw-kyiv.jpg",
   "l": "uk",
-  "a": "Вроцлав Головний",
+  "a": "Вроцлав",
   "b": "Київ"
  },
  {
   "f": "og/en/wroclaw-kyiv.jpg",
   "l": "en",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Kyiv"
  },
  {
   "f": "og/pl/wroclaw-kyiv.jpg",
   "l": "pl",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Kijów"
  },
  {
@@ -321,19 +321,19 @@
   "f": "og/uk/dnipro-wroclaw.jpg",
   "l": "uk",
   "a": "Дніпро",
-  "b": "Вроцлав Головний"
+  "b": "Вроцлав"
  },
  {
   "f": "og/en/dnipro-wroclaw.jpg",
   "l": "en",
   "a": "Dnipro",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/pl/dnipro-wroclaw.jpg",
   "l": "pl",
   "a": "Dnipro",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/ru/krakow-dnipro.jpg",
@@ -368,19 +368,19 @@
  {
   "f": "og/uk/wroclaw-dnipro.jpg",
   "l": "uk",
-  "a": "Вроцлав Головний",
+  "a": "Вроцлав",
   "b": "Дніпро"
  },
  {
   "f": "og/en/wroclaw-dnipro.jpg",
   "l": "en",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Dnipro"
  },
  {
   "f": "og/pl/wroclaw-dnipro.jpg",
   "l": "pl",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Dnipro"
  },
  {
@@ -561,19 +561,19 @@
   "f": "og/uk/kharkiv-wroclaw.jpg",
   "l": "uk",
   "a": "Харків",
-  "b": "Вроцлав Головний"
+  "b": "Вроцлав"
  },
  {
   "f": "og/en/kharkiv-wroclaw.jpg",
   "l": "en",
   "a": "Kharkiv",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/pl/kharkiv-wroclaw.jpg",
   "l": "pl",
   "a": "Charków",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/ru/krakow-kharkiv.jpg",
@@ -608,19 +608,19 @@
  {
   "f": "og/uk/wroclaw-kharkiv.jpg",
   "l": "uk",
-  "a": "Вроцлав Головний",
+  "a": "Вроцлав",
   "b": "Харків"
  },
  {
   "f": "og/en/wroclaw-kharkiv.jpg",
   "l": "en",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Kharkiv"
  },
  {
   "f": "og/pl/wroclaw-kharkiv.jpg",
   "l": "pl",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Charków"
  },
  {
@@ -801,19 +801,19 @@
   "f": "og/uk/odesa-wroclaw.jpg",
   "l": "uk",
   "a": "Одеса",
-  "b": "Вроцлав Головний"
+  "b": "Вроцлав"
  },
  {
   "f": "og/en/odesa-wroclaw.jpg",
   "l": "en",
   "a": "Odesa",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/pl/odesa-wroclaw.jpg",
   "l": "pl",
   "a": "Odessa",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/ru/krakow-odesa.jpg",
@@ -848,19 +848,19 @@
  {
   "f": "og/uk/wroclaw-odesa.jpg",
   "l": "uk",
-  "a": "Вроцлав Головний",
+  "a": "Вроцлав",
   "b": "Одеса"
  },
  {
   "f": "og/en/wroclaw-odesa.jpg",
   "l": "en",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Odesa"
  },
  {
   "f": "og/pl/wroclaw-odesa.jpg",
   "l": "pl",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Odessa"
  },
  {
@@ -993,19 +993,19 @@
   "f": "og/uk/lviv-wroclaw.jpg",
   "l": "uk",
   "a": "Львів",
-  "b": "Вроцлав Головний"
+  "b": "Вроцлав"
  },
  {
   "f": "og/en/lviv-wroclaw.jpg",
   "l": "en",
   "a": "Lviv",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/pl/lviv-wroclaw.jpg",
   "l": "pl",
   "a": "Lwów",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/ru/krakow-lviv.jpg",
@@ -1040,19 +1040,19 @@
  {
   "f": "og/uk/wroclaw-lviv.jpg",
   "l": "uk",
-  "a": "Вроцлав Головний",
+  "a": "Вроцлав",
   "b": "Львів"
  },
  {
   "f": "og/en/wroclaw-lviv.jpg",
   "l": "en",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Lviv"
  },
  {
   "f": "og/pl/wroclaw-lviv.jpg",
   "l": "pl",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Lwów"
  },
  {
@@ -1185,19 +1185,19 @@
   "f": "og/uk/kremenchuk-wroclaw.jpg",
   "l": "uk",
   "a": "Кременчук",
-  "b": "Вроцлав Головний"
+  "b": "Вроцлав"
  },
  {
   "f": "og/en/kremenchuk-wroclaw.jpg",
   "l": "en",
   "a": "Kremenchuk",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/pl/kremenchuk-wroclaw.jpg",
   "l": "pl",
   "a": "Krzemieńczuk",
-  "b": "Wrocław Główny"
+  "b": "Wrocław"
  },
  {
   "f": "og/ru/krakow-kremenchuk.jpg",
@@ -1232,19 +1232,19 @@
  {
   "f": "og/uk/wroclaw-kremenchuk.jpg",
   "l": "uk",
-  "a": "Вроцлав Головний",
+  "a": "Вроцлав",
   "b": "Кременчук"
  },
  {
   "f": "og/en/wroclaw-kremenchuk.jpg",
   "l": "en",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Kremenchuk"
  },
  {
   "f": "og/pl/wroclaw-kremenchuk.jpg",
   "l": "pl",
-  "a": "Wrocław Główny",
+  "a": "Wrocław",
   "b": "Krzemieńczuk"
  },
  {
