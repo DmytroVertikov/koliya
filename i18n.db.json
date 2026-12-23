@@ -945,6 +945,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Броды",
+   "name_uk": "Броди",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Брюховичи",
    "name_uk": "Брюховичі",
    "name_en": "Briukhovychi",
@@ -991,6 +1005,20 @@
    "aliases": [
     "Будапешт Нюгати"
    ]
+  },
+  {
+   "name_ru": "Будапешт Ференцварош",
+   "name_uk": "Будапешт Ференцварош",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
   },
   {
    "name_ru": "Будапешт-Келенфельд",
@@ -2650,6 +2678,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Лавочне",
+   "name_uk": "Лавочне",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Ланьцут",
    "name_uk": "Ланьцут",
    "name_en": "Łańcut",
@@ -3583,6 +3625,20 @@
    "in_ru": "в Полтаве",
    "in_uk": "у Полтаві",
    "in_pl": "w Połtawie",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Полтава-Южная",
+   "name_uk": "Полтава-Південна",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -5281,6 +5337,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-21T17:37:16.002854+00:00"
+  "updated": "2026-12-23T21:02:58.939094+00:00"
  }
 }

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<!-- build vf0c87a9c direct=false x=Перемышль Главный -->
+<!-- build vf0c87a9c direct=false x=Чоп -->
 <html lang="pl">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Wiedeń → Charków pociągiem | Koliya</title>
-    <meta name="description" content="Pociągi Wiedeń — Charków z przesiadką w Przemyślu: godziny, stacje, czas podróży.">
+    <meta name="description" content="Pociągi Wiedeń — Charków z przesiadką w Czopie: godziny, stacje, czas podróży.">
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#12145c">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -20,7 +20,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Колія">
     <meta property="og:title" content="Wiedeń → Charków pociągiem | Koliya">
-    <meta property="og:description" content="Pociągi Wiedeń — Charków z przesiadką w Przemyślu: godziny, stacje, czas podróży.">
+    <meta property="og:description" content="Pociągi Wiedeń — Charków z przesiadką w Czopie: godziny, stacje, czas podróży.">
     <meta property="og:url" content="https://koliya.org/pl/vienna-kharkiv.html">
     <meta property="og:locale" content="pl_PL">
     <meta property="og:locale:alternate" content="ru_RU">
@@ -274,9 +274,9 @@
     <div class="wrap"><div class="hbar"><a class="logo" href="./"><span class="rails" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/><path d="M8 21l2-4M16 21l-2-4"/></svg></span><span class="wm">КОЛІЯ</span></a><nav class="lang" aria-label="Language"><a href="../vienna-kharkiv.html" hreflang="ru" lang="ru">RU</a><a href="../uk/vienna-kharkiv.html" hreflang="uk" lang="uk">UK</a><a href="../en/vienna-kharkiv.html" hreflang="en" lang="en">EN</a><a href="../pl/vienna-kharkiv.html" hreflang="pl" lang="pl" class="on">PL</a></nav></div>
         <svg class="hero-art" viewBox="-24 -16 468 206" aria-hidden="true" focusable="false"><circle cx="410" cy="30" r="30" fill="#fff" fill-opacity=".06"/><circle cx="410" cy="30" r="16" fill="#fff" fill-opacity=".08"/><path d="M10 150C90 150 110 60 190 78S320 140 410 30" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/><circle cx="190" cy="78" r="6" fill="#fff" fill-opacity=".85"/><circle cx="300" cy="113" r="5" fill="#fff" fill-opacity=".6"/><circle cx="410" cy="30" r="8" fill="#fff"/><g transform="translate(10 150)"><circle r="12" fill="#ffd23f"/><path d="M-12 0A12 12 0 0 1 12 0Z" fill="#3b82f6"/></g></svg>
         <h1>Pociągiem: Wiedeń → Charków</h1>
-        <p id="lead">Rozkład pociągów Wiedeń — Charków: połączenia z przesiadką w Przemyślu. Czas podróży, postoje i informacje o zakupie biletów.</p></div>
+        <p id="lead">Rozkład pociągów Wiedeń — Charków: połączenia z przesiadką w Czopie. Czas podróży, postoje i informacje o zakupie biletów.</p></div>
 </header>
-<main class="wrap"><a class="back" href="./">← Strona główna</a> <a class="back" href="./#at-ua">Wszystkie trasy: Austria — Ukraina</a> <a class="back" href="kharkiv-vienna.html">🔄 Charków → Wiedeń</a>
+<main class="wrap"><a class="back" href="./">← Strona główna</a> <a class="back" href="./#pl-ua">Wszystkie trasy: Polska — Ukraina</a> <a class="back" href="kharkiv-vienna.html">🔄 Charków → Wiedeń</a>
     <p class="chk" id="chk" hidden>📅 Sprawdzono: <b></b></p>
     <div id="app"><p>Ładowanie…</p></div>
     <div id="more"></div> <!-- блок «Как купить билеты» лежит в HTML (виден поисковикам без JS), ниже JS добавляет «Ещё маршруты» -->
@@ -291,7 +291,7 @@
 <script src="../consent.js?v=f0c87a9c"></script>
 <script>
     const CARDS = {"FROM":"Вена","TO":"Харьков","SLICE":false,"HIDE":[],"SPLIT":[],"HAS_DIRECT":false,"HAS_BUY":false,"dh":"Pociąg bezpośredni","ds":"bez przesiadek","th":"Z przesiadką","noH":"Brak połączeń","noP":"Dodaj je w panelu administratora.","howq":"Jak kupić bilety?","hows":"Szczegółowa instrukcja dla każdego wariantu trasy.","how":"Instrukcja"}; /* настройки карточек (что показывать на странице); готовый HTML карточек уже лежит в #app (build.js), JS обновляет его свежими данными */
-    const FROM = "Вена", TO = "Харьков", BACK = "ua-at"; // FROM/TO: русские названия, как в шапке карточки в админке
+    const FROM = "Вена", TO = "Харьков", BACK = "ua-pl"; // FROM/TO: русские названия, как в шапке карточки в админке
     
     const app = document.getElementById("app");
     const norm = s => String(s || "").trim().toLowerCase();
@@ -317,7 +317,7 @@
     }).catch(() => {
         if (!app.querySelector(".opt")) app.innerHTML = `<div class="panel"><h2>Nie udało się załadować danych</h2><p>Odśwież stronę później.</p></div>` /* карточки из сборки остаются, если база недоступна */
     });
-    document.getElementById("more").insertAdjacentHTML("beforeend", moreRoutes({h: "Inne trasy", rev: "Trasa powrotna", from: "Inne trasy z miasta %s", to: "Inne trasy do miasta %s", dir: "Wszystkie trasy w tym kierunku", all: "Wszystkie kraje", home: "./", hash: "at-ua"}));
+    document.getElementById("more").insertAdjacentHTML("beforeend", moreRoutes({h: "Inne trasy", rev: "Trasa powrotna", from: "Inne trasy z miasta %s", to: "Inne trasy do miasta %s", dir: "Wszystkie trasy w tym kierunku", all: "Wszystkie kraje", home: "./", hash: "pl-ua"}));
 </script>
 </body>
 </html>

@@ -9877,6 +9877,39 @@
     "updated_at": "2026-12-13T12:12:00.580615+00:00"
   },
   {
+    "id": "kharkiv_vienna",
+    "file": "kharkiv-vienna.html",
+    "from_name": "Харьков",
+    "to_name": "Вена",
+    "route": "ua-pl",
+    "back": "pl-ua",
+    "rev": "vienna-kharkiv.html",
+    "kind": "transfer",
+    "x": "Чоп",
+    "border": null,
+    "like_id": "kw",
+    "names": {
+      "Вена": {
+        "en": "Wien Hbf",
+        "pl": "Wiedeń Główny",
+        "uk": "Відень-Головна"
+      },
+      "Харьков": {
+        "en": "Kharkiv",
+        "pl": "Charków",
+        "uk": "Харків"
+      }
+    },
+    "extra": {},
+    "sort": 1000,
+    "active": true,
+    "created_at": "2026-12-23T19:46:05.582993+00:00",
+    "texts": {},
+    "popular": false,
+    "buy": null,
+    "updated_at": "2026-12-23T19:46:05.582993+00:00"
+  },
+  {
     "id": "odesa_budapest",
     "file": "odesa-budapest.html",
     "from_name": "Одесса",
@@ -10865,6 +10898,39 @@
       ]
     },
     "updated_at": "2026-12-14T20:41:09.745591+00:00"
+  },
+  {
+    "id": "vienna_kharkiv",
+    "file": "vienna-kharkiv.html",
+    "from_name": "Вена",
+    "to_name": "Харьков",
+    "route": "pl-ua",
+    "back": "ua-pl",
+    "rev": "kharkiv-vienna.html",
+    "kind": "transfer",
+    "x": "Чоп",
+    "border": null,
+    "like_id": "wk",
+    "names": {
+      "Вена": {
+        "en": "Wien Hbf",
+        "pl": "Wiedeń Główny",
+        "uk": "Відень-Головна"
+      },
+      "Харьков": {
+        "en": "Kharkiv",
+        "pl": "Charków",
+        "uk": "Харків"
+      }
+    },
+    "extra": {},
+    "sort": 1000,
+    "active": true,
+    "created_at": "2026-12-23T19:46:05.582993+00:00",
+    "texts": {},
+    "popular": false,
+    "buy": null,
+    "updated_at": "2026-12-23T19:46:05.582993+00:00"
   },
   {
     "id": "budapest_lviv",
