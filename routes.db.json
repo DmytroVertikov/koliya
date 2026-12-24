@@ -9810,7 +9810,7 @@
         "title": "Харків → Відень потягом | Колія"
       }
     },
-    "popular": true,
+    "popular": false,
     "buy": {
       "note": {
         "en": "Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.",
@@ -10085,7 +10085,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:04:51.974276+00:00"
+    "updated_at": "2026-12-24T16:12:20.680726+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -11144,7 +11144,7 @@
         "title": "Відень → Харків потягом | Колія"
       }
     },
-    "popular": true,
+    "popular": false,
     "buy": {
       "note": {
         "en": "Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.",
@@ -11383,7 +11383,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:04:51.974276+00:00"
+    "updated_at": "2026-12-24T16:12:24.331019+00:00"
   },
   {
     "id": "vienna_odesa",
