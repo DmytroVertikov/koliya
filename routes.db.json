@@ -9904,7 +9904,32 @@
     "sort": 1000,
     "active": true,
     "created_at": "2026-12-23T19:46:05.582993+00:00",
-    "texts": {},
+    "texts": {
+      "en": {
+        "h1": "By train: Kharkiv → Vienna",
+        "desc": "Trains Kharkiv — Vienna with a change in Kyiv, Lviv, Uzhhorod, Chop and Budapest: times, stations, duration.",
+        "lead": "Train timetable Kharkiv — Vienna: connections with a change in Kyiv, Lviv, Uzhhorod, Chop and Budapest. Journey time, stops and ticket information.",
+        "title": "Kharkiv → Vienna by train | Koliya"
+      },
+      "pl": {
+        "h1": "Pociągiem: Charków → Wiedeń",
+        "desc": "Pociągi Charków — Wiedeń z przesiadką w Kijowie, Lwowie, Użhorodzie, Czopie i Budapeszcie: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Charków — Wiedeń: połączenia z przesiadką w Kijowie, Lwowie, Użhorodzie, Czopie i Budapeszcie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "title": "Charków → Wiedeń pociągiem | Koliya"
+      },
+      "ru": {
+        "h1": "Поездом: Харьков → Вена",
+        "desc": "Поезда Харьков — Вена с пересадкой в Киеве, Львове, Ужгороде, Чопе и Будапеште: время, станции, длительность.",
+        "lead": "Расписание поездов Харьков — Вена: варианты с пересадкой в Киеве, Львове, Ужгороде, Чопе и Будапеште. Время в пути, остановки и информация о покупке билетов.",
+        "title": "Харьков → Вена поездом | Колія"
+      },
+      "uk": {
+        "h1": "Потягом: Харків → Відень",
+        "desc": "Поїзди Харків — Відень з пересадкою у Києві, Львові, Ужгороді, Чопі та Будапешті: час, станції, тривалість.",
+        "lead": "Розклад поїздів Харків — Відень: варіанти з пересадкою у Києві, Львові, Ужгороді, Чопі та Будапешті. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "title": "Харків → Відень потягом | Колія"
+      }
+    },
     "popular": true,
     "buy": {
       "note": {
@@ -10220,7 +10245,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:37:20.900148+00:00"
+    "updated_at": "2026-12-24T07:48:41.794943+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -10322,10 +10347,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
             },
             {
-              "en": "You will need to travel from Uzhhorod to Chop by road.",
-              "pl": "Z Użhorodu do Czopu trzeba dojechać transportem drogowym.",
-              "ru": "Из Ужгорода в Чоп нужно доехать автотранспортом.",
-              "uk": "З Ужгорода до Чопа потрібно доїхати автотранспортом."
+              "en": "Tickets for the Uzhhorod → Chop train go on sale 2–3 days before departure. You will also need to travel from Uzhhorod to Chop by road.",
+              "pl": "Sprzedaż biletów na pociąg Użhorod → Czop rusza na 2–3 dni przed odjazdem. Z Użhorodu do Czopu trzeba też dojechać transportem drogowym.",
+              "ru": "Продажа билетов на поезд Ужгород → Чоп открывается за 2–3 суток до отправления. Также из Ужгорода в Чоп нужно доехать автотранспортом.",
+              "uk": "Продаж квитків на поїзд Ужгород → Чоп відкривається за 2–3 доби до відправлення. Також з Ужгорода до Чопа потрібно доїхати автотранспортом."
             },
             {
               "en": "The train from Chop to Budapest departs the following day, so tickets become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV at jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
@@ -10395,7 +10420,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-24T07:58:06.180688+00:00"
   },
   {
     "id": "odesa_prague",
@@ -10574,6 +10599,39 @@
       ]
     },
     "updated_at": "2026-12-13T12:12:00.580615+00:00"
+  },
+  {
+    "id": "odesa_vienna",
+    "file": "odesa-vienna.html",
+    "from_name": "Одесса",
+    "to_name": "Вена",
+    "route": "ua-at",
+    "back": "at-ua",
+    "rev": "vienna-odesa.html",
+    "kind": "transfer",
+    "x": "Чоп",
+    "border": null,
+    "like_id": "kw",
+    "names": {
+      "Вена": {
+        "en": "Wien Hbf",
+        "pl": "Wiedeń Główny",
+        "uk": "Відень-Головна"
+      },
+      "Одесса": {
+        "en": "Odesa",
+        "pl": "Odessa",
+        "uk": "Одеса"
+      }
+    },
+    "extra": {},
+    "sort": 1000,
+    "active": true,
+    "created_at": "2026-12-24T07:47:05.971254+00:00",
+    "texts": {},
+    "popular": false,
+    "buy": null,
+    "updated_at": "2026-12-24T07:47:05.971254+00:00"
   },
   {
     "id": "prague_dnipro",
@@ -11240,7 +11298,32 @@
     "sort": 1000,
     "active": true,
     "created_at": "2026-12-23T19:46:05.582993+00:00",
-    "texts": {},
+    "texts": {
+      "en": {
+        "h1": "By train: Vienna → Kharkiv",
+        "desc": "Trains Vienna — Kharkiv with a change in Chop, Kyiv, Uzhhorod, Budapest and Mukachevo: times, stations, duration.",
+        "lead": "Train timetable Vienna — Kharkiv: connections with a change in Chop, Kyiv, Uzhhorod, Budapest and Mukachevo. Journey time, stops and ticket information.",
+        "title": "Vienna → Kharkiv by train | Koliya"
+      },
+      "pl": {
+        "h1": "Pociągiem: Wiedeń → Charków",
+        "desc": "Pociągi Wiedeń — Charków z przesiadką w Czopie, Kijowie, Użhorodzie, Budapeszcie i Mukaczewie: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Wiedeń — Charków: połączenia z przesiadką w Czopie, Kijowie, Użhorodzie, Budapeszcie i Mukaczewie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "title": "Wiedeń → Charków pociągiem | Koliya"
+      },
+      "ru": {
+        "h1": "Поездом: Вена → Харьков",
+        "desc": "Поезда Вена — Харьков с пересадкой в Чопе, Киеве, Ужгороде, Будапеште и Мукачеве: время, станции, длительность.",
+        "lead": "Расписание поездов Вена — Харьков: варианты с пересадкой в Чопе, Киеве, Ужгороде, Будапеште и Мукачеве. Время в пути, остановки и информация о покупке билетов.",
+        "title": "Вена → Харьков поездом | Колія"
+      },
+      "uk": {
+        "h1": "Потягом: Відень → Харків",
+        "desc": "Поїзди Відень — Харків з пересадкою у Чопі, Києві, Ужгороді, Будапешті та Мукачеві: час, станції, тривалість.",
+        "lead": "Розклад поїздів Відень — Харків: варіанти з пересадкою у Чопі, Києві, Ужгороді, Будапешті та Мукачеві. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "title": "Відень → Харків потягом | Колія"
+      }
+    },
     "popular": true,
     "buy": {
       "note": {
@@ -11530,7 +11613,40 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:37:06.495746+00:00"
+    "updated_at": "2026-12-24T07:48:41.794943+00:00"
+  },
+  {
+    "id": "vienna_odesa",
+    "file": "vienna-odesa.html",
+    "from_name": "Вена",
+    "to_name": "Одесса",
+    "route": "at-ua",
+    "back": "ua-at",
+    "rev": "odesa-vienna.html",
+    "kind": "transfer",
+    "x": "Чоп",
+    "border": null,
+    "like_id": "wk",
+    "names": {
+      "Вена": {
+        "en": "Wien Hbf",
+        "pl": "Wiedeń Główny",
+        "uk": "Відень-Головна"
+      },
+      "Одесса": {
+        "en": "Odesa",
+        "pl": "Odessa",
+        "uk": "Одеса"
+      }
+    },
+    "extra": {},
+    "sort": 1000,
+    "active": true,
+    "created_at": "2026-12-24T07:47:05.971254+00:00",
+    "texts": {},
+    "popular": false,
+    "buy": null,
+    "updated_at": "2026-12-24T07:47:05.971254+00:00"
   },
   {
     "id": "budapest_lviv",
