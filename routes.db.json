@@ -9881,8 +9881,8 @@
     "file": "kharkiv-vienna.html",
     "from_name": "Харьков",
     "to_name": "Вена",
-    "route": "ua-pl",
-    "back": "pl-ua",
+    "route": "ua-at",
+    "back": "at-ua",
     "rev": "vienna-kharkiv.html",
     "kind": "transfer",
     "x": "Чоп",
@@ -10220,7 +10220,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:35:38.094856+00:00"
+    "updated_at": "2026-12-24T07:37:20.900148+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -11217,8 +11217,8 @@
     "file": "vienna-kharkiv.html",
     "from_name": "Вена",
     "to_name": "Харьков",
-    "route": "pl-ua",
-    "back": "ua-pl",
+    "route": "at-ua",
+    "back": "ua-at",
     "rev": "kharkiv-vienna.html",
     "kind": "transfer",
     "x": "Чоп",
@@ -11530,7 +11530,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:35:40.766519+00:00"
+    "updated_at": "2026-12-24T07:37:06.495746+00:00"
   },
   {
     "id": "budapest_lviv",
