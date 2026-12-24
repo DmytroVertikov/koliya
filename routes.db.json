@@ -9906,8 +9906,321 @@
     "created_at": "2026-12-23T19:46:05.582993+00:00",
     "texts": {},
     "popular": false,
-    "buy": null,
-    "updated_at": "2026-12-23T19:46:05.582993+00:00"
+    "buy": {
+      "note": {
+        "en": "Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.",
+        "pl": "Rozkłady jazdy mogą ulec zmianie. Aktualne informacje znajdziesz w aplikacji UZ i na stronie ÖBB.",
+        "ru": "Графики движения поездов могут измениться, актуальную информацию смотрите в приложении УЗ и на сайте ÖBB.",
+        "uk": "Графіки руху поїздів можуть змінюватися, актуальну інформацію дивіться в застосунку УЗ та на сайті ÖBB."
+      },
+      "blocks": [
+        {
+          "h": {
+            "en": "With transfers in Kyiv and Chop",
+            "pl": "Z przesiadkami w Kijowie i Czopie",
+            "ru": "С пересадкой в Киеве и Чопе",
+            "uk": "З пересадкою у Києві та Чопі"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Kharkiv → Kyiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Charków → Kijów",
+                "ru": "Купить в приложении УЗ билет Харьков → Киев",
+                "uk": "Купити в застосунку УЗ квиток Харків → Київ"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Kyiv → Chop ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Kijów → Czop",
+                "ru": "Купить в приложении УЗ билет Киев → Чоп",
+                "uk": "Купити в застосунку УЗ квиток Київ → Чоп"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Chop → Vienna ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Czop → Wiedeń",
+                "ru": "Купить на сайте ÖBB билет Чоп → Вена",
+                "uk": "Купити на сайті ÖBB квиток Чоп → Відень"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Kharkiv → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose the train you need and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Charków → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz odpowiedni pociąg i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Харьков → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите нужный поезд и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Харків → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток."
+            },
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Chop and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose the desired train and purchase your ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Czop i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz odpowiedni pociąg i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Чоп и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите нужный поезд и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток."
+            },
+            {
+              "en": "The Chop → Vienna trains depart the next day, so ticket sales for them in the Ukrzaliznytsia app open the following day. The exception is train 007 Chop → Vienna (D 40479): tickets for it go on sale 30 days before departure. You can also buy a ticket in advance from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app. In that case it will be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Pociągi Czop → Wiedeń odjeżdżają następnej doby, dlatego sprzedaż biletów na nie w aplikacji Ukrzaliznytsia rusza dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można też kupić wcześniej u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Поезда Чоп → Вена отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479): билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Поїзди Чоп → Відень відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479): квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With transfers in Kyiv and Budapest",
+            "pl": "Z przesiadkami w Kijowie i Budapeszcie",
+            "ru": "С пересадкой в Киеве и Будапеште",
+            "uk": "З пересадкою у Києві та Будапешті"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Kharkiv → Kyiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Charków → Kijów",
+                "ru": "Купить в приложении УЗ билет Харьков → Киев",
+                "uk": "Купити в застосунку УЗ квиток Харків → Київ"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Kyiv → Budapest ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Kijów → Budapest",
+                "ru": "Купить в приложении УЗ билет Киев → Будапешт",
+                "uk": "Купити в застосунку УЗ квиток Київ → Будапешт"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest Keleti → Wien Hbf ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest Keleti → Wiedeń Główny",
+                "ru": "Купить на сайте MÁV билет Будапешт → Вена",
+                "uk": "Купити на сайті MÁV квиток Будапешт-Келеті → Відень-Головна"
+              },
+              "pri": false,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest Keleti → Wien Hbf ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Budapest Keleti → Wiedeń Główny",
+                "ru": "Купить на сайте ÖBB билет Будапешт → Вена",
+                "uk": "Купити на сайті ÖBB квиток Будапешт-Келеті → Відень-Головна"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Kharkiv → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 063О and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Charków → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 063О i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Харьков → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 063О и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Харків → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 063О і сплатіть квиток."
+            },
+            {
+              "en": "The train from Kyiv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg z Kijowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Киева в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд із Києва до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
+            },
+            {
+              "en": "You can buy the Budapest Keleti → Wien Hbf ticket from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app, or from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app.",
+              "pl": "Bilet Budapest Keleti → Wiedeń Główny można kupić u węgierskiego przewoźnika MÁV — na jegy.mav.hu lub w aplikacji MÁVPlusz, albo u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets.",
+              "ru": "Билет Будапешт → Вена можно приобрести у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz, либо у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets.",
+              "uk": "Квиток Будапешт-Келеті → Відень-Головна можна придбати в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz, чи в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With transfers in Lviv and Budapest",
+            "pl": "Z przesiadkami we Lwowie i Budapeszcie",
+            "ru": "С пересадкой во Львове и Будапеште",
+            "uk": "З пересадкою у Львові та Будапешті"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Kharkiv → Lviv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Charków → Lwów",
+                "ru": "Купить в приложении УЗ билет Харьков → Львов",
+                "uk": "Купити в застосунку УЗ квиток Харків → Львів"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Lviv → Budapest ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Lwów → Budapest",
+                "ru": "Купить в приложении УЗ билет Львов → Будапешт",
+                "uk": "Купити в застосунку УЗ квиток Львів → Будапешт"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest Keleti → Wien Hbf ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest Keleti → Wiedeń Główny",
+                "ru": "Купить на сайте MÁV билет Будапешт → Вена",
+                "uk": "Купити на сайті MÁV квиток Будапешт-Келеті → Відень-Головна"
+              },
+              "pri": false,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest Keleti → Wien Hbf ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Budapest Keleti → Wiedeń Główny",
+                "ru": "Купить на сайте ÖBB билет Будапешт → Вена",
+                "uk": "Купити на сайті ÖBB квиток Будапешт-Келеті → Відень-Головна"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Kharkiv → Lviv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 021О and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Charków → Lwów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 021О i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Харьков → Львов и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 021О и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Харків → Львів і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 021О і сплатіть квиток."
+            },
+            {
+              "en": "The train from Lviv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
+              "pl": "Pociąg ze Lwowa do Budapest Keleti odjeżdża następnego dnia, a bilety na niego są w sprzedaży na 45 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pierwszy pociąg.",
+              "ru": "Поезд из Львова в Будапешт отправляется на следующие сутки, а билеты на него продаются за 45 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на первый поезд.",
+              "uk": "Поїзд зі Львова до Будапешта відправляється наступної доби, а квитки на нього продаються за 45 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на перший поїзд."
+            },
+            {
+              "en": "You can buy the Budapest Keleti → Wien Hbf ticket from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app, or from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app.",
+              "pl": "Bilet Budapest Keleti → Wiedeń Główny można kupić u węgierskiego przewoźnika MÁV — na jegy.mav.hu lub w aplikacji MÁVPlusz, albo u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets.",
+              "ru": "Билет Будапешт → Вена можно приобрести у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz, либо у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets.",
+              "uk": "Квиток Будапешт-Келеті → Відень-Головна можна придбати в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz, чи в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With transfers in Uzhhorod and Budapest",
+            "pl": "Z przesiadkami w Użhorodzie i Budapeszcie",
+            "ru": "С пересадкой в Ужгороде и Будапеште",
+            "uk": "З пересадкою в Ужгороді та Будапешті"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Kharkiv → Uzhhorod ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Charków → Użhorod",
+                "ru": "Купить в приложении УЗ билет Харьков → Ужгород",
+                "uk": "Купити в застосунку УЗ квиток Харків → Ужгород"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Chop → Budapest ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Czop → Budapest",
+                "ru": "Купить на сайте MÁV билет Чоп → Будапешт",
+                "uk": "Купити на сайті MÁV квиток Чоп → Будапешт"
+              },
+              "pri": false,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest Keleti → Wien Hbf ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Budapest Keleti → Wiedeń Główny",
+                "ru": "Купить на сайте MÁV билет Будапешт → Вена",
+                "uk": "Купити на сайті MÁV квиток Будапешт-Келеті → Відень-Головна"
+              },
+              "pri": false,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest Keleti → Wien Hbf ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Budapest Keleti → Wiedeń Główny",
+                "ru": "Купить на сайте ÖBB билет Будапешт → Вена",
+                "uk": "Купити на сайті ÖBB квиток Будапешт-Келеті → Відень-Головна"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, select the Kharkiv → Uzhhorod route, and enter your travel date. Tickets go on sale 20 days before departure at 08:00 Kyiv time. Select train 017O and pay for your ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Charków → Użhorod i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem o godzinie 08:00 czasu kijowskiego. Wybierz pociąg 017О i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Харьков → Ужгород и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 017О и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Харків → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть поїзд 017О та оплатіть квиток."
+            },
+            {
+              "en": "You will need to travel from Uzhhorod to Chop by road.",
+              "pl": "Z Użhorodu do Czopu trzeba dojechać transportem drogowym.",
+              "ru": "Из Ужгорода в Чоп нужно доехать автотранспортом.",
+              "uk": "З Ужгорода до Чопа потрібно доїхати автотранспортом."
+            },
+            {
+              "en": "The train from Chop to Budapest departs the following day, so tickets become available in the Ukrzaliznytsia app one day later. You can also purchase tickets in advance from the Hungarian railway operator MÁV at jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Pociąg z Czopu do Budapesztu odjeżdża następnego dnia, dlatego sprzedaż biletów na ten pociąg w aplikacji Ukrzaliznytsia rozpoczyna się dzień później. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Поезд Чоп → Будапешт отправляется на следующие сутки, поэтому продажа билетов на него в приложении «Укрзалізниця» открывается на следующий день. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзд Чоп → Будапешт відправляється наступної доби, тому продаж квитків на нього в застосунку «Укрзалізниця» відкривається наступного дня. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Як правило, квитки у MÁV дешевші."
+            },
+            {
+              "en": "You can buy the Budapest Keleti → Wien Hbf ticket from the Hungarian carrier MÁV, on jegy.mav.hu or in the MÁVPlusz app, or from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app.",
+              "pl": "Bilet Budapest Keleti → Wiedeń Główny można kupić u węgierskiego przewoźnika MÁV — na jegy.mav.hu lub w aplikacji MÁVPlusz, albo u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets.",
+              "ru": "Билет Будапешт → Вена можно приобрести у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz, либо у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets.",
+              "uk": "Квиток Будапешт-Келеті → Відень-Головна можна придбати в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz, чи в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        }
+      ]
+    },
+    "updated_at": "2026-12-24T07:33:28.064487+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -10929,8 +11242,295 @@
     "created_at": "2026-12-23T19:46:05.582993+00:00",
     "texts": {},
     "popular": false,
-    "buy": null,
-    "updated_at": "2026-12-23T19:46:05.582993+00:00"
+    "buy": {
+      "note": {
+        "en": "Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.",
+        "pl": "Rozkłady jazdy mogą ulec zmianie. Aktualne informacje znajdziesz w aplikacji UZ i na stronie ÖBB.",
+        "ru": "Графики движения поездов могут измениться, актуальную информацию смотрите в приложении УЗ и на сайте ÖBB.",
+        "uk": "Графіки руху поїздів можуть змінюватися, актуальну інформацію дивіться в застосунку УЗ та на сайті ÖBB."
+      },
+      "blocks": [
+        {
+          "h": {
+            "en": "With transfers in Chop and Kyiv",
+            "pl": "Z przesiadkami w Czopie i Kijowie",
+            "ru": "С пересадкой в Чопе и Киеве",
+            "uk": "З пересадкою у Чопі та Києві"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Wiedeń → Czop",
+                "ru": "Купить в приложении УЗ билет Вена → Чоп",
+                "uk": "Купити в застосунку УЗ квиток Відень → Чоп"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Chop → Kyiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Czop → Kijów",
+                "ru": "Купить в приложении УЗ билет Чоп → Киев",
+                "uk": "Купити в застосунку УЗ квиток Чоп → Київ"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Kyiv → Kharkiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Kijów → Charków",
+                "ru": "Купить в приложении УЗ билет Киев → Харьков",
+                "uk": "Купити в застосунку УЗ квиток Київ → Харків"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Vienna → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app. However, in this case, the ticket will be significantly more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Kup bilet na pociąg na trasie Wiedeń → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji „Ukrzaliznytsia”.",
+              "ru": "Приобретите билет на поезд Вена → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Придбайте квиток на поїзд Відень → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets. Однак у такому разі він коштуватиме значно дорожче, ніж у застосунку «Укрзалізниця»."
+            },
+            {
+              "en": "Purchase a ticket for the Chop → Kyiv route in the Ukrzaliznytsia app. If the train from Chop to Kyiv departs the following day, tickets for it will go on sale in the Ukrzaliznytsia app one day later.",
+              "pl": "Kup bilet na trasie Czop → Kijów w aplikacji „Ukrzaliznytsia”. Jeśli pociąg z Czopu do Kijowa odjeżdża następnego dnia, sprzedaż biletów na niego w aplikacji „Ukrzaliznytsia” rozpocznie się dzień później.",
+              "ru": "Приобретите билет Чоп → Киев в приложении «Укрзалізниця». Если поезд из Чопа в Киев отправляется на следующие сутки, то продажа билетов на него в приложении «Укрзалізниця» откроется на следующий день.",
+              "uk": "Придбайте квиток Чоп → Київ у застосунку «Укрзалізниця». Якщо поїзд із Чопа до Києва відправляється наступної доби, то продаж квитків на нього в застосунку «Укрзалізниця» відкриється наступного дня."
+            },
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Kharkiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 724К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Charków i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 724К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Харьков и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 724К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Харків і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 724К і сплатіть квиток."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Uzhhorod",
+            "pl": "Z przesiadką w Użhorodzie",
+            "ru": "С пересадкой в Ужгороде",
+            "uk": "З пересадкою в Ужгороді"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Wiedeń → Czop",
+                "ru": "Купить в приложении УЗ билет Вена → Чоп",
+                "uk": "Купити в застосунку УЗ квиток Відень → Чоп"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Uzhhorod → Kharkiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Użhorod → Charków",
+                "ru": "Купить в приложении УЗ билет Ужгород → Харьков",
+                "uk": "Купити в застосунку УЗ квиток Ужгород → Харків"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also purchase a ticket in advance from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app. However, in this case, the ticket will be significantly more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji „Ukrzaliznytsia”.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets. Однак у такому разі він коштуватиме значно дорожче, ніж у застосунку «Укрзалізниця»."
+            },
+            {
+              "en": "You will need to travel from Chop to Uzhhorod by road.",
+              "pl": "Z Czopu do Użhorodu trzeba dojechać transportem drogowym.",
+              "ru": "Из Чопа в Ужгород нужно доехать автотранспортом.",
+              "uk": "З Чопа до Ужгорода потрібно доїхати автотранспортом."
+            },
+            {
+              "en": "The train from Uzhhorod to Kharkiv departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 347Л.",
+              "pl": "Pociąg z Użhorodu do Charkowa odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 347Л.",
+              "ru": "Поезд из Ужгорода в Харьков отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 347Л.",
+              "uk": "Поїзд з Ужгорода до Харкова відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 347Л."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With transfers in Budapest and Kyiv",
+            "pl": "Z przesiadkami w Budapeszcie i Kijowie",
+            "ru": "С пересадкой в Будапеште и Киеве",
+            "uk": "З пересадкою у Будапешті та Києві"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Wien → Budapest ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Wiedeń → Budapest",
+                "ru": "Купить на сайте MÁV билет Вена → Будапешт",
+                "uk": "Купити на сайті MÁV квиток Відень → Будапешт"
+              },
+              "pri": true,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Wien → Budapest ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Budapest",
+                "ru": "Купить на сайте ÖBB билет Вена → Будапешт",
+                "uk": "Купити на сайті ÖBB квиток Відень → Будапешт"
+              },
+              "pri": true,
+              "url": "https://tickets.oebb.at/"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest → Kyiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Budapest → Kijów",
+                "ru": "Купить в приложении УЗ билет Будапешт → Киев",
+                "uk": "Купити в застосунку УЗ квиток Будапешт → Київ"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Kyiv → Kharkiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Kijów → Charków",
+                "ru": "Купить в приложении УЗ билет Киев → Харьков",
+                "uk": "Купити в застосунку УЗ квиток Київ → Харків"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Vienna → Budapest train from the Hungarian carrier MÁV — on jegy.mav.hu or in the MÁVPlusz app, or from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app.",
+              "pl": "Kup bilet na pociąg na trasie Wiedeń → Budapeszt u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz, albo u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets.",
+              "ru": "Приобретите билет на поезд Вена → Будапешт у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz, либо у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets.",
+              "uk": "Придбайте квиток на поїзд Відень → Будапешт в угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz, або в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets."
+            },
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Kyiv and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Kijów i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Киев и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+            },
+            {
+              "en": "The train from Kyiv to Kharkiv departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Kijowa do Charkowa odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Киева в Харьков отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Києва до Харкова відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        },
+        {
+          "h": {
+            "en": "With transfers in Budapest and Mukachevo",
+            "pl": "Z przesiadkami w Budapeszcie i Mukaczewie",
+            "ru": "С пересадкой в Будапеште и Мукачево",
+            "uk": "З пересадкою у Будапешті та Мукачеві"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Wien → Budapest ticket on MÁV",
+                "pl": "Kup na stronie MÁV bilet Wiedeń → Budapest",
+                "ru": "Купить на сайте MÁV билет Вена → Будапешт",
+                "uk": "Купити на сайті MÁV квиток Відень → Будапешт"
+              },
+              "pri": true,
+              "url": "https://jegy.mav.hu/"
+            },
+            {
+              "t": {
+                "en": "Buy the Wien → Budapest ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Budapest",
+                "ru": "Купить на сайте ÖBB билет Вена → Будапешт",
+                "uk": "Купити на сайті ÖBB квиток Відень → Будапешт"
+              },
+              "pri": true,
+              "url": "https://tickets.oebb.at/"
+            },
+            {
+              "t": {
+                "en": "Buy the Budapest → Mukachevo ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Budapest → Mukaczewo",
+                "ru": "Купить в приложении УЗ билет Будапешт → Мукачево",
+                "uk": "Купити в застосунку УЗ квиток Будапешт → Мукачево"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Mukachevo → Kharkiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Charków",
+                "ru": "Купить в приложении УЗ билет Мукачево → Харьков",
+                "uk": "Купити в застосунку УЗ квиток Мукачево → Харків"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Purchase a ticket for the Vienna → Budapest train from the Hungarian carrier MÁV — on jegy.mav.hu or in the MÁVPlusz app, or from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app.",
+              "pl": "Kup bilet na pociąg na trasie Wiedeń → Budapeszt u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz, albo u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets.",
+              "ru": "Приобретите билет на поезд Вена → Будапешт у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz, либо у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets.",
+              "uk": "Придбайте квиток на поїзд Відень → Будапешт в угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz, або в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets."
+            },
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Budapest → Mukachevo and the travel date. Sales open 45 days before departure at 08:00 Kyiv time. Choose train 010К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Budapest → Mukaczewo i datę podróży. Sprzedaż biletów rusza na 45 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 010К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Будапешт → Мукачево и укажите дату поездки. Продажа билетов открывается за 45 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 010К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Будапешт → Мукачево і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 010К і сплатіть квиток."
+            },
+            {
+              "en": "The train from Mukachevo to Kharkiv departs the next day, but tickets for it go on sale 20 days before departure, so you will be able to buy a ticket for it later than for train 010К.",
+              "pl": "Pociąg z Mukaczewa do Charkowa odjeżdża następnego dnia, ale bilety na niego są w sprzedaży na 20 dni przed odjazdem, dlatego bilet na niego kupisz później niż na pociąg 010К.",
+              "ru": "Поезд из Мукачева в Харьков отправляется на следующие сутки, а билеты на него продаются за 20 суток до отправления, поэтому купить билет на него можно будет позже, чем на поезд 010К.",
+              "uk": "Поїзд із Мукачева до Харкова відправляється наступної доби, а квитки на нього продаються за 20 діб до відправлення, тому придбати квиток на нього можна буде пізніше, ніж на поїзд 010К."
+            },
+            {
+              "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz oba e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните оба электронных билета в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
+        }
+      ]
+    },
+    "updated_at": "2026-12-24T07:33:28.064487+00:00"
   },
   {
     "id": "budapest_lviv",
