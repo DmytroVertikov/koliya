@@ -9905,7 +9905,7 @@
     "active": true,
     "created_at": "2026-12-23T19:46:05.582993+00:00",
     "texts": {},
-    "popular": false,
+    "popular": true,
     "buy": {
       "note": {
         "en": "Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.",
@@ -10220,7 +10220,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:33:28.064487+00:00"
+    "updated_at": "2026-12-24T07:35:38.094856+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -11241,7 +11241,7 @@
     "active": true,
     "created_at": "2026-12-23T19:46:05.582993+00:00",
     "texts": {},
-    "popular": false,
+    "popular": true,
     "buy": {
       "note": {
         "en": "Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.",
@@ -11530,7 +11530,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:33:28.064487+00:00"
+    "updated_at": "2026-12-24T07:35:40.766519+00:00"
   },
   {
     "id": "budapest_lviv",
