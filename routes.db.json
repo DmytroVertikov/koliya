@@ -6364,22 +6364,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Vienna → Chop ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Wiedeń → Czop",
-                "ru": "Купить в приложении УЗ билет Вена → Чоп",
-                "uk": "Купити в застосунку УЗ квиток Відень → Чоп"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Chop → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Czop → Kijów",
-                "ru": "Купить в приложении УЗ билет Чоп → Киев",
-                "uk": "Купити в застосунку УЗ квиток Чоп → Київ"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -6468,7 +6458,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:41:09.745591+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "kyiv_chisinau",
@@ -8318,22 +8308,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Mukachevo ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Mukaczewo",
-                "ru": "Купить в приложении УЗ билет Будапешт → Мукачево",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Мукачево"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Mukachevo → Dnipro ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Dnipro",
-                "ru": "Купить в приложении УЗ билет Мукачево → Днепр",
-                "uk": "Купити в застосунку УЗ квиток Мукачево → Дніпро"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8369,22 +8349,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Kijów",
-                "ru": "Купить в приложении УЗ билет Будапешт → Киев",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Dnipro ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Dnipro",
-                "ru": "Купить в приложении УЗ билет Киев → Днепр",
-                "uk": "Купити в застосунку УЗ квиток Київ → Дніпро"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8463,7 +8433,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "budapest_kharkiv",
@@ -8538,22 +8508,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Mukachevo ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Mukaczewo",
-                "ru": "Купить в приложении УЗ билет Будапешт → Мукачево",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Мукачево"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Mukachevo → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Charków",
-                "ru": "Купить в приложении УЗ билет Мукачево → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Мукачево → Харків"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8589,22 +8549,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Kijów",
-                "ru": "Купить в приложении УЗ билет Будапешт → Киев",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Charków",
-                "ru": "Купить в приложении УЗ билет Киев → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Київ → Харків"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8640,22 +8590,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Lviv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Lwów",
-                "ru": "Купить в приложении УЗ билет Будапешт → Львов",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Львів"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Lviv → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Lwów → Charków",
-                "ru": "Купить в приложении УЗ билет Львов → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Львів → Харків"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8740,7 +8680,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "budapest_odesa",
@@ -8815,22 +8755,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Mukachevo ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Mukaczewo",
-                "ru": "Купить в приложении УЗ билет Будапешт → Мукачево",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Мукачево"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Mukachevo → Odesa ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Odessa",
-                "ru": "Купить в приложении УЗ билет Мукачево → Одесса",
-                "uk": "Купити в застосунку УЗ квиток Мукачево → Одеса"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8866,22 +8796,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Budapest → Lviv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Lwów",
-                "ru": "Купить в приложении УЗ билет Будапешт → Львов",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Львів"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Lviv → Odesa ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Lwów → Odessa",
-                "ru": "Купить в приложении УЗ билет Львов → Одесса",
-                "uk": "Купити в застосунку УЗ квиток Львів → Одеса"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -8966,7 +8886,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "dnipro_budapest",
@@ -9092,22 +9012,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Dnipro → Mukachevo ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Dnipro → Mukaczewo",
-                "ru": "Купить в приложении УЗ билет Днепр → Мукачево",
-                "uk": "Купити в застосунку УЗ квиток Дніпро → Мукачево"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Mukachevo → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Budapest",
-                "ru": "Купить в приложении УЗ билет Мукачево → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Мукачево → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -9143,22 +9053,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Dnipro → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Dnipro → Kijów",
-                "ru": "Купить в приложении УЗ билет Днепр → Киев",
-                "uk": "Купити в застосунку УЗ квиток Дніпро → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Budapest",
-                "ru": "Купить в приложении УЗ билет Киев → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Київ → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -9186,7 +9086,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:41:09.745591+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "dnipro_prague",
@@ -9605,22 +9505,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Kharkiv → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Charków → Kijów",
-                "ru": "Купить в приложении УЗ билет Харьков → Киев",
-                "uk": "Купити в застосунку УЗ квиток Харків → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Budapest",
-                "ru": "Купить в приложении УЗ билет Киев → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Київ → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -9656,22 +9546,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Kharkiv → Lviv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Charków → Lwów",
-                "ru": "Купить в приложении УЗ билет Харьков → Львов",
-                "uk": "Купити в застосунку УЗ квиток Харків → Львів"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Lviv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Lwów → Budapest",
-                "ru": "Купить в приложении УЗ билет Львов → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Львів → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -9699,7 +9579,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "kharkiv_prague",
@@ -9949,22 +9829,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Kharkiv → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Charków → Kijów",
-                "ru": "Купить в приложении УЗ билет Харьков → Киев",
-                "uk": "Купити в застосунку УЗ квиток Харків → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Chop ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Czop",
-                "ru": "Купить в приложении УЗ билет Киев → Чоп",
-                "uk": "Купити в застосунку УЗ квиток Київ → Чоп"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             },
             {
@@ -10016,22 +9886,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Kharkiv → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Charków → Kijów",
-                "ru": "Купить в приложении УЗ билет Харьков → Киев",
-                "uk": "Купити в застосунку УЗ квиток Харків → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Budapest",
-                "ru": "Купить в приложении УЗ билет Киев → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Київ → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             },
             {
@@ -10093,22 +9953,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Kharkiv → Lviv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Charków → Lwów",
-                "ru": "Купить в приложении УЗ билет Харьков → Львов",
-                "uk": "Купити в застосунку УЗ квиток Харків → Львів"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Lviv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Lwów → Budapest",
-                "ru": "Купить в приложении УЗ билет Львов → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Львів → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             },
             {
@@ -10180,20 +10030,10 @@
             },
             {
               "t": {
-                "en": "Buy the Chop → Budapest ticket on MÁV",
-                "pl": "Kup na stronie MÁV bilet Czop → Budapest",
-                "ru": "Купить на сайте MÁV билет Чоп → Будапешт",
-                "uk": "Купити на сайті MÁV квиток Чоп → Будапешт"
-              },
-              "pri": false,
-              "url": "https://jegy.mav.hu/"
-            },
-            {
-              "t": {
-                "en": "Buy the Budapest Keleti → Wien Hbf ticket on MÁV",
-                "pl": "Kup na stronie MÁV bilet Budapest Keleti → Wiedeń Główny",
-                "ru": "Купить на сайте MÁV билет Будапешт → Вена",
-                "uk": "Купити на сайті MÁV квиток Будапешт-Келеті → Відень-Головна"
+                "en": "Buy tickets on the MÁV website",
+                "pl": "Kup bilety na stronie MÁV",
+                "ru": "Купить билеты на сайте MÁV",
+                "uk": "Купити квитки на сайті MÁV"
               },
               "pri": false,
               "url": "https://jegy.mav.hu/"
@@ -10245,7 +10085,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:48:41.794943+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -10377,22 +10217,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Odesa → Lviv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Odessa → Lwów",
-                "ru": "Купить в приложении УЗ билет Одесса → Львов",
-                "uk": "Купити в застосунку УЗ квиток Одеса → Львів"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Lviv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Lwów → Budapest",
-                "ru": "Купить в приложении УЗ билет Львов → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Львів → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -10420,7 +10250,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:58:06.180688+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "odesa_prague",
@@ -11225,22 +11055,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Vienna → Chop ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Wiedeń → Czop",
-                "ru": "Купить в приложении УЗ билет Вена → Чоп",
-                "uk": "Купити в застосунку УЗ квиток Відень → Чоп"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Chop → Dnipro ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Czop → Dnipro",
-                "ru": "Купить в приложении УЗ билет Чоп → Днепр",
-                "uk": "Купити в застосунку УЗ квиток Чоп → Дніпро"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -11268,7 +11088,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:41:09.745591+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "vienna_kharkiv",
@@ -11343,32 +11163,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Vienna → Chop ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Wiedeń → Czop",
-                "ru": "Купить в приложении УЗ билет Вена → Чоп",
-                "uk": "Купити в застосунку УЗ квиток Відень → Чоп"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Chop → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Czop → Kijów",
-                "ru": "Купить в приложении УЗ билет Чоп → Киев",
-                "uk": "Купити в застосунку УЗ квиток Чоп → Київ"
-              },
-              "pri": false,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Charków",
-                "ru": "Купить в приложении УЗ билет Киев → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Київ → Харків"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -11410,22 +11210,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Vienna → Chop ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Wiedeń → Czop",
-                "ru": "Купить в приложении УЗ билет Вена → Чоп",
-                "uk": "Купити в застосунку УЗ квиток Відень → Чоп"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Uzhhorod → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Użhorod → Charków",
-                "ru": "Купить в приложении УЗ билет Ужгород → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Ужгород → Харків"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -11487,20 +11277,10 @@
             },
             {
               "t": {
-                "en": "Buy the Budapest → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Kijów",
-                "ru": "Купить в приложении УЗ билет Будапешт → Киев",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Київ"
-              },
-              "pri": false,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Charków",
-                "ru": "Купить в приложении УЗ билет Киев → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Київ → Харків"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": false,
               "url": "https://app.uz.gov.ua/start"
@@ -11564,20 +11344,10 @@
             },
             {
               "t": {
-                "en": "Buy the Budapest → Mukachevo ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Budapest → Mukaczewo",
-                "ru": "Купить в приложении УЗ билет Будапешт → Мукачево",
-                "uk": "Купити в застосунку УЗ квиток Будапешт → Мукачево"
-              },
-              "pri": false,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Mukachevo → Kharkiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Mukaczewo → Charków",
-                "ru": "Купить в приложении УЗ билет Мукачево → Харьков",
-                "uk": "Купити в застосунку УЗ квиток Мукачево → Харків"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": false,
               "url": "https://app.uz.gov.ua/start"
@@ -11613,7 +11383,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T07:48:41.794943+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "vienna_odesa",
@@ -12556,22 +12326,12 @@
           "btns": [
             {
               "t": {
-                "en": "Buy the Kremenchuk → Kyiv ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Krzemieńczuk → Kijów",
-                "ru": "Купить в приложении УЗ билет Кременчуг → Киев",
-                "uk": "Купити в застосунку УЗ квиток Кременчук → Київ"
+                "en": "Buy tickets in the UZ app",
+                "pl": "Kup bilety w aplikacji UZ",
+                "ru": "Купить билеты в приложении УЗ",
+                "uk": "Купити квитки в застосунку УЗ"
               },
               "pri": true,
-              "url": "https://app.uz.gov.ua/start"
-            },
-            {
-              "t": {
-                "en": "Buy the Kyiv → Budapest ticket in the UZ app",
-                "pl": "Kup w aplikacji UZ bilet Kijów → Budapest",
-                "ru": "Купить в приложении УЗ билет Киев → Будапешт",
-                "uk": "Купити в застосунку УЗ квиток Київ → Будапешт"
-              },
-              "pri": false,
               "url": "https://app.uz.gov.ua/start"
             }
           ],
@@ -12599,7 +12359,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-24T16:04:51.974276+00:00"
   },
   {
     "id": "kremenchuk_prague",
