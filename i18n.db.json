@@ -947,11 +947,11 @@
   {
    "name_ru": "Броды",
    "name_uk": "Броди",
-   "name_en": null,
-   "name_pl": null,
-   "in_ru": null,
-   "in_uk": null,
-   "in_pl": null,
+   "name_en": "Brody",
+   "name_pl": "Brody",
+   "in_ru": "в Бродах",
+   "in_uk": "у Бродах",
+   "in_pl": "w Brodach",
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -1009,8 +1009,8 @@
   {
    "name_ru": "Будапешт Ференцварош",
    "name_uk": "Будапешт Ференцварош",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Budapest Ferencváros",
+   "name_pl": "Budapest Ferencváros",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -2680,8 +2680,8 @@
   {
    "name_ru": "Лавочне",
    "name_uk": "Лавочне",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Lavochne",
+   "name_pl": "Ławoczne",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -3634,8 +3634,8 @@
   {
    "name_ru": "Полтава-Южная",
    "name_uk": "Полтава-Південна",
-   "name_en": null,
-   "name_pl": null,
+   "name_en": "Poltava-Pivdenna",
+   "name_pl": "Połtawa Południowa",
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -5274,14 +5274,6 @@
  ],
  "trains": [
   {
-   "number": "070К",
-   "badge": "even"
-  },
-  {
-   "number": "070О",
-   "badge": "odd"
-  },
-  {
    "number": "705К",
    "badge": "seat"
   },
@@ -5337,6 +5329,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-24T16:12:24.331019+00:00"
+  "updated": "2026-12-28T06:43:18.849635+00:00"
  }
 }
