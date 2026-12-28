@@ -133,11 +133,37 @@ function deriveHead(legs) {
     return {from: f ? f.name : "", ft: f ? depOf(f.time) : "", to: l ? l.name : "", tt: l ? arrOf(l.time) : "", dur: "", tag: ""}
 }
 
+/* «Через день с 27.12.2026 по 10.12.2027»: на какие числа (чётные/нечётные) приходятся рейсы в ближайшие месяцы. Внутри месяца чётность не меняется,
+   а после месяца с нечётным числом дней переворачивается — поэтому вписывать месяцы вручную не нужно. Показываем текущий и следующий месяц,
+   в последнюю неделю месяца — ещё один. */
+const EVERY2 = {
+    ru: {h: "Числа", m: ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"], p: ["чётные", "нечётные"], till: d => "до " + d + "-го", any: "Через день"},
+    uk: {h: "Числа", m: ["січ", "лют", "бер", "кві", "тра", "чер", "лип", "сер", "вер", "жов", "лис", "гру"], p: ["парні", "непарні"], till: d => "до " + d + "-го", any: "Через день"},
+    en: {h: "Dates", m: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], p: ["even", "odd"], till: d => "until " + d, any: "Every other day"},
+    pl: {h: "Dni", m: ["sty", "lut", "mar", "kwi", "maj", "cze", "lip", "sie", "wrz", "paź", "lis", "gru"], p: ["parzyste", "nieparzyste"], till: d => "do " + d, any: "Co drugi dzień"}
+};
+EVERY2.ru.m[4] = "май";
+
+function every2Txt(from, to, now) {
+    const L = EVERY2[LG] || EVERY2.ru, DAY = 864e5, n = now || new Date(), y = n.getFullYear(), mo = n.getMonth(),
+        count = new Date(y, mo + 1, 0).getDate() - n.getDate() < 7 ? 3 : 2, today = Date.UTC(y, mo, n.getDate()), out = [];
+    for (let i = 0; i < count; i++) {
+        const a = Date.UTC(y, mo + i, 1), b = Date.UTC(y, mo + i + 1, 0);
+        let d = from + Math.max(0, Math.ceil((a - from) / (2 * DAY))) * 2 * DAY; /* первый рейс в этом месяце */
+        if (d > Math.min(b, to) || to < today) continue;
+        const m = new Date(a).getUTCMonth();
+        out.push(L.m[m] + " — " + L.p[new Date(d).getUTCDate() % 2] + (to < b ? " (" + L.till(new Date(to).getUTCDate()) + ")" : ""))
+    }
+    return out.length ? L.h + ": " + out.join(", ") : L.any
+}
+
 /* периодичность — свободный текст (пусто = ежедневно); частые фразы переводятся, остальное показывается как введено */
 const freqTxt = f => {
     f = String(f || "").trim();
     const x = f.toLowerCase().replace(/ё/g, "е");
     if (!f || /^ежедневно$/.test(x)) return t("d.daily");
+    const e = x.match(/^через день с (\d{1,2})\.(\d{1,2})\.(\d{4}) по (\d{1,2})\.(\d{1,2})\.(\d{4})$/);
+    if (e) return every2Txt(Date.UTC(+e[3], e[2] - 1, +e[1]), Date.UTC(+e[6], e[5] - 1, +e[4]));
     if (/^по нечетным( (дням|числам|датам))?$/.test(x)) return t("d.odd");
     if (/^по четным( (дням|числам|датам))?$/.test(x)) return t("d.even");
     /* «Ежедневно, кроме среды» / «…кроме среды и пятницы» */

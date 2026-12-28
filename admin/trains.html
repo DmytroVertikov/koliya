@@ -1293,7 +1293,7 @@ function trainEditor() {
     el.innerHTML = `<h2>${TSEL === "new" ? "Новый поезд" : esc(T.number)}</h2>
         <div class="frow">
             <div><label>Номер</label><input type="text" id="tnum" value="${esc(T.number)}" placeholder="019К или IC 12010" style="width:180px"></div>
-            <div><label>Периодичность (пусто = ежедневно)</label><input type="text" id="tfr" value="${esc(T.freq)}" style="width:260px"></div>
+            <div><label>Периодичность (пусто = ежедневно; или «Через день с 27.12.2026 по 10.12.2027»)</label><input type="text" id="tfr" value="${esc(T.freq)}" style="width:260px"></div>
             <div><label>Пометка</label><select id="tbd"><option value="">нет</option><option value="seat" ${T.badge === "seat" ? "selected" : ""}>сидячий интерсити</option><option value="odd" ${T.badge === "odd" ? "selected" : ""}>по нечётным числам</option><option value="even" ${T.badge === "even" ? "selected" : ""}>по чётным числам</option></select></div>
             <div><label>Перевозчик / заметка</label><input type="text" id="tnt" value="${esc(T.note)}" style="width:280px"></div>
         </div>

@@ -918,7 +918,7 @@ details[open] .more .chev{transform:rotate(-135deg) translate(-2px,-2px)}
 }
 
 /* периодичность курсирования */
-.oc-fq{font-size:13px;color:var(--mute);white-space:nowrap}
+.oc-fq{font-size:13px;color:var(--mute);line-height:1.4}
 .leg h4 .fq{display:inline-block;margin-left:8px;font-weight:500;font-size:13px;color:var(--mute)}
 
 /* выравнивание карточек: одинаковые колонки (время · в пути · время · пересадки · кнопка) во всех вариантах */
