@@ -6285,10 +6285,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Przemyśl and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 031К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Przemyśl i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 031К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Перемышль и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 031К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Перемишль і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 031К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Przemyśl and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 070О and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Przemyśl i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 070О i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Перемышль и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 070О и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Перемишль і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 070О і сплатіть квиток."
             },
             {
               "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40417).",
@@ -6307,7 +6307,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T09:03:10.149457+00:00"
+    "updated_at": "2026-12-31T09:13:37.221233+00:00"
   },
   {
     "id": "vienna_kyiv",
@@ -6564,10 +6564,10 @@
               "uk": "Квиток Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40416)."
             },
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 032К and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 032К i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 032К и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 032К і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 070К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 070К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 070К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 070К і сплатіть квиток."
             },
             {
               "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -6580,7 +6580,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T09:03:10.149457+00:00"
+    "updated_at": "2026-12-31T09:15:45.190807+00:00"
   },
   {
     "id": "kyiv_chisinau",
