@@ -6059,7 +6059,7 @@
         "h1": "By train: Kyiv → Vienna",
         "all": "All routes: Ukraine — Austria",
         "desc": "Trains Kyiv — Vienna with a transfer: times, stations, duration.",
-        "lead": "Train timetable Kyiv — Vienna: options with a transfer in Chop. Journey time, stops and ticket information.",
+        "lead": "Train timetable Kyiv — Vienna: options with a transfer in Chop or Przemyśl. Journey time, stops and ticket information.",
         "more": "← Austria — Ukraine",
         "title": "Kyiv → Vienna by train | Koliya"
       },
@@ -6067,7 +6067,7 @@
         "h1": "Pociągiem: Kijów → Wiedeń",
         "all": "Wszystkie trasy: Ukraina — Austria",
         "desc": "Pociągi Kijów — Wiedeń z przesiadką: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Kijów — Wiedeń: warianty z przesiadką w Czopie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "lead": "Rozkład pociągów Kijów — Wiedeń: warianty z przesiadką w Czopie lub Przemyślu. Czas podróży, postoje i informacje o zakupie biletów.",
         "more": "← Austria — Ukraina",
         "title": "Kijów → Wiedeń pociągiem | Koliya"
       },
@@ -6075,7 +6075,7 @@
         "h1": "Поездом: Киев → Вена",
         "all": "Все маршруты: Украина — Австрия",
         "desc": "Поезда Киев — Вена с пересадкой: время, станции, длительность.",
-        "lead": "Расписание поездов Киев — Вена: варианты с пересадкой в Чопе. Время в пути, остановки и информация о покупке билетов.",
+        "lead": "Расписание поездов Киев — Вена: варианты с пересадкой в Чопе или Перемышле. Время в пути, остановки и информация о покупке билетов.",
         "more": "← Австрия — Украина",
         "title": "Киев → Вена поездом | Колія"
       },
@@ -6083,7 +6083,7 @@
         "h1": "Потягом: Київ → Відень",
         "all": "Усі маршрути: Україна — Австрія",
         "desc": "Поїзди Київ — Відень з пересадкою: час, станції, тривалість.",
-        "lead": "Розклад поїздів Київ — Відень: варіанти з пересадкою в Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "lead": "Розклад поїздів Київ — Відень: варіанти з пересадкою в Чопі або Перемишлі. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "more": "← Австрія — Україна",
         "title": "Київ → Відень потягом | Колія"
       }
@@ -6243,10 +6243,71 @@
             }
           ],
           "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Przemyśl",
+            "pl": "Z przesiadką w Przemyślu",
+            "ru": "С пересадкой в Перемышле",
+            "uk": "З пересадкою у Перемишлі"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Kyiv → Przemyśl ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Kijów → Przemyśl",
+                "ru": "Купить в приложении УЗ билет Киев → Перемышль",
+                "uk": "Купити в застосунку УЗ квиток Київ → Перемишль"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Vienna ticket on PKP Intercity",
+                "pl": "Kup na stronie PKP Intercity bilet Przemyśl → Wiedeń",
+                "ru": "Купить на сайте PKP Intercity билет Перемышль → Вена",
+                "uk": "Купити на сайті PKP Intercity квиток Перемишль → Відень"
+              },
+              "pri": false,
+              "url": "https://www.intercity.pl/"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Vienna ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Przemyśl → Wiedeń",
+                "ru": "Купить на сайте ÖBB билет Перемышль → Вена",
+                "uk": "Купити на сайті ÖBB квиток Перемишль → Відень"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Kyiv → Przemyśl and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 031К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Kijów → Przemyśl i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 031К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Киев → Перемышль и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 031К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Перемишль і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 031К і сплатіть квиток."
+            },
+            {
+              "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40417).",
+              "pl": "Bilet Przemyśl → Wiedeń kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets (pociąg EN 40417).",
+              "ru": "Билет Перемышль → Вена купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets (поезд EN 40417).",
+              "uk": "Квиток Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40417)."
+            },
+            {
+              "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz wszystkie e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните все электронные билеты в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть усі електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2026-12-31T09:03:10.149457+00:00"
   },
   {
     "id": "vienna_kyiv",
@@ -6281,7 +6342,7 @@
         "h1": "By train: Vienna → Kyiv",
         "all": "All routes: Austria — Ukraine",
         "desc": "Trains Vienna — Kyiv with a transfer: times, stations, duration.",
-        "lead": "Train timetable Vienna — Kyiv: options with a transfer in Chop. Journey time, stops and ticket information.",
+        "lead": "Train timetable Vienna — Kyiv: options with a transfer in Chop or Przemyśl. Journey time, stops and ticket information.",
         "more": "← Ukraine — Austria",
         "title": "Vienna → Kyiv by train | Koliya"
       },
@@ -6289,7 +6350,7 @@
         "h1": "Pociągiem: Wiedeń → Kijów",
         "all": "Wszystkie trasy: Austria — Ukraina",
         "desc": "Pociągi Wiedeń — Kijów z przesiadką: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Wiedeń — Kijów: warianty z przesiadką w Czopie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "lead": "Rozkład pociągów Wiedeń — Kijów: warianty z przesiadką w Czopie lub Przemyślu. Czas podróży, postoje i informacje o zakupie biletów.",
         "more": "← Ukraina — Austria",
         "title": "Wiedeń → Kijów pociągiem | Koliya"
       },
@@ -6297,7 +6358,7 @@
         "h1": "Поездом: Вена → Киев",
         "all": "Все маршруты: Австрия — Украина",
         "desc": "Поезда Вена — Киев с пересадкой: время, станции, длительность.",
-        "lead": "Расписание поездов Вена — Киев: варианты с пересадкой в Чопе. Время в пути, остановки и информация о покупке билетов.",
+        "lead": "Расписание поездов Вена — Киев: варианты с пересадкой в Чопе или Перемышле. Время в пути, остановки и информация о покупке билетов.",
         "more": "← Украина — Австрия",
         "title": "Вена → Киев поездом | Колія"
       },
@@ -6305,7 +6366,7 @@
         "h1": "Потягом: Відень → Київ",
         "all": "Усі маршрути: Австрія — Україна",
         "desc": "Поїзди Відень — Київ з пересадкою: час, станції, тривалість.",
-        "lead": "Розклад поїздів Відень — Київ: варіанти з пересадкою в Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "lead": "Розклад поїздів Відень — Київ: варіанти з пересадкою в Чопі або Перемишлі. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "more": "← Україна — Австрія",
         "title": "Відень → Київ потягом | Колія"
       }
@@ -6455,10 +6516,71 @@
             }
           ],
           "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Przemyśl",
+            "pl": "Z przesiadką w Przemyślu",
+            "ru": "С пересадкой в Перемышле",
+            "uk": "З пересадкою у Перемишлі"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Vienna → Przemyśl ticket on PKP Intercity",
+                "pl": "Kup na stronie PKP Intercity bilet Wiedeń → Przemyśl",
+                "ru": "Купить на сайте PKP Intercity билет Вена → Перемышль",
+                "uk": "Купити на сайті PKP Intercity квиток Відень → Перемишль"
+              },
+              "pri": true,
+              "url": "https://www.intercity.pl/"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Przemyśl ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Przemyśl",
+                "ru": "Купить на сайте ÖBB билет Вена → Перемышль",
+                "uk": "Купити на сайті ÖBB квиток Відень → Перемишль"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Kyiv ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Przemyśl → Kijów",
+                "ru": "Купить в приложении УЗ билет Перемышль → Киев",
+                "uk": "Купити в застосунку УЗ квиток Перемишль → Київ"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40416).",
+              "pl": "Bilet Wiedeń → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets (pociąg EN 40416).",
+              "ru": "Билет Вена → Перемышль купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets (поезд EN 40416).",
+              "uk": "Квиток Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40416)."
+            },
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Kyiv and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 032К and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Kijów i datę podróży. Sprzedaż biletów rusza na 30 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 032К i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Киев и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 032К и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 032К і сплатіть квиток."
+            },
+            {
+              "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz wszystkie e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните все электронные билеты в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть усі електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2026-12-31T09:03:10.149457+00:00"
   },
   {
     "id": "kyiv_chisinau",
@@ -9288,26 +9410,26 @@
     "texts": {
       "en": {
         "h1": "By train: Dnipro → Vienna",
-        "desc": "Trains Dnipro — Vienna with a change in Chop: times, stations, duration.",
-        "lead": "Train timetable Dnipro — Vienna: connections with a change in Chop. Journey time, stops and ticket information.",
+        "desc": "Trains Dnipro — Vienna with a change in Chop or Przemyśl: times, stations, duration.",
+        "lead": "Train timetable Dnipro — Vienna: connections with a change in Chop or Przemyśl. Journey time, stops and ticket information.",
         "title": "Dnipro → Vienna by train | Koliya"
       },
       "pl": {
         "h1": "Pociągiem: Dnipro → Wiedeń",
-        "desc": "Pociągi Dnipro — Wiedeń z przesiadką w Czopie: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Dnipro — Wiedeń: połączenia z przesiadką w Czopie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "desc": "Pociągi Dnipro — Wiedeń z przesiadką w Czopie lub Przemyślu: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Dnipro — Wiedeń: połączenia z przesiadką w Czopie lub Przemyślu. Czas podróży, postoje i informacje o zakupie biletów.",
         "title": "Dnipro → Wiedeń pociągiem | Koliya"
       },
       "ru": {
         "h1": "Поездом: Днепр → Вена",
-        "desc": "Поезда Днепр — Вена с пересадкой в Чопе: время, станции, длительность.",
-        "lead": "Расписание поездов Днепр — Вена: варианты с пересадкой в Чопе. Время в пути, остановки и информация о покупке билетов.",
+        "desc": "Поезда Днепр — Вена с пересадкой в Чопе или Перемышле: время, станции, длительность.",
+        "lead": "Расписание поездов Днепр — Вена: варианты с пересадкой в Чопе или Перемышле. Время в пути, остановки и информация о покупке билетов.",
         "title": "Днепр → Вена поездом | Колія"
       },
       "uk": {
         "h1": "Потягом: Дніпро → Відень",
-        "desc": "Поїзди Дніпро — Відень з пересадкою у Чопі: час, станції, тривалість.",
-        "lead": "Розклад поїздів Дніпро — Відень: варіанти з пересадкою у Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "desc": "Поїзди Дніпро — Відень з пересадкою у Чопі або Перемишлі: час, станції, тривалість.",
+        "lead": "Розклад поїздів Дніпро — Відень: варіанти з пересадкою у Чопі або Перемишлі. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "title": "Дніпро → Відень потягом | Колія"
       }
     },
@@ -9370,10 +9492,71 @@
             }
           ],
           "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Przemyśl",
+            "pl": "Z przesiadką w Przemyślu",
+            "ru": "С пересадкой в Перемышле",
+            "uk": "З пересадкою у Перемишлі"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Dnipro → Przemyśl ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Dnipro → Przemyśl",
+                "ru": "Купить в приложении УЗ билет Днепр → Перемышль",
+                "uk": "Купити в застосунку УЗ квиток Дніпро → Перемишль"
+              },
+              "pri": true,
+              "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Vienna ticket on PKP Intercity",
+                "pl": "Kup na stronie PKP Intercity bilet Przemyśl → Wiedeń",
+                "ru": "Купить на сайте PKP Intercity билет Перемышль → Вена",
+                "uk": "Купити на сайті PKP Intercity квиток Перемишль → Відень"
+              },
+              "pri": false,
+              "url": "https://www.intercity.pl/"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Vienna ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Przemyśl → Wiedeń",
+                "ru": "Купить на сайте ÖBB билет Перемышль → Вена",
+                "uk": "Купити на сайті ÖBB квиток Перемишль → Відень"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Dnipro → Przemyśl and the travel date. Sales open 10 days before departure at 09:00 Kyiv time. Choose train 073П and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Dnipro → Przemyśl i datę podróży. Sprzedaż biletów rusza na 10 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 073П i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Днепр → Перемышль и укажите дату поездки. Продажа билетов открывается за 10 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 073П и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Перемишль і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 073П і сплатіть квиток."
+            },
+            {
+              "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40417).",
+              "pl": "Bilet Przemyśl → Wiedeń kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets (pociąg EN 40417).",
+              "ru": "Билет Перемышль → Вена купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets (поезд EN 40417).",
+              "uk": "Квиток Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40417)."
+            },
+            {
+              "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz wszystkie e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните все электронные билеты в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть усі електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2026-12-31T09:03:10.149457+00:00"
   },
   {
     "id": "kharkiv_budapest",
@@ -10530,10 +10713,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
             },
             {
-              "en": "You can get from Uzhhorod to Chop by road or on a later train.",
-              "pl": "Z Użhorodu do Czopu można dojechać transportem drogowym lub późniejszym pociągiem.",
-              "ru": "Из Ужгорода в Чоп можно доехать автотранспортом или поездом позже.",
-              "uk": "З Ужгорода до Чопа можна доїхати автотранспортом або пізнішим поїздом."
+              "en": "You can get from Uzhhorod to Chop by road or by train.",
+              "pl": "Z Użhorodu do Czopu można dojechać transportem drogowym lub pociągiem.",
+              "ru": "Из Ужгорода в Чоп можно доехать автотранспортом или поездом.",
+              "uk": "З Ужгорода до Чопа можна доїхати автотранспортом або поїздом."
             },
             {
               "en": "Buy the ticket for train 007Л Chop → Vienna (D 40007) in the Ukrzaliznytsia app: sales open 30 days before departure. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 40007 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
@@ -10597,10 +10780,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Перемишль і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 036Ш і сплатіть квиток."
             },
             {
-              "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available on the Austrian ÖBB website, tickets.oebb.at (train EN 40417).",
-              "pl": "Bilet Przemyśl → Wiedeń kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić na austriackiej stronie ÖBB tickets.oebb.at (pociąg EN 40417).",
-              "ru": "Билет Перемышль → Вена купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести на австрийском сайте ÖBB — tickets.oebb.at (поезд EN 40417).",
-              "uk": "Квиток Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати на австрійському сайті ÖBB — tickets.oebb.at (поїзд EN 40417)."
+              "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40417).",
+              "pl": "Bilet Przemyśl → Wiedeń kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets (pociąg EN 40417).",
+              "ru": "Билет Перемышль → Вена купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets (поезд EN 40417).",
+              "uk": "Квиток Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40417)."
             },
             {
               "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -10613,7 +10796,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2026-12-31T09:03:10.149457+00:00"
   },
   {
     "id": "prague_dnipro",
@@ -11165,26 +11348,26 @@
     "texts": {
       "en": {
         "h1": "By train: Vienna → Dnipro",
-        "desc": "Trains Vienna — Dnipro with a change in Chop: times, stations, duration.",
-        "lead": "Train timetable Vienna — Dnipro: connections with a change in Chop. Journey time, stops and ticket information.",
+        "desc": "Trains Vienna — Dnipro with a change in Chop or Przemyśl: times, stations, duration.",
+        "lead": "Train timetable Vienna — Dnipro: connections with a change in Chop or Przemyśl. Journey time, stops and ticket information.",
         "title": "Vienna → Dnipro by train | Koliya"
       },
       "pl": {
         "h1": "Pociągiem: Wiedeń → Dnipro",
-        "desc": "Pociągi Wiedeń — Dnipro z przesiadką w Czopie: godziny, stacje, czas podróży.",
-        "lead": "Rozkład pociągów Wiedeń — Dnipro: połączenia z przesiadką w Czopie. Czas podróży, postoje i informacje o zakupie biletów.",
+        "desc": "Pociągi Wiedeń — Dnipro z przesiadką w Czopie lub Przemyślu: godziny, stacje, czas podróży.",
+        "lead": "Rozkład pociągów Wiedeń — Dnipro: połączenia z przesiadką w Czopie lub Przemyślu. Czas podróży, postoje i informacje o zakupie biletów.",
         "title": "Wiedeń → Dnipro pociągiem | Koliya"
       },
       "ru": {
         "h1": "Поездом: Вена → Днепр",
-        "desc": "Поезда Вена — Днепр с пересадкой в Чопе: время, станции, длительность.",
-        "lead": "Расписание поездов Вена — Днепр: варианты с пересадкой в Чопе. Время в пути, остановки и информация о покупке билетов.",
+        "desc": "Поезда Вена — Днепр с пересадкой в Чопе или Перемышле: время, станции, длительность.",
+        "lead": "Расписание поездов Вена — Днепр: варианты с пересадкой в Чопе или Перемышле. Время в пути, остановки и информация о покупке билетов.",
         "title": "Вена → Днепр поездом | Колія"
       },
       "uk": {
         "h1": "Потягом: Відень → Дніпро",
-        "desc": "Поїзди Відень — Дніпро з пересадкою у Чопі: час, станції, тривалість.",
-        "lead": "Розклад поїздів Відень — Дніпро: варіанти з пересадкою у Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.",
+        "desc": "Поїзди Відень — Дніпро з пересадкою у Чопі або Перемишлі: час, станції, тривалість.",
+        "lead": "Розклад поїздів Відень — Дніпро: варіанти з пересадкою у Чопі або Перемишлі. Час у дорозі, зупинки та інформація про купівлю квитків.",
         "title": "Відень → Дніпро потягом | Колія"
       }
     },
@@ -11237,10 +11420,71 @@
             }
           ],
           "direct": false
+        },
+        {
+          "h": {
+            "en": "With a transfer in Przemyśl",
+            "pl": "Z przesiadką w Przemyślu",
+            "ru": "С пересадкой в Перемышле",
+            "uk": "З пересадкою у Перемишлі"
+          },
+          "btns": [
+            {
+              "t": {
+                "en": "Buy the Vienna → Przemyśl ticket on PKP Intercity",
+                "pl": "Kup na stronie PKP Intercity bilet Wiedeń → Przemyśl",
+                "ru": "Купить на сайте PKP Intercity билет Вена → Перемышль",
+                "uk": "Купити на сайті PKP Intercity квиток Відень → Перемишль"
+              },
+              "pri": true,
+              "url": "https://www.intercity.pl/"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Przemyśl ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Przemyśl",
+                "ru": "Купить на сайте ÖBB билет Вена → Перемышль",
+                "uk": "Купити на сайті ÖBB квиток Відень → Перемишль"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Dnipro ticket in the UZ app",
+                "pl": "Kup w aplikacji UZ bilet Przemyśl → Dnipro",
+                "ru": "Купить в приложении УЗ билет Перемышль → Днепр",
+                "uk": "Купити в застосунку УЗ квиток Перемишль → Дніпро"
+              },
+              "pri": false,
+              "url": "https://app.uz.gov.ua/start"
+            }
+          ],
+          "steps": [
+            {
+              "en": "Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40416).",
+              "pl": "Bilet Wiedeń → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets (pociąg EN 40416).",
+              "ru": "Билет Вена → Перемышль купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets (поезд EN 40416).",
+              "uk": "Квиток Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40416)."
+            },
+            {
+              "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Dnipro and the travel date. Sales open 10 days before departure at 09:00 Kyiv time. Choose train 074Д and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Przemyśl → Dnipro i datę podróży. Sprzedaż biletów rusza na 10 dni przed odjazdem o 09:00 czasu kijowskiego. Wybierz pociąg 074Д i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Перемышль → Днепр и укажите дату поездки. Продажа билетов открывается за 10 суток до отправления, в 09:00 по киевскому времени. Выберите поезд 074Д и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Перемишль → Дніпро і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 074Д і сплатіть квиток."
+            },
+            {
+              "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
+              "pl": "Po zakupie zapisz wszystkie e-bilety w telefonie. Przed podróżą sprawdź daty, godziny odjazdu i stacje docelowe.",
+              "ru": "После покупки сохраните все электронные билеты в телефоне. Перед поездкой проверьте даты, время отправления и станции прибытия.",
+              "uk": "Після купівлі збережіть усі електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття."
+            }
+          ],
+          "direct": false
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2026-12-31T09:03:10.149457+00:00"
   },
   {
     "id": "vienna_kharkiv",
@@ -11688,10 +11932,10 @@
           ],
           "steps": [
             {
-              "en": "Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available on the Austrian ÖBB website, tickets.oebb.at (train EN 40416).",
-              "pl": "Bilet Wiedeń → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić na austriackiej stronie ÖBB tickets.oebb.at (pociąg EN 40416).",
-              "ru": "Билет Вена → Перемышль купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести на австрийском сайте ÖBB — tickets.oebb.at (поезд EN 40416).",
-              "uk": "Квиток Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати на австрійському сайті ÖBB — tickets.oebb.at (поїзд EN 40416)."
+              "en": "Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40416).",
+              "pl": "Bilet Wiedeń → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets (pociąg EN 40416).",
+              "ru": "Билет Вена → Перемышль купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets (поезд EN 40416).",
+              "uk": "Квиток Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40416)."
             },
             {
               "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Odesa and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 036Л and pay for the ticket.",
@@ -11710,7 +11954,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2026-12-31T09:03:10.149457+00:00"
   },
   {
     "id": "budapest_lviv",
