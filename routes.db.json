@@ -6169,10 +6169,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток."
             },
             {
-              "en": "The Chop → Vienna trains depart the next day, so ticket sales for them in the Ukrzaliznytsia app open the following day. The exception is train 007 Chop → Vienna (D 40479): tickets for it go on sale 30 days before departure. You can also buy a ticket in advance from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app. In that case it will be considerably more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Pociągi Czop → Wiedeń odjeżdżają następnej doby, dlatego sprzedaż biletów na nie w aplikacji Ukrzaliznytsia rusza dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można też kupić wcześniej u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
-              "ru": "Поезда Чоп → Вена отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479): билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Поїзди Чоп → Відень відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479): квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
+              "en": "The Chop → Vienna trains depart the next day, so ticket sales for them in the Ukrzaliznytsia app open the following day. The exception is train 007 Chop → Vienna (D 40007): tickets for it go on sale 30 days before departure. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 40007 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Pociągi Czop → Wiedeń odjeżdżają następnej doby, dlatego sprzedaż biletów na nie w aplikacji Ukrzaliznytsia rusza dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40007): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 40007 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Поезда Чоп → Вена отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40007): билеты на него продаются за 30 суток до отправления. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 40007 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Поїзди Чоп → Відень відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40007): квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 40007 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -6246,7 +6246,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:41:09.745591+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "vienna_kyiv",
@@ -6375,10 +6375,10 @@
           ],
           "steps": [
             {
-              "en": "Purchase a ticket for the Vienna → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 40347): tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app. However, in this case, the ticket will be significantly more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Kup bilet na pociąg na trasie Wiedeń → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 40347): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji „Ukrzaliznytsia”.",
-              "ru": "Приобретите билет на поезд Вена → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 40347): билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Придбайте квиток на поїзд Відень → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 40347): квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets. Однак у такому разі він коштуватиме значно дорожче, ніж у застосунку «Укрзалізниця»."
+              "en": "Purchase a ticket for the Vienna → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 50347): tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 50347 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Kup bilet na pociąg na trasie Wiedeń → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 50347): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 50347 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Приобретите билет на поезд Вена → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 50347): билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 50347 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Придбайте квиток на поїзд Відень → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 50347): квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 50347 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "Purchase a ticket for the Chop → Kyiv route in the Ukrzaliznytsia app. If the train from Chop to Kyiv departs the following day, tickets for it will go on sale in the Ukrzaliznytsia app one day later. If you travel on train 347, you will be able to buy the ticket for the next train later than the ticket for 347: sales for it open 20 days before departure.",
@@ -6458,7 +6458,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:04:51.974276+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "kyiv_chisinau",
@@ -7815,10 +7815,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Київ → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть потрібний поїзд і оплатіть квиток."
             },
             {
-              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. The exception is train 007 Chop → Vienna (D 40479), which passes through Budapest: tickets for it go on sale 30 days before departure. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. The exception is train 007 Chop → Vienna (D 40007), which passes through Budapest: tickets for it go on sale 30 days before departure. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40007), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40007), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40007), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -7831,7 +7831,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "budapest_kyiv",
@@ -7976,10 +7976,10 @@
           ],
           "steps": [
             {
-              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 40347), which passes through Budapest: tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 40347), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 40347), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 40347), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 50347), which passes through Budapest: tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 50347), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 50347), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 50347), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
               "en": "Trains from Chop to Kyiv depart the following day, so tickets for these trains go on sale in the Ukrzaliznytsia app one day later. If you travel on train 347, you will be able to buy the ticket for the next train later than the ticket for 347: sales for it open 20 days before departure.",
@@ -7998,7 +7998,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "prague_kyiv",
@@ -9357,10 +9357,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Дніпро → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 10 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 003П і сплатіть квиток."
             },
             {
-              "en": "Train 007 Chop → Vienna departs a day later, and tickets for it go on sale 30 days before departure, so you can buy a ticket for it by the time sales open for the train from Dnipro. You can also buy a ticket in advance from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app. In that case, however, it will be considerably more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Pociąg 007 Czop → Wiedeń odjeżdża za dobę, a bilety na niego są w sprzedaży na 30 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pociąg z Dniepru. Bilet można też kupić wcześniej u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
-              "ru": "Поезд 007 Чоп → Вена отправляется через сутки, а билеты на него продаются за 30 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на поезд из Днепра. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Поїзд 007 Чоп → Відень відправляється через добу, а квитки на нього продаються за 30 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на поїзд із Дніпра. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets. Але в такому разі він буде значно дорожчим, ніж у застосунку «Укрзалізниця»."
+              "en": "Train 007 Chop → Vienna departs a day later, and tickets for it go on sale 30 days before departure, so you can buy a ticket for it by the time sales open for the train from Dnipro. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 40007 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Pociąg 007 Czop → Wiedeń odjeżdża za dobę, a bilety na niego są w sprzedaży na 30 dni przed odjazdem, dlatego bilet na niego kupisz już w chwili otwarcia sprzedaży na pociąg z Dniepru. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 40007 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Поезд 007 Чоп → Вена отправляется через сутки, а билеты на него продаются за 30 суток до отправления, поэтому билет на него можно купить уже к моменту открытия продажи на поезд из Днепра. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 40007 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Поїзд 007 Чоп → Відень відправляється через добу, а квитки на нього продаються за 30 діб до відправлення, тому квиток на нього можна придбати вже на момент відкриття продажу на поїзд із Дніпра. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 40007 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -9373,7 +9373,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:41:09.745591+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "kharkiv_budapest",
@@ -9862,10 +9862,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Київ → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток."
             },
             {
-              "en": "The Chop → Vienna trains depart the next day, so ticket sales for them in the Ukrzaliznytsia app open the following day. The exception is train 007 Chop → Vienna (D 40479): tickets for it go on sale 30 days before departure. You can also buy a ticket in advance from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app. In that case it will be considerably more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Pociągi Czop → Wiedeń odjeżdżają następnej doby, dlatego sprzedaż biletów na nie w aplikacji Ukrzaliznytsia rusza dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można też kupić wcześniej u austriackiego przewoźnika ÖBB — na tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
-              "ru": "Поезда Чоп → Вена отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479): билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Поїзди Чоп → Відень відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479): квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
+              "en": "The Chop → Vienna trains depart the next day, so ticket sales for them in the Ukrzaliznytsia app open the following day. The exception is train 007 Chop → Vienna (D 40007): tickets for it go on sale 30 days before departure. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 40007 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Pociągi Czop → Wiedeń odjeżdżają następnej doby, dlatego sprzedaż biletów na nie w aplikacji Ukrzaliznytsia rusza dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40007): bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 40007 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Поезда Чоп → Вена отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40007): билеты на него продаются за 30 суток до отправления. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 40007 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Поїзди Чоп → Відень відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40007): квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 40007 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -10085,7 +10085,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:12:20.680726+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "odesa_budapest",
@@ -10530,16 +10530,16 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Ужгород і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 038Ш і сплатіть квиток."
             },
             {
-              "en": "Train 045Ш runs from Uzhhorod to Chop. Buy a ticket for it in the Ukrzaliznytsia app.",
-              "pl": "Z Użhorodu do Czopu kursuje pociąg 045Ш. Bilet na niego kupisz w aplikacji Ukrzaliznytsia.",
-              "ru": "Из Ужгорода в Чоп идёт поезд 045Ш. Билет на него купите в приложении «Укрзалізниця».",
-              "uk": "З Ужгорода до Чопа курсує поїзд 045Ш. Квиток на нього придбайте в застосунку «Укрзалізниця»."
+              "en": "You can get from Uzhhorod to Chop by road or on a later train.",
+              "pl": "Z Użhorodu do Czopu można dojechać transportem drogowym lub późniejszym pociągiem.",
+              "ru": "Из Ужгорода в Чоп можно доехать автотранспортом или поездом позже.",
+              "uk": "З Ужгорода до Чопа можна доїхати автотранспортом або пізнішим поїздом."
             },
             {
-              "en": "Buy the ticket for train 007Л Chop → Vienna (D 40479) in the Ukrzaliznytsia app: sales open 30 days before departure. You can also buy it in advance from the Austrian operator ÖBB at tickets.oebb.at or in the ÖBB Tickets app, but it will cost considerably more.",
-              "pl": "Bilet na pociąg 007Л Czop → Wiedeń (D 40479) kupisz w aplikacji Ukrzaliznytsia: sprzedaż rusza na 30 dni przed odjazdem. Bilet można też kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets, ale będzie wtedy znacznie droższy.",
-              "ru": "Билет на поезд 007Л Чоп → Вена (D 40479) купите в приложении «Укрзалізниця»: продажа открывается за 30 суток до отправления. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже.",
-              "uk": "Квиток на поїзд 007Л Чоп → Відень (D 40479) придбайте в застосунку «Укрзалізниця»: продаж відкривається за 30 діб до відправлення. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets. Але тоді він буде суттєво дорожчим."
+              "en": "Buy the ticket for train 007Л Chop → Vienna (D 40007) in the Ukrzaliznytsia app: sales open 30 days before departure. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 40007 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Bilet na pociąg 007Л Czop → Wiedeń (D 40007) kupisz w aplikacji Ukrzaliznytsia: sprzedaż rusza na 30 dni przed odjazdem. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 40007 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Билет на поезд 007Л Чоп → Вена (D 40007) купите в приложении «Укрзалізниця»: продажа открывается за 30 суток до отправления. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 40007 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Квиток на поїзд 007Л Чоп → Відень (D 40007) придбайте в застосунку «Укрзалізниця»: продаж відкривається за 30 діб до відправлення. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 40007 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -10577,6 +10577,16 @@
               },
               "pri": false,
               "url": "https://www.intercity.pl/"
+            },
+            {
+              "t": {
+                "en": "Buy the Przemyśl → Vienna ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Przemyśl → Wiedeń",
+                "ru": "Купить на сайте ÖBB билет Перемышль → Вена",
+                "uk": "Купити на сайті ÖBB квиток Перемишль → Відень"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -10587,10 +10597,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Одеса → Перемишль і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть поїзд 036Ш і сплатіть квиток."
             },
             {
-              "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app. You can also buy it on koleo.pl or in the KOLEO app.",
-              "pl": "Bilet na pociąg Przemyśl → Wiedeń kup osobno u polskiego przewoźnika PKP Intercity — na stronie intercity.pl lub w aplikacji PKP Intercity. Można go też kupić na koleo.pl lub w aplikacji KOLEO.",
-              "ru": "Билет на поезд Перемышль → Вена приобретите отдельно у польского перевозчика PKP Intercity — на официальном сайте intercity.pl или в приложении PKP Intercity. Также билеты можно приобрести на сайте koleo.pl или в приложении KOLEO.",
-              "uk": "Квиток на поїзд Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на офіційному сайті intercity.pl або в застосунку PKP Intercity. Також квитки можна купити на сайті koleo.pl або в застосунку KOLEO."
+              "en": "Buy the Przemyśl → Vienna ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available on the Austrian ÖBB website, tickets.oebb.at (train EN 40417).",
+              "pl": "Bilet Przemyśl → Wiedeń kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić na austriackiej stronie ÖBB tickets.oebb.at (pociąg EN 40417).",
+              "ru": "Билет Перемышль → Вена купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести на австрийском сайте ÖBB — tickets.oebb.at (поезд EN 40417).",
+              "uk": "Квиток Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати на австрійському сайті ÖBB — tickets.oebb.at (поїзд EN 40417)."
             },
             {
               "en": "After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -10603,7 +10613,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T07:56:46.975035+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "prague_dnipro",
@@ -11208,10 +11218,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also purchase a ticket in advance from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app. However, in this case, the ticket will be significantly more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji „Ukrzaliznytsia”.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets. Однак у такому разі він коштуватиме значно дорожче, ніж у застосунку «Укрзалізниця»."
+              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 50347 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 50347 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 50347 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 50347 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "The train from Chop to Dnipro departs the next day, but tickets for it go on sale 10 days before departure, so you will be able to buy a ticket for it later than for train 347Л.",
@@ -11230,7 +11240,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:04:51.974276+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "vienna_kharkiv",
@@ -11363,10 +11373,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also purchase a ticket in advance from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app. However, in this case, the ticket will be significantly more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji „Ukrzaliznytsia”.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets. Однак у такому разі він коштуватиме значно дорожче, ніж у застосунку «Укрзалізниця»."
+              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 50347 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 50347 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 50347 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 50347 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "You will need to travel from Chop to Uzhhorod by road.",
@@ -11525,7 +11535,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:12:24.331019+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "vienna_odesa",
@@ -11611,10 +11621,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also purchase a ticket in advance from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app. However, in this case, the ticket will be significantly more expensive than in the Ukrzaliznytsia app.",
-              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można również kupić z wyprzedzeniem u austriackiego przewoźnika ÖBB — na stronie tickets.oebb.at lub w aplikacji ÖBB Tickets. W takim przypadku będzie on jednak znacznie droższy niż w aplikacji „Ukrzaliznytsia”.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести заранее у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати заздалегідь в австрійського перевізника ÖBB — на сайті tickets.oebb.at або в застосунку ÖBB Tickets. Однак у такому разі він коштуватиме значно дорожче, ніж у застосунку «Укрзалізниця»."
+              "en": "Open the Ukrzaliznytsia app, select the Vienna → Chop route and enter your travel date. Tickets go on sale 30 days before departure, at 08:00 Kyiv time. Select train No. 347Л and pay for your ticket. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 50347 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.",
+              "pl": "Otwórz aplikację „Ukrzaliznytsia”, wybierz trasę Wiedeń → Czop i wskaż datę podróży. Sprzedaż biletów rozpoczyna się 30 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wybierz pociąg nr 347Л i opłać bilet. Bilet można też kupić u austriackiego przewoźnika ÖBB na tickets.oebb.at lub w aplikacji ÖBB Tickets: tam sprzedaż biletów na pociąg D 50347 rusza na 20 dni przed odjazdem. Będzie jednak znacznie droższy niż w aplikacji Ukrzaliznytsia.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Вена → Чоп и укажите дату поездки. Продажа билетов открывается за 30 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 347Л и оплатите билет. Также билет можно приобрести у австрийского перевозчика ÖBB — на tickets.oebb.at или в приложении ÖBB Tickets: там продажа билетов на поезд D 50347 открывается за 20 суток до отправления. Но в таком случае он будет существенно дороже, чем в приложении «Укрзалізниця».",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Відень → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд № 347Л і сплатіть квиток. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 50347 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця»."
             },
             {
               "en": "Train 045К runs from Chop to Uzhhorod. Buy a ticket for it in the Ukrzaliznytsia app.",
@@ -11664,14 +11674,24 @@
               },
               "pri": false,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Przemyśl ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Przemyśl",
+                "ru": "Купить на сайте ÖBB билет Вена → Перемышль",
+                "uk": "Купити на сайті ÖBB квиток Відень → Перемишль"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
             {
-              "en": "Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app. You can also buy it on koleo.pl or in the KOLEO app.",
-              "pl": "Bilet na pociąg Wiedeń → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity — na stronie intercity.pl lub w aplikacji PKP Intercity. Można go też kupić na koleo.pl lub w aplikacji KOLEO.",
-              "ru": "Билет на поезд Вена → Перемышль приобретите отдельно у польского перевозчика PKP Intercity — на официальном сайте intercity.pl или в приложении PKP Intercity. Также билеты можно приобрести на сайте koleo.pl или в приложении KOLEO.",
-              "uk": "Квиток на поїзд Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на офіційному сайті intercity.pl або в застосунку PKP Intercity. Також квитки можна купити на сайті koleo.pl або в застосунку KOLEO."
+              "en": "Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available on the Austrian ÖBB website, tickets.oebb.at (train EN 40416).",
+              "pl": "Bilet Wiedeń → Przemyśl kup osobno u polskiego przewoźnika PKP Intercity na intercity.pl lub w aplikacji PKP Intercity, a także na koleo.pl lub w aplikacji KOLEO. Miejsca w wagonach sypialnych i z kuszetkami można kupić na austriackiej stronie ÖBB tickets.oebb.at (pociąg EN 40416).",
+              "ru": "Билет Вена → Перемышль купите отдельно у польского перевозчика PKP Intercity — на сайте intercity.pl или в приложении PKP Intercity, а также на koleo.pl или в приложении KOLEO. Билеты в лежачие вагоны можно приобрести на австрийском сайте ÖBB — tickets.oebb.at (поезд EN 40416).",
+              "uk": "Квиток Відень → Перемишль придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати на австрійському сайті ÖBB — tickets.oebb.at (поїзд EN 40416)."
             },
             {
               "en": "Open the Ukrzaliznytsia app, choose the route Przemyśl → Odesa and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose train 036Л and pay for the ticket.",
@@ -11690,7 +11710,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T07:56:46.975035+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "budapest_lviv",
@@ -11823,10 +11843,10 @@
           ],
           "steps": [
             {
-              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 40347), which passes through Budapest: tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 40347), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 40347), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 40347), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Purchase a ticket for the Budapest → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 50347), which passes through Budapest: tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also purchase a ticket in advance from the Hungarian carrier MÁV — on the official website jegy.mav.hu or in the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Kup bilet na pociąg na trasie Budapeszt → Czop w aplikacji „Ukrzaliznytsia”. Sprzedaż biletów rozpoczyna się 20 dni przed odjazdem, o godz. 08:00 czasu kijowskiego. Wyjątkiem jest pociąg 347 Wiedeń → Czop (D 50347), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Wybierz odpowiedni pociąg i opłać bilet. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na oficjalnej stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Приобретите билет на поезд Будапешт → Чоп в приложении «Укрзалізниця». Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Исключение — поезд 347 Вена → Чоп (D 50347), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Выберите нужный поезд и оплатите билет. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на официальном сайте jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Придбайте квиток на поїзд Будапешт → Чоп у застосунку «Укрзалізниця». Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виняток — поїзд 347 Відень → Чоп (D 50347), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Оберіть потрібний поїзд і сплатіть квиток. Також квиток можна придбати заздалегідь в угорського перевізника MÁV — на офіційному сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
               "en": "Purchase a ticket for the Chop → Lviv route in the Ukrzaliznytsia app. If the train from Chop to Lviv departs the following day, tickets for it will go on sale in the Ukrzaliznytsia app one day later. If you travel on train 347, you will be able to buy the ticket for the next train later than the ticket for 347: sales for it open 20 days before departure.",
@@ -11845,7 +11865,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "lviv_budapest",
@@ -11990,10 +12010,10 @@
               "uk": "Відкрийте застосунок «Укрзалізниця», виберіть маршрут Львів → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Виберіть потрібний поїзд і оплатіть квиток."
             },
             {
-              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. The exception is train 007 Chop → Vienna (D 40479), which passes through Budapest: tickets for it go on sale 30 days before departure. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
-              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40479), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
-              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40479), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
-              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40479), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
+              "en": "Trains from Chop to Budapest depart the following day, so tickets for these trains become available in the Ukrzaliznytsia app one day later. The exception is train 007 Chop → Vienna (D 40007), which passes through Budapest: tickets for it go on sale 30 days before departure. You can also purchase tickets in advance from the Hungarian railway operator MÁV — on jegy.mav.hu or via the MÁVPlusz app. MÁV tickets are generally cheaper.",
+              "pl": "Pociągi z Czopu do Budapesztu odjeżdżają następnego dnia, dlatego sprzedaż biletów na te połączenia w aplikacji „Ukrzaliznytsia” rozpoczyna się dzień później. Wyjątkiem jest pociąg 007 Czop → Wiedeń (D 40007), który przejeżdża przez Budapeszt: bilety na niego są w sprzedaży na 30 dni przed odjazdem. Bilet można również kupić z wyprzedzeniem u węgierskiego przewoźnika MÁV — na stronie jegy.mav.hu lub w aplikacji MÁVPlusz. Bilety MÁV są zazwyczaj tańsze.",
+              "ru": "Поезда Чоп → Будапешт отправляются на следующие сутки, поэтому продажа билетов на них в приложении «Укрзалізниця» открывается на следующий день. Исключение — поезд 007 Чоп → Вена (D 40007), который проходит через Будапешт: билеты на него продаются за 30 суток до отправления. Также билет можно приобрести заранее у венгерского перевозчика MÁV — на jegy.mav.hu или в приложении MÁVPlusz. Как правило, билеты у MÁV дешевле.",
+              "uk": "Поїзди Чоп → Будапешт відправляються наступної доби, тому продаж квитків на них у застосунку «Укрзалізниця» відкривається наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40007), що проходить через Будапешт: квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати заздалегідь у угорського перевізника MÁV — на сайті jegy.mav.hu або в застосунку MÁVPlusz. Зазвичай квитки у MÁV дешевші."
             },
             {
               "en": "After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.",
@@ -12006,7 +12026,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-14T20:32:19.753953+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "lviv_prague",
@@ -12611,10 +12631,10 @@
           ],
           "steps": [
             {
-              "en": "Open the Ukrzaliznytsia app, choose the route Kremenchuk → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 791Д and pay for the ticket.",
-              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Krzemieńczuk → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 791Д i opłać bilet.",
-              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Кременчуг → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 791Д и оплатите билет.",
-              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Кременчук → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 791Д і сплатіть квиток."
+              "en": "Open the Ukrzaliznytsia app, choose the route Kremenchuk → Kyiv and the travel date. Sales open 20 days before departure at 08:00 Kyiv time. Choose train 246О and pay for the ticket.",
+              "pl": "Otwórz aplikację Ukrzaliznytsia, wybierz trasę Krzemieńczuk → Kijów i datę podróży. Sprzedaż biletów rusza na 20 dni przed odjazdem o 08:00 czasu kijowskiego. Wybierz pociąg 246О i opłać bilet.",
+              "ru": "Откройте приложение «Укрзалізниця», выберите маршрут Кременчуг → Киев и укажите дату поездки. Продажа билетов открывается за 20 суток до отправления, в 08:00 по киевскому времени. Выберите поезд 246О и оплатите билет.",
+              "uk": "Відкрийте застосунок «Укрзалізниця», оберіть маршрут Кременчук → Київ і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд 246О і сплатіть квиток."
             },
             {
               "en": "The train from Kyiv to Budapest Keleti departs the next day, and tickets for it go on sale 45 days before departure, so you can buy a ticket for it by the time sales open for the first train.",
@@ -12633,7 +12653,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24T16:04:51.974276+00:00"
+    "updated_at": "2026-12-31T08:45:12.633723+00:00"
   },
   {
     "id": "kremenchuk_prague",
