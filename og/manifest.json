@@ -1944,6 +1944,30 @@
   "b": "Praga"
  },
  {
+  "f": "og/ru/odesa-vienna.jpg",
+  "l": "ru",
+  "a": "Одесса",
+  "b": "Вена"
+ },
+ {
+  "f": "og/uk/odesa-vienna.jpg",
+  "l": "uk",
+  "a": "Одеса",
+  "b": "Відень"
+ },
+ {
+  "f": "og/en/odesa-vienna.jpg",
+  "l": "en",
+  "a": "Odesa",
+  "b": "Vienna"
+ },
+ {
+  "f": "og/pl/odesa-vienna.jpg",
+  "l": "pl",
+  "a": "Odessa",
+  "b": "Wiedeń"
+ },
+ {
   "f": "og/ru/prague-dnipro.jpg",
   "l": "ru",
   "a": "Прага",
@@ -2062,6 +2086,30 @@
   "l": "pl",
   "a": "Wiedeń",
   "b": "Charków"
+ },
+ {
+  "f": "og/ru/vienna-odesa.jpg",
+  "l": "ru",
+  "a": "Вена",
+  "b": "Одесса"
+ },
+ {
+  "f": "og/uk/vienna-odesa.jpg",
+  "l": "uk",
+  "a": "Відень",
+  "b": "Одеса"
+ },
+ {
+  "f": "og/en/vienna-odesa.jpg",
+  "l": "en",
+  "a": "Vienna",
+  "b": "Odesa"
+ },
+ {
+  "f": "og/pl/vienna-odesa.jpg",
+  "l": "pl",
+  "a": "Wiedeń",
+  "b": "Odessa"
  },
  {
   "f": "og/ru/budapest-lviv.jpg",

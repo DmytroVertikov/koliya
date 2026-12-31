@@ -39,7 +39,7 @@
    "key": "cn.at.gen",
    "ru": "Австрии",
    "uk": "Австрії",
-   "en": "",
+   "en": "Austria",
    "pl": "Austrii"
   },
   {
@@ -53,7 +53,7 @@
    "key": "cn.cz.gen",
    "ru": "Чехии",
    "uk": "Чехії",
-   "en": "",
+   "en": "Czechia",
    "pl": "Czech"
   },
   {
@@ -67,7 +67,7 @@
    "key": "cn.de.gen",
    "ru": "Германии",
    "uk": "Німеччини",
-   "en": "",
+   "en": "Germany",
    "pl": "Niemiec"
   },
   {
@@ -81,7 +81,7 @@
    "key": "cn.hu.gen",
    "ru": "Венгрии",
    "uk": "Угорщини",
-   "en": "",
+   "en": "Hungary",
    "pl": "Węgier"
   },
   {
@@ -95,7 +95,7 @@
    "key": "cn.md.gen",
    "ru": "Молдовы",
    "uk": "Молдови",
-   "en": "",
+   "en": "Moldova",
    "pl": "Mołdawii"
   },
   {
@@ -109,7 +109,7 @@
    "key": "cn.pl.gen",
    "ru": "Польши",
    "uk": "Польщі",
-   "en": "",
+   "en": "Poland",
    "pl": "Polski"
   },
   {
@@ -123,7 +123,7 @@
    "key": "cn.ro.gen",
    "ru": "Румынии",
    "uk": "Румунії",
-   "en": "",
+   "en": "Romania",
    "pl": "Rumunii"
   },
   {
@@ -137,7 +137,7 @@
    "key": "cn.sk.gen",
    "ru": "Словакии",
    "uk": "Словаччини",
-   "en": "",
+   "en": "Slovakia",
    "pl": "Słowacji"
   },
   {
@@ -640,6 +640,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Атнанг-Пуххайм",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Бабимост",
    "name_uk": "Бабімост",
    "name_en": "Babimost",
@@ -689,6 +703,20 @@
    "in_ru": "в Баре",
    "in_uk": "у Барі",
    "in_pl": "w Barze",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Батево",
+   "name_uk": "Батьово",
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -938,6 +966,20 @@
    "in_ru": "в Братиславе",
    "in_uk": "у Братиславі",
    "in_pl": "w Bratysławie",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Бржецлав",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -1495,7 +1537,7 @@
    "name_pl": "Hłobyne",
    "in_ru": "в Глобино",
    "in_uk": "у Глобиному",
-   "in_pl": null,
+   "in_pl": "w Hłobynem",
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -2133,7 +2175,7 @@
    "name_pl": "Kamianske-Pas.",
    "in_ru": "в Каменском",
    "in_uk": "у Кам'янському",
-   "in_pl": null,
+   "in_pl": "w Kamianskem",
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -3137,6 +3179,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Мюнхен Восточный",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Мюнхен Главный",
    "name_uk": "Мюнхен-Головний",
    "name_en": "München Hbf",
@@ -3846,6 +3902,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Рацибуж",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Редиул-Маре",
    "name_uk": "Редіул-Маре",
    "name_en": "Rediul Mare",
@@ -3909,6 +3979,20 @@
    "in_ru": "в Рожище",
    "in_uk": "у Рожищі",
    "in_pl": "w Różyszczach",
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Розенхайм",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
    "short_ru": null,
    "short_uk": null,
    "short_en": null,
@@ -4700,6 +4784,20 @@
    "aliases": []
   },
   {
+   "name_ru": "Фрайлассинг",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
    "name_ru": "Франкфурт-на-Одере",
    "name_uk": "Франкфурт-на-Одері",
    "name_en": "Frankfurt (Oder)",
@@ -4732,6 +4830,20 @@
    "name_uk": "Гайдусобосло",
    "name_en": "Hajdúszoboszló",
    "name_pl": "Hajdúszoboszló",
+   "in_ru": null,
+   "in_uk": null,
+   "in_pl": null,
+   "short_ru": null,
+   "short_uk": null,
+   "short_en": null,
+   "short_pl": null,
+   "aliases": []
+  },
+  {
+   "name_ru": "Халупки",
+   "name_uk": null,
+   "name_en": null,
+   "name_pl": null,
    "in_ru": null,
    "in_uk": null,
    "in_pl": null,
@@ -5313,22 +5425,22 @@
    "kind": "phone",
    "sort": 10,
    "label_ru": "0 800 503 111",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
+   "label_uk": "0 800 503 111",
+   "label_en": "0 800 503 111",
+   "label_pl": "0 800 503 111",
    "url": ""
   },
   {
    "kind": "phone",
    "sort": 20,
    "label_ru": "044 465 33 44",
-   "label_uk": "",
-   "label_en": "",
-   "label_pl": "",
+   "label_uk": "044 465 33 44",
+   "label_en": "044 465 33 44",
+   "label_pl": "044 465 33 44",
    "url": ""
   }
  ],
  "meta": {
-  "updated": "2026-12-28T06:43:18.849635+00:00"
+  "updated": "2026-12-31T07:56:46.975035+00:00"
  }
 }
