@@ -6432,6 +6432,16 @@
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Czop",
+                "ru": "Купить на сайте ÖBB билет Вена → Чоп",
+                "uk": "Купити на сайті ÖBB квиток Відень → Чоп"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -6580,7 +6590,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T09:15:45.190807+00:00"
+    "updated_at": "2027-01-01T12:18:06.720715+00:00"
   },
   {
     "id": "kyiv_chisinau",
@@ -11650,6 +11660,16 @@
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Czop",
+                "ru": "Купить на сайте ÖBB билет Вена → Чоп",
+                "uk": "Купити на сайті ÖBB квиток Відень → Чоп"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -11737,7 +11757,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T09:03:10.149457+00:00"
+    "updated_at": "2027-01-01T12:18:06.720715+00:00"
   },
   {
     "id": "vienna_kharkiv",
@@ -11819,6 +11839,16 @@
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Czop",
+                "ru": "Купить на сайте ÖBB билет Вена → Чоп",
+                "uk": "Купити на сайті ÖBB квиток Відень → Чоп"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -11866,6 +11896,16 @@
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Czop",
+                "ru": "Купить на сайте ÖBB билет Вена → Чоп",
+                "uk": "Купити на сайті ÖBB квиток Відень → Чоп"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -12032,7 +12072,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T08:45:12.633723+00:00"
+    "updated_at": "2027-01-01T12:18:06.720715+00:00"
   },
   {
     "id": "vienna_lviv",
@@ -12127,6 +12167,16 @@
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Czop",
+                "ru": "Купить на сайте ÖBB билет Вена → Чоп",
+                "uk": "Купити на сайті ÖBB квиток Відень → Чоп"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -12275,7 +12325,7 @@
         }
       ]
     },
-    "updated_at": "2027-01-01T12:11:53.595317+00:00"
+    "updated_at": "2027-01-01T12:18:06.720715+00:00"
   },
   {
     "id": "vienna_odesa",
@@ -12357,6 +12407,16 @@
               },
               "pri": true,
               "url": "https://app.uz.gov.ua/start"
+            },
+            {
+              "t": {
+                "en": "Buy the Vienna → Chop ticket on ÖBB",
+                "pl": "Kup na stronie ÖBB bilet Wiedeń → Czop",
+                "ru": "Купить на сайте ÖBB билет Вена → Чоп",
+                "uk": "Купити на сайті ÖBB квиток Відень → Чоп"
+              },
+              "pri": false,
+              "url": "https://tickets.oebb.at/"
             }
           ],
           "steps": [
@@ -12450,7 +12510,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-31T09:03:10.149457+00:00"
+    "updated_at": "2027-01-01T12:18:06.720715+00:00"
   },
   {
     "id": "budapest_lviv",
