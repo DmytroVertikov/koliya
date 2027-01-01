@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<!-- build vb58eee07 direct=false x=Чоп -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Vienna → Lviv by train | Koliya</title>
+    <meta name="description" content="Trains Vienna — Lviv with a change in Chop: times, stations, duration.">
+    <meta name="theme-color" content="#12145c">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://koliya.org/en/vienna-lviv.html">
+    <link rel="alternate" hreflang="ru" href="https://koliya.org/vienna-lviv.html">
+    <link rel="alternate" hreflang="uk" href="https://koliya.org/uk/vienna-lviv.html">
+    <link rel="alternate" hreflang="en" href="https://koliya.org/en/vienna-lviv.html">
+    <link rel="alternate" hreflang="pl" href="https://koliya.org/pl/vienna-lviv.html">
+    <link rel="alternate" hreflang="x-default" href="https://koliya.org/vienna-lviv.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Колія">
+    <meta property="og:title" content="Vienna → Lviv by train | Koliya">
+    <meta property="og:description" content="Trains Vienna — Lviv with a change in Chop: times, stations, duration.">
+    <meta property="og:url" content="https://koliya.org/en/vienna-lviv.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:image" content="https://koliya.org/og/en/vienna-lviv.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Train Vienna → Lviv: schedule and transfers. Koliya">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://koliya.org/og/en/vienna-lviv.jpg">
+    <meta name="twitter:image:alt" content="Train Vienna → Lviv: schedule and transfers. Koliya">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Колія","item":"https://koliya.org/en/"},{"@type":"ListItem","position":2,"name":"By train: Vienna → Lviv","item":"https://koliya.org/en/vienna-lviv.html"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wien Hbf"},"arrivalStation":{"@type":"TrainStation","name":"Chop"},"departureTime":"10:42","arrivalTime":"20:58","trainNumber":"143Л (EC 143)"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Chop"},"arrivalStation":{"@type":"TrainStation","name":"Lviv"},"departureTime":"23:19","arrivalTime":"04:12","trainNumber":"045Ш"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wien Hbf"},"arrivalStation":{"@type":"TrainStation","name":"Budapest Keleti"},"departureTime":"17:40","arrivalTime":"20:35","trainNumber":"RJX 67"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Budapest Keleti"},"arrivalStation":{"@type":"TrainStation","name":"Lviv"},"departureTime":"22:40","arrivalTime":"12:55","trainNumber":"010К"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wien Hbf"},"arrivalStation":{"@type":"TrainStation","name":"Chop"},"departureTime":"19:08","arrivalTime":"04:48","trainNumber":"347Л (D 50347)"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Chop"},"arrivalStation":{"@type":"TrainStation","name":"Lviv"},"departureTime":"06:45","arrivalTime":"11:17","trainNumber":"749Ш"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wien Hbf"},"arrivalStation":{"@type":"TrainStation","name":"Lviv"},"departureTime":"19:08","arrivalTime":"11:17","trainNumber":"347Л"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Wien Hbf"},"arrivalStation":{"@type":"TrainStation","name":"Przemyśl Główny"},"departureTime":"23:19","arrivalTime":"09:58","trainNumber":"IC 416 (EN 40416)"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Przemyśl Główny"},"arrivalStation":{"@type":"TrainStation","name":"Lviv"},"departureTime":"13:25","arrivalTime":"16:57","trainNumber":"074Д"}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .wrap {
+            max-width: 1080px
+        }
+
+        .cols {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr);
+            gap: 18px
+        }
+
+        .cols .opt {
+            margin-top: 0
+        }
+
+        /* один вариант: карточка и заголовок по центру */
+        .cols.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        h2.sub.c {
+            text-align: left
+        }
+
+        .cols .board, .direct .board {
+            --t: clamp(32px, 4vw, 46px)
+        }
+
+        .direct .opt {
+            margin-top: 0
+        }
+
+        /* прямой поезд: зелёный цвет вместо синего */
+        .direct .board {
+            background: linear-gradient(160deg, #12875a, #0a4d34)
+        }
+
+        .direct .opt {
+            border-color: #12875a;
+            box-shadow: 0 14px 36px -14px rgba(18, 135, 90, .55)
+        }
+
+        .direct .tl {
+            --rail: #12875a
+        }
+
+        .direct .leg h4 {
+            color: #0a6b46;
+            background: #dcf5e9
+        }
+
+        .direct .tag {
+            background: var(--acc);
+            color: var(--accink)
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .direct .leg h4 {
+                color: #7be0b0;
+                background: #12392b
+            }
+        }
+
+        .direct .body.two {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);
+            gap: 0 28px;
+            align-items: start
+        }
+
+        .direct .body.two .note {
+            grid-column: 1/-1
+        }
+
+        .coach {
+            grid-column: 2;
+            grid-row: 1;
+            margin-top: 16px;
+            padding: 18px 20px;
+            border-radius: 18px;
+            background: #dcf5e9;
+            color: #0a4d34;
+            border: 1px solid rgba(18, 135, 90, .25)
+        }
+
+        .coach h4 {
+            margin: 0 0 8px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .coach p {
+            margin: 0;
+            font-size: 15.5px;
+            line-height: 1.6
+        }
+
+        .coach p + p {
+            margin-top: 8px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .coach {
+                background: #12392b;
+                color: #bff0d8;
+                border-color: rgba(123, 224, 176, .25)
+            }
+        }
+
+        .buy {
+            display: grid;
+            grid-template-columns:repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 14px
+        }
+
+        .buy > div {
+            background: var(--soft);
+            border-radius: 18px;
+            padding: 18px 20px
+        }
+
+        .buy > div.d {
+            background: #dcf5e9;
+            color: #0a4d34
+        }
+
+        .buy > div.d .steps li:before {
+            background: #12875a;
+            color: #fff
+        }
+
+        .buy h3 {
+            margin: 0 0 2px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .buy .steps {
+            margin-top: 12px
+        }
+
+        .buy .btn {
+            margin-top: 14px
+        }
+
+        .buy .btn:not(.pri) {
+            box-shadow: inset 0 0 0 2px var(--brand)
+        }
+
+        .buy > div.d .btn {
+            background: #fff;
+            color: #0a6b46;
+            box-shadow: inset 0 0 0 2px #12875a
+        }
+
+        .buy > div:not(.d) .btn:not(.pri) {
+            background: var(--brand);
+            color: var(--card);
+            box-shadow: none
+        }
+
+        .buy.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        .buy.three {
+            grid-template-columns:repeat(3, minmax(0, 1fr))
+        }
+
+        .buy.two {
+            grid-template-columns:repeat(2, minmax(0, 1fr))
+        }
+
+        @media (max-width: 980px) {
+            .buy.two, .buy.three {
+                grid-template-columns: minmax(0, 1fr)
+            }
+        }
+
+        .buy-note {
+            margin-top: 16px !important;
+            font-size: 14px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .buy > div.d {
+                background: #12392b;
+                color: #bff0d8
+            }
+
+            .buy > div.d .btn {
+                background: #0f2c21;
+                color: #7be0b0
+            }
+        }
+
+        h2.sub small {
+            font-family: var(--body);
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--mute);
+            margin-left: 8px
+        }
+
+        .direct-wrap {
+            display: grid;
+            gap: 18px
+        }
+
+        @media (max-width: 760px) {
+            .buy {
+                grid-template-columns:1fr
+            }
+
+            .direct .body.two {
+                display: block
+            }
+
+            .cols {
+                grid-template-columns:1fr
+            }
+
+            .cols .board, .direct .board {
+                --t: clamp(34px, 10vw, 60px)
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="wrap"><div class="hbar"><a class="logo" href="./"><span class="rails" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/><path d="M8 21l2-4M16 21l-2-4"/></svg></span><span class="wm">КОЛІЯ</span></a><nav class="lang" aria-label="Language"><a href="../vienna-lviv.html" hreflang="ru" lang="ru">RU</a><a href="../uk/vienna-lviv.html" hreflang="uk" lang="uk">UK</a><a href="../en/vienna-lviv.html" hreflang="en" lang="en" class="on">EN</a><a href="../pl/vienna-lviv.html" hreflang="pl" lang="pl">PL</a></nav></div>
+        <svg class="hero-art" viewBox="-24 -16 468 206" aria-hidden="true" focusable="false"><circle cx="410" cy="30" r="30" fill="#fff" fill-opacity=".06"/><circle cx="410" cy="30" r="16" fill="#fff" fill-opacity=".08"/><path d="M10 150C90 150 110 60 190 78S320 140 410 30" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/><circle cx="190" cy="78" r="6" fill="#fff" fill-opacity=".85"/><circle cx="300" cy="113" r="5" fill="#fff" fill-opacity=".6"/><circle cx="410" cy="30" r="8" fill="#fff"/><g transform="translate(10 150)"><circle r="12" fill="#ffd23f"/><path d="M-12 0A12 12 0 0 1 12 0Z" fill="#3b82f6"/></g></svg>
+        <h1>By train: Vienna → Lviv</h1>
+        <p id="lead">Train timetable Vienna — Lviv: connections with a change in Chop. Journey time, stops and ticket information.</p></div>
+</header>
+<main class="wrap"><a class="back" href="./">← Home</a> <a class="back" href="./#at-ua">All routes: Austria — Ukraine</a> <a class="back" href="lviv-vienna.html">🔄 Lviv → Vienna</a>
+    <p class="chk" id="chk" hidden>📅 Checked: <b></b></p>
+    <div data-nosnippet> <!-- карточки не попадают в сниппет Google -->
+    <div id="app"><div class="cols" style="margin-top:6px"><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 transfer</span><span class="oc-tr">No. 143Л (EC 143) + No. 045Ш</span><span class="oc-fq">🗓 Daily</span></div><div class="oc-row"><div class="pt"><time>10:42</time><span>Vienna</span></div><div class="mid"><span class="line"></span><span class="dur">16 h 30 min</span><span class="loc">Local time</span></div><div class="pt end"><time>04:12</time><span>Lviv</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Transfer in Chop</b><small>2 h 21 min (20:58 – 23:19)</small></div></div></div><span class="more"><span class="t-more">Details</span><span class="t-less">Collapse</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Train No. 143Л (EC 143)<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>Wien Westbahnhof</span><time>10:00</time></li><li class="m out two"><span>Wien Meidling<small class="dw">2 min</small></span><time><b class="ta" title="arrival">10:21</b><b class="td" title="departure">10:23</b></time></li><li class="h two"><span>Wien Hbf<small class="dw">14 min</small></span><time><b class="ta" title="arrival">10:28</b><b class="td" title="departure">10:42</b></time></li><li class="m two"><span>Hegyeshalom<small class="dw">3 min</small></span><time><b class="ta" title="arrival">11:25</b><b class="td" title="departure">11:28</b></time></li><li class="m two"><span>Mosonmagyaróvár<small class="dw">1 min</small></span><time><b class="ta" title="arrival">11:35</b><b class="td" title="departure">11:36</b></time></li><li class="m two"><span>Győr<small class="dw">2 min</small></span><time><b class="ta" title="arrival">11:54</b><b class="td" title="departure">11:56</b></time></li><li class="m two"><span>Tatabánya<small class="dw">1 min</small></span><time><b class="ta" title="arrival">12:29</b><b class="td" title="departure">12:30</b></time></li><li class="m two"><span>Budapest-Kelenföld<small class="dw">16 min</small></span><time><b class="ta" title="arrival">13:02</b><b class="td" title="departure">13:18</b></time></li><li class="m two"><span>Kőbánya-Kispest<small class="dw">10 min</small></span><time><b class="ta" title="arrival">13:34</b><b class="td" title="departure">13:44</b></time></li><li class="m two"><span>Ferihegy<small class="dw">1 min</small></span><time><b class="ta" title="arrival">13:49</b><b class="td" title="departure">13:50</b></time></li><li class="m two"><span>Cegléd<small class="dw">1 min</small></span><time><b class="ta" title="arrival">14:25</b><b class="td" title="departure">14:26</b></time></li><li class="m two"><span>Szolnok<small class="dw">10 min</small></span><time><b class="ta" title="arrival">14:51</b><b class="td" title="departure">15:01</b></time></li><li class="m two"><span>Törökszentmiklós<small class="dw">1 min</small></span><time><b class="ta" title="arrival">15:18</b><b class="td" title="departure">15:19</b></time></li><li class="m two"><span>Kisújszállás<small class="dw">1 min</small></span><time><b class="ta" title="arrival">15:36</b><b class="td" title="departure">15:37</b></time></li><li class="m two"><span>Karcag<small class="dw">1 min</small></span><time><b class="ta" title="arrival">15:47</b><b class="td" title="departure">15:48</b></time></li><li class="m two"><span>Püspökladány<small class="dw">1 min</small></span><time><b class="ta" title="arrival">15:58</b><b class="td" title="departure">15:59</b></time></li><li class="m two"><span>Hajdúszoboszló<small class="dw">1 min</small></span><time><b class="ta" title="arrival">16:14</b><b class="td" title="departure">16:15</b></time></li><li class="m two"><span>Debrecen<small class="dw">5 min</small></span><time><b class="ta" title="arrival">16:29</b><b class="td" title="departure">16:34</b></time></li><li class="m two"><span>Nyíregyháza<small class="dw">5 min</small></span><time><b class="ta" title="arrival">17:10</b><b class="td" title="departure">17:15</b></time></li><li class="m two"><span>Kisvárda<small class="dw">1 min</small></span><time><b class="ta" title="arrival">17:50</b><b class="td" title="departure">17:51</b></time></li><li class="m two"><span>Záhony<small class="dw">1 h 20 min</small></span><time><b class="ta" title="arrival">18:20</b><b class="td" title="departure">19:40</b></time></li><li class="h"><span>Chop</span><time>20:58</time></li></ul></div><div class="swap">🔁 Transfer in Chop · 2 h 21 min</div></div><div class="stp"><div class="leg"><h4>🚆 Train No. 045Ш<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>Uzhhorod</span><time>22:21</time></li><li class="h two"><span>Chop<small class="dw">35 min</small></span><time><b class="ta" title="arrival">22:44</b><b class="td" title="departure">23:19</b></time></li><li class="m two"><span>Батево<small class="dw">3 min</small></span><time><b class="ta" title="arrival">23:41</b><b class="td" title="departure">23:44</b></time></li><li class="m two"><span>Mukachevo<small class="dw">5 min</small></span><time><b class="ta" title="arrival">00:14</b><b class="td" title="departure">00:19</b></time></li><li class="m two"><span>Karpaty<small class="dw">1 min</small></span><time><b class="ta" title="arrival">00:33</b><b class="td" title="departure">00:34</b></time></li><li class="m two"><span>Svaliava<small class="dw">2 min</small></span><time><b class="ta" title="arrival">00:43</b><b class="td" title="departure">00:45</b></time></li><li class="m two"><span>Volovets<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:15</b><b class="td" title="departure">01:17</b></time></li><li class="m two"><span>Lavochne<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:47</b><b class="td" title="departure">01:49</b></time></li><li class="m two"><span>Slavske<small class="dw">3 min</small></span><time><b class="ta" title="arrival">02:01</b><b class="td" title="departure">02:04</b></time></li><li class="m two"><span>Skole<small class="dw">2 min</small></span><time><b class="ta" title="arrival">02:33</b><b class="td" title="departure">02:35</b></time></li><li class="m two"><span>Stryi<small class="dw">3 min</small></span><time><b class="ta" title="arrival">03:06</b><b class="td" title="departure">03:09</b></time></li><li class="h ie two"><span>Lviv<small class="dw">30 min</small></span><time><b class="ta" title="arrival">04:12</b><b class="td" title="departure">04:42</b></time></li><li class="m out two"><span>Pidzamche<small class="dw">2 min</small></span><time><b class="ta" title="arrival">04:54</b><b class="td" title="departure">04:56</b></time></li><li class="m out two"><span>Zolochiv<small class="dw">2 min</small></span><time><b class="ta" title="arrival">05:50</b><b class="td" title="departure">05:52</b></time></li><li class="m out two"><span>Ternopil<small class="dw">8 min</small></span><time><b class="ta" title="arrival">06:48</b><b class="td" title="departure">06:56</b></time></li><li class="m out two"><span>Khmelnytskyi<small class="dw">15 min</small></span><time><b class="ta" title="arrival">08:36</b><b class="td" title="departure">08:51</b></time></li><li class="m out two"><span>Vinnytsia<small class="dw">5 min</small></span><time><b class="ta" title="arrival">10:38</b><b class="td" title="departure">10:43</b></time></li><li class="m out two"><span>Kozyatyn 1<small class="dw">2 min</small></span><time><b class="ta" title="arrival">11:27</b><b class="td" title="departure">11:29</b></time></li><li class="m out"><span>Kyiv</span><time>13:20</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 transfer</span><span class="oc-tr">RJX 67 + No. 010К</span><span class="oc-fq">🗓 Daily</span></div><div class="oc-row"><div class="pt"><time>17:40</time><span>Vienna</span></div><div class="mid"><span class="line"></span><span class="dur">18 h 15 min</span><span class="loc">Local time</span></div><div class="pt end"><time>12:55</time><span>Lviv</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Transfer in Budapest Keleti</b><small>2 h 5 min (20:35 – 22:40)</small></div></div></div><span class="more"><span class="t-more">Details</span><span class="t-less">Collapse</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Train RJX 67<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>München Hbf</span><time>13:28</time></li><li class="m out two"><span>Salzburg Hbf<small class="dw">9 min</small></span><time><b class="ta" title="arrival">14:58</b><b class="td" title="departure">15:07</b></time></li><li class="m out two"><span>Linz Hbf<small class="dw">3 min</small></span><time><b class="ta" title="arrival">16:14</b><b class="td" title="departure">16:17</b></time></li><li class="m out two"><span>St. Pölten Hbf<small class="dw">2 min</small></span><time><b class="ta" title="arrival">17:01</b><b class="td" title="departure">17:03</b></time></li><li class="m out two"><span>Wien Meidling<small class="dw">2 min</small></span><time><b class="ta" title="arrival">17:25</b><b class="td" title="departure">17:27</b></time></li><li class="h two"><span>Wien Hbf<small class="dw">8 min</small></span><time><b class="ta" title="arrival">17:32</b><b class="td" title="departure">17:40</b></time></li><li class="m two"><span>Mosonmagyaróvár<small class="dw">1 min</small></span><time><b class="ta" title="arrival">18:35</b><b class="td" title="departure">18:36</b></time></li><li class="m two"><span>Győr<small class="dw">2 min</small></span><time><b class="ta" title="arrival">18:54</b><b class="td" title="departure">18:56</b></time></li><li class="m two"><span>Tatabánya<small class="dw">1 min</small></span><time><b class="ta" title="arrival">19:29</b><b class="td" title="departure">19:30</b></time></li><li class="m two"><span>Budapest-Kelenföld<small class="dw">16 min</small></span><time><b class="ta" title="arrival">20:02</b><b class="td" title="departure">20:18</b></time></li><li class="h ie two"><span>Budapest Keleti<small class="dw">20 min</small></span><time><b class="ta" title="arrival">20:35</b><b class="td" title="departure">20:55</b></time></li><li class="m out two"><span>Hatvan<small class="dw">1 min</small></span><time><b class="ta" title="arrival">21:39</b><b class="td" title="departure">21:40</b></time></li><li class="m out two"><span>Füzesabony<small class="dw">1 min</small></span><time><b class="ta" title="arrival">22:19</b><b class="td" title="departure">22:20</b></time></li><li class="m out two"><span>Mezőkövesd<small class="dw">1 min</small></span><time><b class="ta" title="arrival">22:29</b><b class="td" title="departure">22:30</b></time></li><li class="m out"><span>Miskolc-Tiszai</span><time>22:59</time></li></ul></div><div class="swap">🔁 Transfer in Budapest Keleti · 2 h 5 min</div></div><div class="stp"><div class="leg"><h4>🚆 Train No. 010К<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="h"><span>Budapest Keleti</span><time>22:40</time></li><li class="m two"><span>Szolnok<small class="dw">1 min</small></span><time><b class="ta" title="arrival">00:17</b><b class="td" title="departure">00:18</b></time></li><li class="m two"><span>Debrecen<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:58</b><b class="td" title="departure">02:00</b></time></li><li class="m two"><span>Nyíregyháza<small class="dw">1 min</small></span><time><b class="ta" title="arrival">02:40</b><b class="td" title="departure">02:41</b></time></li><li class="m two"><span>Chop<small class="dw">2 h 45 min</small></span><time><b class="ta" title="arrival">05:58</b><b class="td" title="departure">08:43</b></time></li><li class="m two"><span>Mukachevo<small class="dw">2 min</small></span><time><b class="ta" title="arrival">09:34</b><b class="td" title="departure">09:36</b></time></li><li class="h ie two"><span>Lviv<small class="dw">25 min</small></span><time><b class="ta" title="arrival">12:55</b><b class="td" title="departure">13:20</b></time></li><li class="m out"><span>Kyiv</span><time>19:38</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 transfer</span><span class="oc-tr">No. 347Л (D 50347) + No. 749Ш</span><span class="oc-fq">🗓 Daily</span></div><div class="oc-row"><div class="pt"><time>19:08</time><span>Vienna</span></div><div class="mid"><span class="line"></span><span class="dur">15 h 9 min</span><span class="loc">Local time</span></div><div class="pt end"><time>11:17</time><span>Lviv</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Transfer in Chop</b><small>1 h 57 min (04:48 – 06:45)</small></div></div></div><span class="more"><span class="t-more">Details</span><span class="t-less">Collapse</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Train No. 347Л (D 50347)<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>Wien Westbahnhof</span><time>18:30</time></li><li class="m out two"><span>Wien Meidling<small class="dw">2 min</small></span><time><b class="ta" title="arrival">18:51</b><b class="td" title="departure">18:53</b></time></li><li class="h two"><span>Wien Hbf<small class="dw">10 min</small></span><time><b class="ta" title="arrival">18:58</b><b class="td" title="departure">19:08</b></time></li><li class="m two"><span>Hegyeshalom<small class="dw">6 min</small></span><time><b class="ta" title="arrival">19:51</b><b class="td" title="departure">19:57</b></time></li><li class="m two"><span>Mosonmagyaróvár<small class="dw">1 min</small></span><time><b class="ta" title="arrival">20:04</b><b class="td" title="departure">20:05</b></time></li><li class="m two"><span>Győr<small class="dw">2 min</small></span><time><b class="ta" title="arrival">20:23</b><b class="td" title="departure">20:25</b></time></li><li class="m two"><span>Tatabánya<small class="dw">1 min</small></span><time><b class="ta" title="arrival">21:00</b><b class="td" title="departure">21:01</b></time></li><li class="m two"><span>Budapest-Kelenföld<small class="dw">19 min</small></span><time><b class="ta" title="arrival">21:36</b><b class="td" title="departure">21:55</b></time></li><li class="m two"><span>Kőbánya-Kispest<small class="dw">1 min</small></span><time><b class="ta" title="arrival">22:11</b><b class="td" title="departure">22:12</b></time></li><li class="m two"><span>Ferihegy<small class="dw">1 min</small></span><time><b class="ta" title="arrival">22:18</b><b class="td" title="departure">22:19</b></time></li><li class="m two"><span>Szolnok<small class="dw">33 min</small></span><time><b class="ta" title="arrival">23:15</b><b class="td" title="departure">23:48</b></time></li><li class="m two"><span>Debrecen<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:05</b><b class="td" title="departure">01:07</b></time></li><li class="m two"><span>Nyíregyháza<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:39</b><b class="td" title="departure">01:41</b></time></li><li class="m two"><span>Záhony<small class="dw">1 h 2 min</small></span><time><b class="ta" title="arrival">02:28</b><b class="td" title="departure">03:30</b></time></li><li class="h"><span>Chop</span><time>04:48</time></li></ul></div><div class="swap">🔁 Transfer in Chop · 1 h 57 min</div></div><div class="stp"><div class="leg"><h4>🚆 Train No. 749Ш<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>Uzhhorod</span><time>05:52</time></li><li class="h two"><span>Chop<small class="dw">33 min</small></span><time><b class="ta" title="arrival">06:12</b><b class="td" title="departure">06:45</b></time></li><li class="m two"><span>Mukachevo<small class="dw">4 min</small></span><time><b class="ta" title="arrival">07:42</b><b class="td" title="departure">07:46</b></time></li><li class="m two"><span>Svaliava<small class="dw">2 min</small></span><time><b class="ta" title="arrival">08:11</b><b class="td" title="departure">08:13</b></time></li><li class="m two"><span>Stryi<small class="dw">2 min</small></span><time><b class="ta" title="arrival">10:17</b><b class="td" title="departure">10:19</b></time></li><li class="h ie two"><span>Lviv<small class="dw">20 min</small></span><time><b class="ta" title="arrival">11:17</b><b class="td" title="departure">11:37</b></time></li><li class="m out"><span>Kyiv</span><time>18:06</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-d"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">✓ Direct train</span><span class="oc-tr">No. 347Л</span><span class="oc-fq">🗓 Daily</span></div><div class="oc-row"><div class="pt"><time>19:08</time><span>Vienna</span></div><div class="mid"><span class="line"></span><span class="dur">15 h 9 min</span><span class="loc">Local time</span></div><div class="pt end"><time>11:17</time><span>Lviv</span></div></div></div><div class="oc-side"><span class="nc">✓ No transfers</span><span class="more"><span class="t-more">Details</span><span class="t-less">Collapse</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Train No. 347Л<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>Wien Westbahnhof</span><time>18:30</time></li><li class="m out two"><span>Wien Meidling<small class="dw">2 min</small></span><time><b class="ta" title="arrival">18:51</b><b class="td" title="departure">18:53</b></time></li><li class="h two"><span>Wien Hbf<small class="dw">10 min</small></span><time><b class="ta" title="arrival">18:58</b><b class="td" title="departure">19:08</b></time></li><li class="m two"><span>Hegyeshalom<small class="dw">6 min</small></span><time><b class="ta" title="arrival">19:51</b><b class="td" title="departure">19:57</b></time></li><li class="m two"><span>Mosonmagyaróvár<small class="dw">1 min</small></span><time><b class="ta" title="arrival">20:04</b><b class="td" title="departure">20:05</b></time></li><li class="m two"><span>Győr<small class="dw">2 min</small></span><time><b class="ta" title="arrival">20:23</b><b class="td" title="departure">20:25</b></time></li><li class="m two"><span>Tatabánya<small class="dw">1 min</small></span><time><b class="ta" title="arrival">21:00</b><b class="td" title="departure">21:01</b></time></li><li class="m two"><span>Budapest-Kelenföld<small class="dw">19 min</small></span><time><b class="ta" title="arrival">21:36</b><b class="td" title="departure">21:55</b></time></li><li class="m two"><span>Kőbánya-Kispest<small class="dw">1 min</small></span><time><b class="ta" title="arrival">22:11</b><b class="td" title="departure">22:12</b></time></li><li class="m two"><span>Ferihegy<small class="dw">1 min</small></span><time><b class="ta" title="arrival">22:18</b><b class="td" title="departure">22:19</b></time></li><li class="m two"><span>Szolnok<small class="dw">33 min</small></span><time><b class="ta" title="arrival">23:15</b><b class="td" title="departure">23:48</b></time></li><li class="m two"><span>Debrecen<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:05</b><b class="td" title="departure">01:07</b></time></li><li class="m two"><span>Nyíregyháza<small class="dw">2 min</small></span><time><b class="ta" title="arrival">01:39</b><b class="td" title="departure">01:41</b></time></li><li class="m two"><span>Záhony<small class="dw">1 h 2 min</small></span><time><b class="ta" title="arrival">02:28</b><b class="td" title="departure">03:30</b></time></li><li class="m two"><span>Chop<small class="dw">1 h 57 min</small></span><time><b class="ta" title="arrival">04:48</b><b class="td" title="departure">06:45</b></time></li><li class="m two"><span>Mukachevo<small class="dw">4 min</small></span><time><b class="ta" title="arrival">07:42</b><b class="td" title="departure">07:46</b></time></li><li class="m two"><span>Svaliava<small class="dw">2 min</small></span><time><b class="ta" title="arrival">08:11</b><b class="td" title="departure">08:13</b></time></li><li class="m two"><span>Stryi<small class="dw">2 min</small></span><time><b class="ta" title="arrival">10:17</b><b class="td" title="departure">10:19</b></time></li><li class="h ie two"><span>Lviv<small class="dw">20 min</small></span><time><b class="ta" title="arrival">11:17</b><b class="td" title="departure">11:37</b></time></li><li class="m out"><span>Kyiv</span><time>18:06</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 transfer</span><span class="oc-tr">IC 416 (EN 40416) + No. 074Д</span><span class="oc-fq">🗓 Daily</span></div><div class="oc-row"><div class="pt"><time>23:19</time><span>Vienna</span></div><div class="mid"><span class="line"></span><span class="dur">16 h 38 min</span><span class="loc">Local time</span></div><div class="pt end"><time>16:57</time><span>Lviv</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Transfer in Przemyśl Główny</b><small>3 h 27 min (09:58 – 13:25)</small></div></div></div><span class="more"><span class="t-more">Details</span><span class="t-less">Collapse</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Train IC 416 (EN 40416)<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="m out"><span>München Hbf</span><time>18:35</time></li><li class="m out two"><span>Мюнхен Восточный<small class="dw">2 min</small></span><time><b class="ta" title="arrival">18:43</b><b class="td" title="departure">18:45</b></time></li><li class="m out two"><span>Розенхайм<small class="dw">2 min</small></span><time><b class="ta" title="arrival">19:20</b><b class="td" title="departure">19:22</b></time></li><li class="m out two"><span>Salzburg Hbf<small class="dw">4 min</small></span><time><b class="ta" title="arrival">20:26</b><b class="td" title="departure">20:30</b></time></li><li class="m out two"><span>Атнанг-Пуххайм<small class="dw">2 min</small></span><time><b class="ta" title="arrival">21:15</b><b class="td" title="departure">21:17</b></time></li><li class="m out two"><span>Linz Hbf<small class="dw">2 min</small></span><time><b class="ta" title="arrival">21:44</b><b class="td" title="departure">21:46</b></time></li><li class="m out two"><span>St. Pölten Hbf<small class="dw">2 min</small></span><time><b class="ta" title="arrival">22:40</b><b class="td" title="departure">22:42</b></time></li><li class="m out two"><span>Wien Meidling<small class="dw">2 min</small></span><time><b class="ta" title="arrival">23:09</b><b class="td" title="departure">23:11</b></time></li><li class="h two"><span>Wien Hbf<small class="dw">3 min</small></span><time><b class="ta" title="arrival">23:16</b><b class="td" title="departure">23:19</b></time></li><li class="m two"><span>Бржецлав<small class="dw">29 min</small></span><time><b class="ta" title="arrival">00:34</b><b class="td" title="departure">01:03</b></time></li><li class="m two"><span>Ostrava hl.n.<small class="dw">3 min</small></span><time><b class="ta" title="arrival">02:42</b><b class="td" title="departure">02:45</b></time></li><li class="m two"><span>Bohumín<small class="dw">1 h 6 min</small></span><time><b class="ta" title="arrival">02:52</b><b class="td" title="departure">03:58</b></time></li><li class="m two"><span>Халупки<small class="dw">1 min</small></span><time><b class="ta" title="arrival">04:04</b><b class="td" title="departure">04:05</b></time></li><li class="m two"><span>Рацибуж<small class="dw">3 min</small></span><time><b class="ta" title="arrival">04:19</b><b class="td" title="departure">04:22</b></time></li><li class="m two"><span>Kędzierzyn-Koźle<small class="dw">20 min</small></span><time><b class="ta" title="arrival">04:48</b><b class="td" title="departure">05:08</b></time></li><li class="m two"><span>Gliwice<small class="dw">4 min</small></span><time><b class="ta" title="arrival">05:36</b><b class="td" title="departure">05:40</b></time></li><li class="m two"><span>Zabrze<small class="dw">2 min</small></span><time><b class="ta" title="arrival">05:46</b><b class="td" title="departure">05:48</b></time></li><li class="m two"><span>Katowice<small class="dw">4 min</small></span><time><b class="ta" title="arrival">06:03</b><b class="td" title="departure">06:07</b></time></li><li class="m two"><span>Mysłowice<small class="dw">5 min</small></span><time><b class="ta" title="arrival">06:20</b><b class="td" title="departure">06:25</b></time></li><li class="m two"><span>Jaworzno Szczakowa<small class="dw">2 min</small></span><time><b class="ta" title="arrival">06:33</b><b class="td" title="departure">06:35</b></time></li><li class="m two"><span>Trzebinia<small class="dw">1 min</small></span><time><b class="ta" title="arrival">06:44</b><b class="td" title="departure">06:45</b></time></li><li class="m two"><span>Krzeszowice<small class="dw">3 min</small></span><time><b class="ta" title="arrival">06:52</b><b class="td" title="departure">06:55</b></time></li><li class="m two"><span>Kraków Główny<small class="dw">5 min</small></span><time><b class="ta" title="arrival">07:10</b><b class="td" title="departure">07:15</b></time></li><li class="m two"><span>Kraków Płaszów<small class="dw">1 min</small></span><time><b class="ta" title="arrival">07:19</b><b class="td" title="departure">07:20</b></time></li><li class="m two"><span>Bochnia<small class="dw">1 min</small></span><time><b class="ta" title="arrival">07:39</b><b class="td" title="departure">07:40</b></time></li><li class="m two"><span>Brzesko Okocim<small class="dw">6 min</small></span><time><b class="ta" title="arrival">07:47</b><b class="td" title="departure">07:53</b></time></li><li class="m two"><span>Tarnów<small class="dw">1 min</small></span><time><b class="ta" title="arrival">08:06</b><b class="td" title="departure">08:07</b></time></li><li class="m two"><span>Dębica<small class="dw">1 min</small></span><time><b class="ta" title="arrival">08:22</b><b class="td" title="departure">08:23</b></time></li><li class="m two"><span>Ropczyce<small class="dw">1 min</small></span><time><b class="ta" title="arrival">08:30</b><b class="td" title="departure">08:31</b></time></li><li class="m two"><span>Sędziszów Małopolski<small class="dw">1 min</small></span><time><b class="ta" title="arrival">08:36</b><b class="td" title="departure">08:37</b></time></li><li class="m two"><span>Rzeszów Główny<small class="dw">4 min</small></span><time><b class="ta" title="arrival">08:51</b><b class="td" title="departure">08:55</b></time></li><li class="m two"><span>Łańcut<small class="dw">1 min</small></span><time><b class="ta" title="arrival">09:06</b><b class="td" title="departure">09:07</b></time></li><li class="m two"><span>Przeworsk<small class="dw">1 min</small></span><time><b class="ta" title="arrival">09:20</b><b class="td" title="departure">09:21</b></time></li><li class="m two"><span>Jarosław<small class="dw">1 min</small></span><time><b class="ta" title="arrival">09:30</b><b class="td" title="departure">09:31</b></time></li><li class="m two"><span>Radymno<small class="dw">1 min</small></span><time><b class="ta" title="arrival">09:40</b><b class="td" title="departure">09:41</b></time></li><li class="m two"><span>Przemyśl Zasanie<small class="dw">1 min</small></span><time><b class="ta" title="arrival">09:54</b><b class="td" title="departure">09:55</b></time></li><li class="h"><span>Przemyśl Główny</span><time>09:58</time></li></ul></div><div class="swap">🔁 Transfer in Przemyśl Główny · 3 h 27 min</div></div><div class="stp"><div class="leg"><h4>🚆 Train No. 074Д<small class="fq">🗓 Daily</small></h4><p class="tl-key">Times: arrival on top, departure below · grey — stops outside your ride</p><ul class="tl"><li class="h"><span>Przemyśl Główny</span><time>13:25</time></li><li class="h ie two"><span>Lviv<small class="dw">24 min</small></span><time><b class="ta" title="arrival">16:57</b><b class="td" title="departure">17:21</b></time></li><li class="m out two"><span>Brody<small class="dw">2 min</small></span><time><b class="ta" title="arrival">18:28</b><b class="td" title="departure">18:30</b></time></li><li class="m out two"><span>Berdychiv<small class="dw">2 min</small></span><time><b class="ta" title="arrival">21:58</b><b class="td" title="departure">22:00</b></time></li><li class="m out two"><span>Bila Tserkva<small class="dw">2 min</small></span><time><b class="ta" title="arrival">00:14</b><b class="td" title="departure">00:16</b></time></li><li class="m out two"><span>Taras Shevchenko<small class="dw">2 min</small></span><time><b class="ta" title="arrival">02:40</b><b class="td" title="departure">02:42</b></time></li><li class="m out two"><span>Znamianka-Pass.<small class="dw">15 min</small></span><time><b class="ta" title="arrival">04:05</b><b class="td" title="departure">04:20</b></time></li><li class="m out two"><span>Oleksandriia<small class="dw">2 min</small></span><time><b class="ta" title="arrival">05:07</b><b class="td" title="departure">05:09</b></time></li><li class="m out two"><span>Kamianske-Pass.<small class="dw">2 min</small></span><time><b class="ta" title="arrival">08:15</b><b class="td" title="departure">08:17</b></time></li><li class="m out"><span>Dnipro-Holovnyi</span><time>09:00</time></li></ul></div></div></div></details></div><a class="howbar" href="#buy"><span class="hi" aria-hidden="true">i</span><span><b>How to buy tickets?</b><small>Step-by-step instructions for each route option.</small></span><span class="go">Instructions →</span></a></div>
+    </div>
+    <div id="more"><section class="panel" id="buy"><h2>How to buy tickets</h2>
+<div class="buy">
+<div class="d"><h3>Direct train</h3><ol class="steps">
+<li>Open the Ukrzaliznytsia app, choose the route Wien Hbf → Lviv and the travel date. Sales open 30 days before departure at 08:00 Kyiv time.</li>
+<li>Pick a berth in an RIC-standard compartment car and pay by bank card. The e-ticket will appear in the app. Show it with your passport when boarding.</li></ol>
+<a class="btn" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Buy the Wien → Lviv ticket in the UZ app</a></div>
+<div><h3>With a transfer in Chop</h3><ol class="steps">
+<li>Purchase a ticket for the Vienna → Chop train in the Ukrzaliznytsia app. Tickets go on sale 20 days before departure, at 08:00 Kyiv time. The exception is train 347 Vienna → Chop (D 50347): tickets for it go on sale 30 days before departure. Choose the train you need and pay for your ticket. You can also buy the ticket from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app: there, sales for train D 50347 open 20 days before departure. It will, however, be considerably more expensive than in the Ukrzaliznytsia app.</li>
+<li>Purchase a ticket for the Chop → Lviv route in the Ukrzaliznytsia app. If the train from Chop to Lviv departs the following day, tickets for it will go on sale in the Ukrzaliznytsia app one day later. If you travel on train 347, you will be able to buy the ticket for the next train later than the ticket for 347: sales for it open 20 days before departure.</li>
+<li>After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.</li></ol>
+<a class="btn pri" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Buy tickets in the UZ app</a></div>
+<div><h3>With a transfer in Budapest Keleti</h3><ol class="steps">
+<li>Purchase a ticket for the Vienna → Budapest train from the Hungarian carrier MÁV — on jegy.mav.hu or in the MÁVPlusz app, or from the Austrian carrier ÖBB — on tickets.oebb.at or in the ÖBB Tickets app.</li>
+<li>Open the Ukrzaliznytsia app, select the Budapest → Lviv route and enter your travel date. Tickets go on sale 45 days before departure, at 08:00 Kyiv time.</li>
+<li>After buying, save both e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.</li></ol>
+<a class="btn pri" href="https://jegy.mav.hu/" target="_blank" rel="noopener">Buy the Wien → Budapest ticket on MÁV</a>
+<a class="btn pri" href="https://tickets.oebb.at/" target="_blank" rel="noopener">Buy the Wien → Budapest ticket on ÖBB</a>
+<a class="btn" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Buy the Budapest → Lviv ticket in the UZ app</a></div>
+<div><h3>With a transfer in Przemyśl</h3><ol class="steps">
+<li>Buy the Vienna → Przemyśl ticket separately from the Polish carrier PKP Intercity, on intercity.pl or in the PKP Intercity app, or on koleo.pl or in the KOLEO app. Tickets for the sleeping and couchette cars are available from the Austrian carrier ÖBB, on tickets.oebb.at or in the ÖBB Tickets app (train EN 40416).</li>
+<li>Open the Ukrzaliznytsia app, choose the route Przemyśl Główny → Lviv and the travel date. Sales open 30 days before departure at 09:00 Kyiv time. Choose a suitable train and pay by bank card.</li>
+<li>After buying, save all your e-tickets on your phone. Before you travel, check the dates, departure times and arrival stations.</li></ol>
+<a class="btn pri" href="https://www.intercity.pl/" target="_blank" rel="noopener">Buy the Vienna → Przemyśl ticket on PKP Intercity</a>
+<a class="btn" href="https://tickets.oebb.at/" target="_blank" rel="noopener">Buy the Vienna → Przemyśl ticket on ÖBB</a>
+<a class="btn" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Buy the Przemyśl → Lviv ticket in the UZ app</a></div>
+</div>
+<p class="buy-note">Train schedules may change. Check the latest information in the UZ app and on the ÖBB website.</p></section></div> <!-- блок «Как купить билеты» лежит в HTML (виден поисковикам без JS), ниже JS добавляет «Ещё маршруты» -->
+</main>
+<div class="wrap"><aside class="ad wide" data-slot="bottom" hidden></aside></div>
+<footer class="wrap" id="site-footer"></footer>
+<script>window.LANG = "en";</script>
+<script src="../config.js"></script>
+<script src="../pages.js"></script>
+<script src="../dict/en.js"></script>
+<script src="../common.js?v=b58eee07"></script>
+<script src="../consent.js?v=b58eee07"></script>
+<script>
+    const CARDS = {"FROM":"Вена","TO":"Львов","SLICE":false,"HIDE":[],"SPLIT":[],"HAS_DIRECT":false,"HAS_BUY":true,"dh":"Direct train","ds":"no transfers","th":"With a transfer","noH":"No options yet","noP":"Add them in the admin panel.","howq":"How to buy tickets?","hows":"Step-by-step instructions for each route option.","how":"Instructions"}; /* настройки карточек (что показывать на странице); готовый HTML карточек уже лежит в #app (build.js), JS обновляет его свежими данными */
+    const FROM = "Вена", TO = "Львов", BACK = "ua-at"; // FROM/TO: русские названия, как в шапке карточки в админке
+    
+    const app = document.getElementById("app");
+    const norm = s => String(s || "").trim().toLowerCase();
+    fetch(U + "/rest/v1/options?order=sort", {headers: {apikey: K, Authorization: "Bearer " + K}}).then(r => {
+        if (!r.ok) throw 0;
+        return r.json()
+    }).then(all => {
+        const {list, html} = renderCards(all, CARDS);
+        app.innerHTML = html;
+        /* «Проверено»: самая свежая дата сохранения среди показанных вариантов (в админке есть кнопка «Подтвердить актуальность») */
+        const ck = list.map(x => Date.parse(x.o.updated_at)).filter(Boolean), ce = document.getElementById("chk");
+        if (ck.length && ce) {
+            const d = new Date(Math.max(...ck)), p2 = n => String(n).padStart(2, "0");
+            ce.querySelector("b").textContent = p2(d.getDate()) + "." + p2(d.getMonth() + 1) + "." + d.getFullYear();
+            ce.hidden = false
+        }
+        /* LEADX: если среди вариантов есть пересадка на этой станции, подзаголовок страницы берётся из LEADM (с этой станцией) */
+        const LEADX = "", LEADM = "";
+        if (LEADX && LEADM && list.some(x => x.p.legs.length > 1 && (s => norm(s[s.length - 1].name).startsWith(norm(LEADX)))(x.p.legs[0].stops))) document.getElementById("lead").textContent = LEADM;
+        if (!list.length) return;
+        
+        
+    }).catch(() => {
+        if (!app.querySelector(".opt")) app.innerHTML = `<div class="panel"><h2>Could not load the data</h2><p>Please refresh the page later.</p></div>` /* карточки из сборки остаются, если база недоступна */
+    });
+    document.getElementById("more").insertAdjacentHTML("beforeend", moreRoutes({h: "More routes", rev: "Return route", from: "More routes from %s", to: "More routes to %s", dir: "All routes in this direction", all: "All countries", home: "./", hash: "at-ua"}));
+</script>
+</body>
+</html>

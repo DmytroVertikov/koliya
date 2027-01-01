@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<!-- build vb58eee07 direct=false x=Чоп -->
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Львів → Відень потягом | Колія</title>
+    <meta name="description" content="Поїзди Львів — Відень з пересадкою у Чопі: час, станції, тривалість.">
+    <meta name="theme-color" content="#12145c">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://koliya.org/uk/lviv-vienna.html">
+    <link rel="alternate" hreflang="ru" href="https://koliya.org/lviv-vienna.html">
+    <link rel="alternate" hreflang="uk" href="https://koliya.org/uk/lviv-vienna.html">
+    <link rel="alternate" hreflang="en" href="https://koliya.org/en/lviv-vienna.html">
+    <link rel="alternate" hreflang="pl" href="https://koliya.org/pl/lviv-vienna.html">
+    <link rel="alternate" hreflang="x-default" href="https://koliya.org/lviv-vienna.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Колія">
+    <meta property="og:title" content="Львів → Відень потягом | Колія">
+    <meta property="og:description" content="Поїзди Львів — Відень з пересадкою у Чопі: час, станції, тривалість.">
+    <meta property="og:url" content="https://koliya.org/uk/lviv-vienna.html">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:image" content="https://koliya.org/og/uk/lviv-vienna.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Потяг Львів → Відень: розклад і пересадки. Колія">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://koliya.org/og/uk/lviv-vienna.jpg">
+    <meta name="twitter:image:alt" content="Потяг Львів → Відень: розклад і пересадки. Колія">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Колія","item":"https://koliya.org/uk/"},{"@type":"ListItem","position":2,"name":"Потягом: Львів → Відень","item":"https://koliya.org/uk/lviv-vienna.html"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Львів"},"arrivalStation":{"@type":"TrainStation","name":"Чоп"},"departureTime":"02:00","arrivalTime":"07:05","trainNumber":"027К"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Чоп"},"arrivalStation":{"@type":"TrainStation","name":"Відень-Головна"},"departureTime":"09:03","arrivalTime":"17:20","trainNumber":"146Ш (EC 146)"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Львів"},"arrivalStation":{"@type":"TrainStation","name":"Перемишль-Головний"},"departureTime":"11:53","arrivalTime":"14:04","trainNumber":"073П"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Перемишль-Головний"},"arrivalStation":{"@type":"TrainStation","name":"Відень-Головна"},"departureTime":"18:13","arrivalTime":"05:25","trainNumber":"IC 417 (EN 40417)"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Львів"},"arrivalStation":{"@type":"TrainStation","name":"Будапешт-Келеті"},"departureTime":"16:00","arrivalTime":"06:00","trainNumber":"009К"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Будапешт-Келеті"},"arrivalStation":{"@type":"TrainStation","name":"Відень-Головна"},"departureTime":"07:30","arrivalTime":"10:20","trainNumber":"RJX 60"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Львів"},"arrivalStation":{"@type":"TrainStation","name":"Чоп"},"departureTime":"18:45","arrivalTime":"23:05","trainNumber":"749О"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Чоп"},"arrivalStation":{"@type":"TrainStation","name":"Відень-Головна"},"departureTime":"01:02","arrivalTime":"09:24","trainNumber":"007Л (D 40007)"},{"@type":"TrainTrip","departureStation":{"@type":"TrainStation","name":"Львів"},"arrivalStation":{"@type":"TrainStation","name":"Відень-Головна"},"departureTime":"18:45","arrivalTime":"09:24","trainNumber":"749Д"}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .wrap {
+            max-width: 1080px
+        }
+
+        .cols {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr);
+            gap: 18px
+        }
+
+        .cols .opt {
+            margin-top: 0
+        }
+
+        /* один вариант: карточка и заголовок по центру */
+        .cols.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        h2.sub.c {
+            text-align: left
+        }
+
+        .cols .board, .direct .board {
+            --t: clamp(32px, 4vw, 46px)
+        }
+
+        .direct .opt {
+            margin-top: 0
+        }
+
+        /* прямой поезд: зелёный цвет вместо синего */
+        .direct .board {
+            background: linear-gradient(160deg, #12875a, #0a4d34)
+        }
+
+        .direct .opt {
+            border-color: #12875a;
+            box-shadow: 0 14px 36px -14px rgba(18, 135, 90, .55)
+        }
+
+        .direct .tl {
+            --rail: #12875a
+        }
+
+        .direct .leg h4 {
+            color: #0a6b46;
+            background: #dcf5e9
+        }
+
+        .direct .tag {
+            background: var(--acc);
+            color: var(--accink)
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .direct .leg h4 {
+                color: #7be0b0;
+                background: #12392b
+            }
+        }
+
+        .direct .body.two {
+            display: grid;
+            grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);
+            gap: 0 28px;
+            align-items: start
+        }
+
+        .direct .body.two .note {
+            grid-column: 1/-1
+        }
+
+        .coach {
+            grid-column: 2;
+            grid-row: 1;
+            margin-top: 16px;
+            padding: 18px 20px;
+            border-radius: 18px;
+            background: #dcf5e9;
+            color: #0a4d34;
+            border: 1px solid rgba(18, 135, 90, .25)
+        }
+
+        .coach h4 {
+            margin: 0 0 8px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .coach p {
+            margin: 0;
+            font-size: 15.5px;
+            line-height: 1.6
+        }
+
+        .coach p + p {
+            margin-top: 8px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .coach {
+                background: #12392b;
+                color: #bff0d8;
+                border-color: rgba(123, 224, 176, .25)
+            }
+        }
+
+        .buy {
+            display: grid;
+            grid-template-columns:repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 14px
+        }
+
+        .buy > div {
+            background: var(--soft);
+            border-radius: 18px;
+            padding: 18px 20px
+        }
+
+        .buy > div.d {
+            background: #dcf5e9;
+            color: #0a4d34
+        }
+
+        .buy > div.d .steps li:before {
+            background: #12875a;
+            color: #fff
+        }
+
+        .buy h3 {
+            margin: 0 0 2px;
+            font-family: var(--disp);
+            font-weight: 800;
+            font-size: 17px
+        }
+
+        .buy .steps {
+            margin-top: 12px
+        }
+
+        .buy .btn {
+            margin-top: 14px
+        }
+
+        .buy .btn:not(.pri) {
+            box-shadow: inset 0 0 0 2px var(--brand)
+        }
+
+        .buy > div.d .btn {
+            background: #fff;
+            color: #0a6b46;
+            box-shadow: inset 0 0 0 2px #12875a
+        }
+
+        .buy > div:not(.d) .btn:not(.pri) {
+            background: var(--brand);
+            color: var(--card);
+            box-shadow: none
+        }
+
+        .buy.one {
+            grid-template-columns: minmax(0, 1fr)
+        }
+
+        .buy.three {
+            grid-template-columns:repeat(3, minmax(0, 1fr))
+        }
+
+        .buy.two {
+            grid-template-columns:repeat(2, minmax(0, 1fr))
+        }
+
+        @media (max-width: 980px) {
+            .buy.two, .buy.three {
+                grid-template-columns: minmax(0, 1fr)
+            }
+        }
+
+        .buy-note {
+            margin-top: 16px !important;
+            font-size: 14px
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .buy > div.d {
+                background: #12392b;
+                color: #bff0d8
+            }
+
+            .buy > div.d .btn {
+                background: #0f2c21;
+                color: #7be0b0
+            }
+        }
+
+        h2.sub small {
+            font-family: var(--body);
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--mute);
+            margin-left: 8px
+        }
+
+        .direct-wrap {
+            display: grid;
+            gap: 18px
+        }
+
+        @media (max-width: 760px) {
+            .buy {
+                grid-template-columns:1fr
+            }
+
+            .direct .body.two {
+                display: block
+            }
+
+            .cols {
+                grid-template-columns:1fr
+            }
+
+            .cols .board, .direct .board {
+                --t: clamp(34px, 10vw, 60px)
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="wrap"><div class="hbar"><a class="logo" href="./"><span class="rails" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/><path d="M8 21l2-4M16 21l-2-4"/></svg></span><span class="wm">КОЛІЯ</span></a><nav class="lang" aria-label="Language"><a href="../lviv-vienna.html" hreflang="ru" lang="ru">RU</a><a href="../uk/lviv-vienna.html" hreflang="uk" lang="uk" class="on">UK</a><a href="../en/lviv-vienna.html" hreflang="en" lang="en">EN</a><a href="../pl/lviv-vienna.html" hreflang="pl" lang="pl">PL</a></nav></div>
+        <svg class="hero-art" viewBox="-24 -16 468 206" aria-hidden="true" focusable="false"><circle cx="410" cy="30" r="30" fill="#fff" fill-opacity=".06"/><circle cx="410" cy="30" r="16" fill="#fff" fill-opacity=".08"/><path d="M10 150C90 150 110 60 190 78S320 140 410 30" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.5" stroke-dasharray="1 9" stroke-linecap="round"/><circle cx="190" cy="78" r="6" fill="#fff" fill-opacity=".85"/><circle cx="300" cy="113" r="5" fill="#fff" fill-opacity=".6"/><circle cx="410" cy="30" r="8" fill="#fff"/><g transform="translate(10 150)"><circle r="12" fill="#ffd23f"/><path d="M-12 0A12 12 0 0 1 12 0Z" fill="#3b82f6"/></g></svg>
+        <h1>Потягом: Львів → Відень</h1>
+        <p id="lead">Розклад поїздів Львів — Відень: варіанти з пересадкою у Чопі. Час у дорозі, зупинки та інформація про купівлю квитків.</p></div>
+</header>
+<main class="wrap"><a class="back" href="./">← Головна</a> <a class="back" href="./#ua-at">Усі маршрути: Україна — Австрія</a> <a class="back" href="vienna-lviv.html">🔄 Відень → Львів</a>
+    <p class="chk" id="chk" hidden>📅 Перевірено: <b></b></p>
+    <div data-nosnippet> <!-- карточки не попадают в сниппет Google -->
+    <div id="app"><div class="cols" style="margin-top:6px"><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 пересадка</span><span class="oc-tr">№027К + №146Ш (EC 146)</span><span class="oc-fq">🗓 Щодня</span></div><div class="oc-row"><div class="pt"><time>02:00</time><span>Львів</span></div><div class="mid"><span class="line"></span><span class="dur">16 год 20 хв</span><span class="loc">Час місцевий</span></div><div class="pt end"><time>17:20</time><span>Відень</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Пересадка у Чопі</b><small>1 год 58 хв (07:05 – 09:03)</small></div></div></div><span class="more"><span class="t-more">Докладніше</span><span class="t-less">Згорнути</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Поїзд №027К<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="m out"><span>Київ</span><time>18:26</time></li><li class="m out two"><span>Бердичів<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">20:56</b><b class="td" title="відправлення">20:58</b></time></li><li class="h two"><span>Львів<small class="dw">26 хв</small></span><time><b class="ta" title="прибуття">01:34</b><b class="td" title="відправлення">02:00</b></time></li><li class="m two"><span>Мукачево<small class="dw">9 хв</small></span><time><b class="ta" title="прибуття">05:58</b><b class="td" title="відправлення">06:07</b></time></li><li class="h"><span>Чоп</span><time>07:05</time></li></ul></div><div class="swap">🔁 Пересадка у Чопі · 1 год 58 хв</div></div><div class="stp"><div class="leg"><h4>🚆 Поїзд №146Ш (EC 146)<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="h"><span>Чоп</span><time>09:03</time></li><li class="m two"><span>Захонь<small class="dw">1 год 15 хв</small></span><time><b class="ta" title="прибуття">08:20</b><b class="td" title="відправлення">09:35</b></time></li><li class="m two"><span>Кішварда<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">09:53</b><b class="td" title="відправлення">09:54</b></time></li><li class="m two"><span>Ньїредьгаза<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">10:25</b><b class="td" title="відправлення">10:26</b></time></li><li class="m two"><span>Дебрецен<small class="dw">33 хв</small></span><time><b class="ta" title="прибуття">10:58</b><b class="td" title="відправлення">11:31</b></time></li><li class="m two"><span>Гайдусобосло<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">11:45</b><b class="td" title="відправлення">11:46</b></time></li><li class="m two"><span>Пюшпекладань<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">12:01</b><b class="td" title="відправлення">12:02</b></time></li><li class="m two"><span>Карцаг<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">12:12</b><b class="td" title="відправлення">12:13</b></time></li><li class="m two"><span>Кішуйсалаш<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">12:23</b><b class="td" title="відправлення">12:24</b></time></li><li class="m two"><span>Терекшентміклош<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">12:40</b><b class="td" title="відправлення">12:41</b></time></li><li class="m two"><span>Сольнок<small class="dw">10 хв</small></span><time><b class="ta" title="прибуття">12:58</b><b class="td" title="відправлення">13:08</b></time></li><li class="m two"><span>Цеглед<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">13:32</b><b class="td" title="відправлення">13:33</b></time></li><li class="m two"><span>Феріхедь<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">14:05</b><b class="td" title="відправлення">14:06</b></time></li><li class="m two"><span>Кебанья-Кішпешт<small class="dw">17 хв</small></span><time><b class="ta" title="прибуття">14:11</b><b class="td" title="відправлення">14:28</b></time></li><li class="m two"><span>Будапешт-Келенфельд<small class="dw">8 хв</small></span><time><b class="ta" title="прибуття">14:47</b><b class="td" title="відправлення">14:55</b></time></li><li class="m two"><span>Татабанья<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">15:25</b><b class="td" title="відправлення">15:26</b></time></li><li class="m two"><span>Дьйор<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">16:00</b><b class="td" title="відправлення">16:02</b></time></li><li class="m two"><span>Мошонмадяровар<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">16:20</b><b class="td" title="відправлення">16:21</b></time></li><li class="m two"><span>Хедьєшхалом<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">16:29</b><b class="td" title="відправлення">16:32</b></time></li><li class="h ie two"><span>Відень-Головна<small class="dw">10 хв</small></span><time><b class="ta" title="прибуття">17:20</b><b class="td" title="відправлення">17:30</b></time></li><li class="m out two"><span>Відень-Майдлінг<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">17:36</b><b class="td" title="відправлення">17:38</b></time></li><li class="m out"><span>Відень-Західна</span><time>18:00</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 пересадка</span><span class="oc-tr">№073П + IC 417 (EN 40417)</span><span class="oc-fq">🗓 Щодня</span></div><div class="oc-row"><div class="pt"><time>11:53</time><span>Львів</span></div><div class="mid"><span class="line"></span><span class="dur">18 год 32 хв</span><span class="loc">Час місцевий</span></div><div class="pt end"><time>05:25</time><span>Відень</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Пересадка у Перемишлі</b><small>4 год 9 хв (14:04 – 18:13)</small></div></div></div><span class="more"><span class="t-more">Докладніше</span><span class="t-less">Згорнути</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Поїзд №073П<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="m out"><span>Дніпро-Головний</span><time>16:00</time></li><li class="m out two"><span>Кам&#39;янське-Пас.<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">16:31</b><b class="td" title="відправлення">16:33</b></time></li><li class="m out two"><span>П&#39;ятихатки<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">18:25</b><b class="td" title="відправлення">18:27</b></time></li><li class="m out two"><span>Олександрія<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">19:47</b><b class="td" title="відправлення">19:49</b></time></li><li class="m out two"><span>Знам&#39;янка-Пас.<small class="dw">23 хв</small></span><time><b class="ta" title="прибуття">20:34</b><b class="td" title="відправлення">20:57</b></time></li><li class="m out two"><span>Ім. Тараса Шевченка<small class="dw">5 хв</small></span><time><b class="ta" title="прибуття">22:20</b><b class="td" title="відправлення">22:25</b></time></li><li class="m out two"><span>Біла Церква<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">02:04</b><b class="td" title="відправлення">02:06</b></time></li><li class="m out two"><span>Бердичів<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">04:25</b><b class="td" title="відправлення">04:27</b></time></li><li class="m out two"><span>Броди<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">09:06</b><b class="td" title="відправлення">09:08</b></time></li><li class="h two"><span>Львів<small class="dw">1 год 28 хв</small></span><time><b class="ta" title="прибуття">10:25</b><b class="td" title="відправлення">11:53</b></time></li><li class="h"><span>Перемишль-Головний</span><time>14:04</time></li></ul></div><div class="swap">🔁 Пересадка у Перемишлі · 4 год 9 хв</div></div><div class="stp"><div class="leg"><h4>🚆 Поїзд IC 417 (EN 40417)<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="h"><span>Перемишль-Головний</span><time>18:13</time></li><li class="m two"><span>Перемишль-Засяння<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">18:16</b><b class="td" title="відправлення">18:17</b></time></li><li class="m two"><span>Радимно<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">18:30</b><b class="td" title="відправлення">18:31</b></time></li><li class="m two"><span>Ярослав<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">18:39</b><b class="td" title="відправлення">18:40</b></time></li><li class="m two"><span>Пшеворськ<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">18:50</b><b class="td" title="відправлення">18:51</b></time></li><li class="m two"><span>Ланьцут<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">19:04</b><b class="td" title="відправлення">19:05</b></time></li><li class="m two"><span>Жешув-Головний<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">19:16</b><b class="td" title="відправлення">19:18</b></time></li><li class="m two"><span>Сендзішув Малопольський<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">19:31</b><b class="td" title="відправлення">19:32</b></time></li><li class="m two"><span>Ропчиці<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">19:37</b><b class="td" title="відправлення">19:38</b></time></li><li class="m two"><span>Дембиця<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">19:45</b><b class="td" title="відправлення">19:46</b></time></li><li class="m two"><span>Тарнув<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">20:01</b><b class="td" title="відправлення">20:02</b></time></li><li class="m two"><span>Бжесько Окоцим<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">20:16</b><b class="td" title="відправлення">20:17</b></time></li><li class="m two"><span>Бохня<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">20:24</b><b class="td" title="відправлення">20:25</b></time></li><li class="m two"><span>Краків-Плашув<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">20:43</b><b class="td" title="відправлення">20:44</b></time></li><li class="m two"><span>Краків-Головний<small class="dw">5 хв</small></span><time><b class="ta" title="прибуття">20:49</b><b class="td" title="відправлення">20:54</b></time></li><li class="m two"><span>Кшешовіце<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">21:08</b><b class="td" title="відправлення">21:09</b></time></li><li class="m two"><span>Тшебіня<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">21:16</b><b class="td" title="відправлення">21:17</b></time></li><li class="m two"><span>Явожно Щакова<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">21:26</b><b class="td" title="відправлення">21:27</b></time></li><li class="m two"><span>Мисловиці<small class="dw">5 хв</small></span><time><b class="ta" title="прибуття">21:36</b><b class="td" title="відправлення">21:41</b></time></li><li class="m two"><span>Катовіце<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">21:56</b><b class="td" title="відправлення">21:59</b></time></li><li class="m two"><span>Забже<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">22:12</b><b class="td" title="відправлення">22:15</b></time></li><li class="m two"><span>Гливиці<small class="dw">7 хв</small></span><time><b class="ta" title="прибуття">22:22</b><b class="td" title="відправлення">22:29</b></time></li><li class="m two"><span>Кендзежин-Козьле<small class="dw">20 хв</small></span><time><b class="ta" title="прибуття">22:59</b><b class="td" title="відправлення">23:19</b></time></li><li class="m two"><span>Рацибуж<small class="dw">4 хв</small></span><time><b class="ta" title="прибуття">23:45</b><b class="td" title="відправлення">23:49</b></time></li><li class="m two"><span>Халупки<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">00:03</b><b class="td" title="відправлення">00:05</b></time></li><li class="m two"><span>Богумін<small class="dw">1 год 19 хв</small></span><time><b class="ta" title="прибуття">00:11</b><b class="td" title="відправлення">01:30</b></time></li><li class="m two"><span>Острава-Головна<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">01:37</b><b class="td" title="відправлення">01:39</b></time></li><li class="m two"><span>Бржецлав<small class="dw">58 хв</small></span><time><b class="ta" title="прибуття">03:22</b><b class="td" title="відправлення">04:20</b></time></li><li class="h ie two"><span>Відень-Головна<small class="dw">13 хв</small></span><time><b class="ta" title="прибуття">05:25</b><b class="td" title="відправлення">05:38</b></time></li><li class="m out two"><span>Відень-Майдлінг<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">05:43</b><b class="td" title="відправлення">05:45</b></time></li><li class="m out two"><span>Санкт-Пельтен-Головний<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">06:13</b><b class="td" title="відправлення">06:15</b></time></li><li class="m out two"><span>Лінц-Головний<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">07:13</b><b class="td" title="відправлення">07:15</b></time></li><li class="m out two"><span>Атнанг-Пуххайм<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">07:41</b><b class="td" title="відправлення">07:43</b></time></li><li class="m out two"><span>Зальцбург-Головний<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">08:30</b><b class="td" title="відправлення">08:33</b></time></li><li class="m out two"><span>Фрайлассинг<small class="dw">14 хв</small></span><time><b class="ta" title="прибуття">08:39</b><b class="td" title="відправлення">08:53</b></time></li><li class="m out two"><span>Розенхайм<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">09:43</b><b class="td" title="відправлення">09:45</b></time></li><li class="m out two"><span>Мюнхен Восточный<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">10:14</b><b class="td" title="відправлення">10:16</b></time></li><li class="m out"><span>Мюнхен-Головний</span><time>10:25</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 пересадка</span><span class="oc-tr">№009К + RJX 60</span><span class="oc-fq">🗓 Щодня</span></div><div class="oc-row"><div class="pt"><time>16:00</time><span>Львів</span></div><div class="mid"><span class="line"></span><span class="dur">19 год 20 хв</span><span class="loc">Час місцевий</span></div><div class="pt end"><time>10:20</time><span>Відень</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Пересадка у Будапешті</b><small>1 год 30 хв (06:00 – 07:30)</small></div></div></div><span class="more"><span class="t-more">Докладніше</span><span class="t-less">Згорнути</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Поїзд №009К<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="m out"><span>Київ</span><time>08:37</time></li><li class="h two"><span>Львів<small class="dw">25 хв</small></span><time><b class="ta" title="прибуття">15:35</b><b class="td" title="відправлення">16:00</b></time></li><li class="m two"><span>Мукачево<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">19:35</b><b class="td" title="відправлення">19:38</b></time></li><li class="m two"><span>Чоп<small class="dw">3 год 7 хв</small></span><time><b class="ta" title="прибуття">20:26</b><b class="td" title="відправлення">23:33</b></time></li><li class="m two"><span>Ньїредьгаза<small class="dw">12 хв</small></span><time><b class="ta" title="прибуття">01:01</b><b class="td" title="відправлення">01:13</b></time></li><li class="m two"><span>Дебрецен<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">01:54</b><b class="td" title="відправлення">01:56</b></time></li><li class="m two"><span>Сольнок<small class="dw">28 хв</small></span><time><b class="ta" title="прибуття">03:36</b><b class="td" title="відправлення">04:04</b></time></li><li class="h"><span>Будапешт-Келеті</span><time>06:00</time></li></ul></div><div class="swap">🔁 Пересадка у Будапешті · 1 год 30 хв</div></div><div class="stp"><div class="leg"><h4>🚆 Поїзд RJX 60<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="h"><span>Будапешт-Келеті</span><time>07:30</time></li><li class="m two"><span>Будапешт-Келенфельд<small class="dw">8 хв</small></span><time><b class="ta" title="прибуття">07:47</b><b class="td" title="відправлення">07:55</b></time></li><li class="m two"><span>Татабанья<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">08:25</b><b class="td" title="відправлення">08:26</b></time></li><li class="m two"><span>Дьйор<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">09:00</b><b class="td" title="відправлення">09:02</b></time></li><li class="m two"><span>Мошонмадяровар<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">09:20</b><b class="td" title="відправлення">09:21</b></time></li><li class="m two"><span>Хедьєшхалом<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">09:29</b><b class="td" title="відправлення">09:32</b></time></li><li class="h ie two"><span>Відень-Головна<small class="dw">8 хв</small></span><time><b class="ta" title="прибуття">10:20</b><b class="td" title="відправлення">10:28</b></time></li><li class="m out two"><span>Відень-Майдлінг<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">10:33</b><b class="td" title="відправлення">10:35</b></time></li><li class="m out two"><span>Санкт-Пельтен-Головний<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">10:57</b><b class="td" title="відправлення">10:59</b></time></li><li class="m out two"><span>Лінц-Головний<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">11:43</b><b class="td" title="відправлення">11:46</b></time></li><li class="m out two"><span>Зальцбург-Головний<small class="dw">7 хв</small></span><time><b class="ta" title="прибуття">12:53</b><b class="td" title="відправлення">13:00</b></time></li><li class="m out"><span>Мюнхен-Головний</span><time>14:32</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-x"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">⇄ 1 пересадка</span><span class="oc-tr">№749О + №007Л (D 40007)</span><span class="oc-fq">🗓 Щодня</span></div><div class="oc-row"><div class="pt"><time>18:45</time><span>Львів</span></div><div class="mid"><span class="line"></span><span class="dur">15 год 39 хв</span><span class="loc">Час місцевий</span></div><div class="pt end"><time>09:24</time><span>Відень</span></div></div></div><div class="oc-side"><div class="xfs"><div class="xf"><span class="xi" aria-hidden="true">⇄</span><div><b>Пересадка у Чопі</b><small>1 год 57 хв (23:05 – 01:02)</small></div></div></div><span class="more"><span class="t-more">Докладніше</span><span class="t-less">Згорнути</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Поїзд №749О<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="m out"><span>Київ</span><time>12:05</time></li><li class="h two"><span>Львів<small class="dw">25 хв</small></span><time><b class="ta" title="прибуття">18:20</b><b class="td" title="відправлення">18:45</b></time></li><li class="m two"><span>Стрий<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">19:41</b><b class="td" title="відправлення">19:43</b></time></li><li class="m two"><span>Свалява<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">21:51</b><b class="td" title="відправлення">21:53</b></time></li><li class="m two"><span>Мукачево<small class="dw">4 хв</small></span><time><b class="ta" title="прибуття">22:15</b><b class="td" title="відправлення">22:19</b></time></li><li class="h ie two"><span>Чоп<small class="dw">25 хв</small></span><time><b class="ta" title="прибуття">23:05</b><b class="td" title="відправлення">23:30</b></time></li><li class="m out"><span>Ужгород</span><time>23:51</time></li></ul></div><div class="swap">🔁 Пересадка у Чопі · 1 год 57 хв</div></div><div class="stp"><div class="leg"><h4>🚆 Поїзд №007Л (D 40007)<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="h"><span>Чоп</span><time>01:02</time></li><li class="m two"><span>Захонь<small class="dw">1 год</small></span><time><b class="ta" title="прибуття">00:20</b><b class="td" title="відправлення">01:20</b></time></li><li class="m two"><span>Ньїредьгаза<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">02:04</b><b class="td" title="відправлення">02:06</b></time></li><li class="m two"><span>Дебрецен<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">02:39</b><b class="td" title="відправлення">02:41</b></time></li><li class="m two"><span>Сольнок<small class="dw">23 хв</small></span><time><b class="ta" title="прибуття">03:57</b><b class="td" title="відправлення">04:20</b></time></li><li class="m two"><span>Цеглед<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">04:44</b><b class="td" title="відправлення">04:45</b></time></li><li class="m two"><span>Феріхедь<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">05:50</b><b class="td" title="відправлення">05:51</b></time></li><li class="m two"><span>Кебанья-Кішпешт<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">05:57</b><b class="td" title="відправлення">06:00</b></time></li><li class="m two"><span>Будапешт-Келенфельд<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">06:52</b><b class="td" title="відправлення">06:54</b></time></li><li class="m two"><span>Татабанья<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">07:29</b><b class="td" title="відправлення">07:30</b></time></li><li class="m two"><span>Дьйор<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">08:05</b><b class="td" title="відправлення">08:07</b></time></li><li class="m two"><span>Мошонмадяровар<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">08:25</b><b class="td" title="відправлення">08:26</b></time></li><li class="m two"><span>Хедьєшхалом<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">08:34</b><b class="td" title="відправлення">08:37</b></time></li><li class="h ie two"><span>Відень-Головна<small class="dw">6 хв</small></span><time><b class="ta" title="прибуття">09:24</b><b class="td" title="відправлення">09:30</b></time></li><li class="m out two"><span>Відень-Майдлінг<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">09:36</b><b class="td" title="відправлення">09:38</b></time></li><li class="m out"><span>Відень-Західна</span><time>10:00</time></li></ul></div></div></div></details><details data-b="1" class="opt oc-card is-d"><summary class="oc"><div class="oc-main"><div class="oc-top"><span class="bd">✓ Прямий поїзд</span><span class="oc-tr">№749Д</span><span class="oc-fq">🗓 Щодня</span></div><div class="oc-row"><div class="pt"><time>18:45</time><span>Львів</span></div><div class="mid"><span class="line"></span><span class="dur">15 год 39 хв</span><span class="loc">Час місцевий</span></div><div class="pt end"><time>09:24</time><span>Відень</span></div></div></div><div class="oc-side"><span class="nc">✓ Без пересадок</span><span class="more"><span class="t-more">Докладніше</span><span class="t-less">Згорнути</span><i class="chev"></i></span></div></summary><div class="body"><div class="stp"><div class="leg"><h4>🚆 Поїзд №749Д<small class="fq">🗓 Щодня</small></h4><p class="tl-key">Час: зверху — прибуття, знизу — відправлення · сірим — станції поза вашою поїздкою</p><ul class="tl"><li class="m out"><span>Київ</span><time>12:05</time></li><li class="h two"><span>Львів<small class="dw">25 хв</small></span><time><b class="ta" title="прибуття">18:20</b><b class="td" title="відправлення">18:45</b></time></li><li class="m two"><span>Стрий<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">19:41</b><b class="td" title="відправлення">19:43</b></time></li><li class="m two"><span>Свалява<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">21:51</b><b class="td" title="відправлення">21:53</b></time></li><li class="m two"><span>Мукачево<small class="dw">4 хв</small></span><time><b class="ta" title="прибуття">22:15</b><b class="td" title="відправлення">22:19</b></time></li><li class="m two"><span>Чоп<small class="dw">1 год 57 хв</small></span><time><b class="ta" title="прибуття">23:05</b><b class="td" title="відправлення">01:02</b></time></li><li class="m two"><span>Захонь<small class="dw">1 год</small></span><time><b class="ta" title="прибуття">00:20</b><b class="td" title="відправлення">01:20</b></time></li><li class="m two"><span>Ньїредьгаза<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">02:04</b><b class="td" title="відправлення">02:06</b></time></li><li class="m two"><span>Дебрецен<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">02:39</b><b class="td" title="відправлення">02:41</b></time></li><li class="m two"><span>Сольнок<small class="dw">23 хв</small></span><time><b class="ta" title="прибуття">03:57</b><b class="td" title="відправлення">04:20</b></time></li><li class="m two"><span>Цеглед<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">04:44</b><b class="td" title="відправлення">04:45</b></time></li><li class="m two"><span>Феріхедь<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">05:50</b><b class="td" title="відправлення">05:51</b></time></li><li class="m two"><span>Кебанья-Кішпешт<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">05:57</b><b class="td" title="відправлення">06:00</b></time></li><li class="m two"><span>Будапешт-Келенфельд<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">06:52</b><b class="td" title="відправлення">06:54</b></time></li><li class="m two"><span>Татабанья<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">07:29</b><b class="td" title="відправлення">07:30</b></time></li><li class="m two"><span>Дьйор<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">08:05</b><b class="td" title="відправлення">08:07</b></time></li><li class="m two"><span>Мошонмадяровар<small class="dw">1 хв</small></span><time><b class="ta" title="прибуття">08:25</b><b class="td" title="відправлення">08:26</b></time></li><li class="m two"><span>Хедьєшхалом<small class="dw">3 хв</small></span><time><b class="ta" title="прибуття">08:34</b><b class="td" title="відправлення">08:37</b></time></li><li class="h ie two"><span>Відень-Головна<small class="dw">6 хв</small></span><time><b class="ta" title="прибуття">09:24</b><b class="td" title="відправлення">09:30</b></time></li><li class="m out two"><span>Відень-Майдлінг<small class="dw">2 хв</small></span><time><b class="ta" title="прибуття">09:36</b><b class="td" title="відправлення">09:38</b></time></li><li class="m out"><span>Відень-Західна</span><time>10:00</time></li></ul></div></div></div></details></div><a class="howbar" href="#buy"><span class="hi" aria-hidden="true">i</span><span><b>Як купити квитки?</b><small>Докладна інструкція для кожного варіанта маршруту.</small></span><span class="go">Інструкція →</span></a></div>
+    </div>
+    <div id="more"><section class="panel" id="buy"><h2>Як купити квитки</h2>
+<div class="buy">
+<div class="d"><h3>Прямий поїзд</h3><ol class="steps">
+<li>Відкрийте застосунок «Укрзалізниця», оберіть маршрут Львів → Відень-Головна і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 08:00 за київським часом.</li>
+<li>Оберіть місце в купейному вагоні стандарту RIC і сплатіть квиток банківською карткою. Електронний квиток з’явиться в застосунку. Під час посадки пред’явіть його разом із паспортом.</li></ol>
+<a class="btn" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Купити в застосунку УЗ квиток Львів → Відень-Головна</a></div>
+<div><h3>З пересадкою у Чопі</h3><ol class="steps">
+<li>Відкрийте застосунок «Укрзалізниця», оберіть маршрут Львів → Чоп і вкажіть дату поїздки. Продаж квитків відкривається за 20 діб до відправлення, о 08:00 за київським часом. Оберіть потрібний поїзд і сплатіть квиток.</li>
+<li>Якщо поїзд Чоп → Відень відправляється наступної доби, то продаж квитків на нього в застосунку «Укрзалізниця» відкриється наступного дня. Виняток — поїзд 007 Чоп → Відень (D 40007): квитки на нього продаються за 30 діб до відправлення. Також квиток можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets: там продаж квитків на поїзд D 40007 відкривається за 20 діб до відправлення. Але в такому разі він буде суттєво дорожчим, ніж у застосунку «Укрзалізниця».</li>
+<li>Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття.</li></ol>
+<a class="btn pri" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Купити в застосунку УЗ квиток Львів → Чоп</a>
+<a class="btn" href="https://tickets.oebb.at/" target="_blank" rel="noopener">Купити на сайті ÖBB квиток Чоп → Відень</a></div>
+<div><h3>З пересадкою у Будапешті</h3><ol class="steps">
+<li>Відкрийте застосунок «Укрзалізниця», оберіть маршрут Львів → Будапешт-Келеті і вкажіть дату поїздки. Продаж квитків відкривається за 45 діб до відправлення, о 08:00 за київським часом. Оберіть поїзд і сплатіть квиток.</li>
+<li>Квиток Будапешт-Келеті → Відень-Головна можна придбати в угорського перевізника MÁV — на jegy.mav.hu або в застосунку MÁVPlusz, чи в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets.</li>
+<li>Після купівлі збережіть обидва електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття.</li></ol>
+<a class="btn pri" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Купити в застосунку УЗ квиток Львів → Будапешт-Келеті</a>
+<a class="btn" href="https://jegy.mav.hu/" target="_blank" rel="noopener">Купити на сайті MÁV квиток Будапешт-Келеті → Відень-Головна</a>
+<a class="btn" href="https://tickets.oebb.at/" target="_blank" rel="noopener">Купити на сайті ÖBB квиток Будапешт-Келеті → Відень-Головна</a></div>
+<div><h3>З пересадкою у Перемишлі</h3><ol class="steps">
+<li>Відкрийте застосунок «Укрзалізниця», оберіть маршрут Львів → Перемишль-Головний і вкажіть дату поїздки. Продаж квитків відкривається за 30 діб до відправлення, о 09:00 за київським часом. Оберіть відповідний поїзд і сплатіть квиток банківською карткою.</li>
+<li>Квиток Перемишль → Відень придбайте окремо в польського перевізника PKP Intercity — на сайті intercity.pl або в застосунку PKP Intercity, а також на koleo.pl чи в застосунку KOLEO. Квитки в лежачі вагони можна придбати в австрійського перевізника ÖBB — на tickets.oebb.at або в застосунку ÖBB Tickets (поїзд EN 40417).</li>
+<li>Після купівлі збережіть усі електронні квитки в телефоні. Перед поїздкою перевірте дати, час відправлення та станції прибуття.</li></ol>
+<a class="btn pri" href="https://app.uz.gov.ua/start" target="_blank" rel="noopener">Купити в застосунку УЗ квиток Львів → Перемишль</a>
+<a class="btn" href="https://www.intercity.pl/" target="_blank" rel="noopener">Купити на сайті PKP Intercity квиток Перемишль → Відень</a>
+<a class="btn" href="https://tickets.oebb.at/" target="_blank" rel="noopener">Купити на сайті ÖBB квиток Перемишль → Відень</a></div>
+</div>
+<p class="buy-note">Графіки руху поїздів можуть змінюватися, актуальну інформацію дивіться в застосунку УЗ та на сайті ÖBB.</p></section></div> <!-- блок «Как купить билеты» лежит в HTML (виден поисковикам без JS), ниже JS добавляет «Ещё маршруты» -->
+</main>
+<div class="wrap"><aside class="ad wide" data-slot="bottom" hidden></aside></div>
+<footer class="wrap" id="site-footer"></footer>
+<script>window.LANG = "uk";</script>
+<script src="../config.js"></script>
+<script src="../pages.js"></script>
+<script src="../dict/uk.js"></script>
+<script src="../common.js?v=b58eee07"></script>
+<script src="../consent.js?v=b58eee07"></script>
+<script>
+    const CARDS = {"FROM":"Львов","TO":"Вена","SLICE":false,"HIDE":[],"SPLIT":[],"HAS_DIRECT":false,"HAS_BUY":true,"dh":"Прямий поїзд","ds":"без пересадок","th":"З пересадкою","noH":"Поки що немає варіантів","noP":"Додайте їх в адмінці.","howq":"Як купити квитки?","hows":"Докладна інструкція для кожного варіанта маршруту.","how":"Інструкція"}; /* настройки карточек (что показывать на странице); готовый HTML карточек уже лежит в #app (build.js), JS обновляет его свежими данными */
+    const FROM = "Львов", TO = "Вена", BACK = "at-ua"; // FROM/TO: русские названия, как в шапке карточки в админке
+    
+    const app = document.getElementById("app");
+    const norm = s => String(s || "").trim().toLowerCase();
+    fetch(U + "/rest/v1/options?order=sort", {headers: {apikey: K, Authorization: "Bearer " + K}}).then(r => {
+        if (!r.ok) throw 0;
+        return r.json()
+    }).then(all => {
+        const {list, html} = renderCards(all, CARDS);
+        app.innerHTML = html;
+        /* «Проверено»: самая свежая дата сохранения среди показанных вариантов (в админке есть кнопка «Подтвердить актуальность») */
+        const ck = list.map(x => Date.parse(x.o.updated_at)).filter(Boolean), ce = document.getElementById("chk");
+        if (ck.length && ce) {
+            const d = new Date(Math.max(...ck)), p2 = n => String(n).padStart(2, "0");
+            ce.querySelector("b").textContent = p2(d.getDate()) + "." + p2(d.getMonth() + 1) + "." + d.getFullYear();
+            ce.hidden = false
+        }
+        /* LEADX: если среди вариантов есть пересадка на этой станции, подзаголовок страницы берётся из LEADM (с этой станцией) */
+        const LEADX = "", LEADM = "";
+        if (LEADX && LEADM && list.some(x => x.p.legs.length > 1 && (s => norm(s[s.length - 1].name).startsWith(norm(LEADX)))(x.p.legs[0].stops))) document.getElementById("lead").textContent = LEADM;
+        if (!list.length) return;
+        
+        
+    }).catch(() => {
+        if (!app.querySelector(".opt")) app.innerHTML = `<div class="panel"><h2>Не вдалося завантажити дані</h2><p>Оновіть сторінку пізніше.</p></div>` /* карточки из сборки остаются, если база недоступна */
+    });
+    document.getElementById("more").insertAdjacentHTML("beforeend", moreRoutes({h: "Інші маршрути", rev: "Зворотний напрямок", from: "Інші напрямки з міста %s", to: "Інші маршрути до міста %s", dir: "Усі маршрути цього напрямку", all: "Усі країни", home: "./", hash: "ua-at"}));
+</script>
+</body>
+</html>
