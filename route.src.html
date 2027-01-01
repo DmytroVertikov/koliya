@@ -271,7 +271,9 @@
 </header>
 <main class="wrap"><a class="back" href="{{home}}">{{back.home}}</a> <a class="back" href="{{home}}#{{hash}}">{{r_all}}</a> <a class="back" href="{{rev}}">🔄 {{chipRev}}</a>
     <p class="chk" id="chk" hidden>📅 {{d.checked}} <b></b></p>
+    <div data-nosnippet> <!-- карточки не попадают в сниппет Google -->
     <div id="app"><p>{{loading}}</p></div>
+    </div>
     <div id="more">{{buyhtml}}</div> <!-- блок «Как купить билеты» лежит в HTML (виден поисковикам без JS), ниже JS добавляет «Ещё маршруты» -->
 </main>
 <div class="wrap"><aside class="ad wide" data-slot="bottom" hidden></aside></div>
